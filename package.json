@@ -1,0 +1,26 @@
+{
+  "name": "cookiesforai-mcp",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Read-only MCP server with checked facts about agent skills, MCP servers, AI coding tools and apps, with sources and dates.",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "start": "node src/stdio.ts",
+    "http": "node src/http.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "export": "node scripts/export-run.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.2.0",
+    "zod": "4.6.5"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0",
+    "vitest": "^4.0.0"
+  }
+}

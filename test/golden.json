@@ -1,0 +1,7861 @@
+{
+ "siteCommit": "b5a6d5dd6fe226dcd049b49cbd6a5b9b3c93c076",
+ "siteVersion": "1.1.0",
+ "answers": [
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "anthropics",
+    "slug": "academy-guide"
+   },
+   "sha256": "28c2cc4f35f32afb960adffe5a3bf0d8361576cd69ae191f2596678538a82686"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "anthropics",
+    "slug": "academy-guide",
+    "detail": "full"
+   },
+   "sha256": "b1138e7af2fd96b0dbcc883528c6f1f54d0e58d3c349d05ec62bcb823e1a2cde"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Academy Guide",
+    "limit": 25
+   },
+   "sha256": "d329abb2725c301491bc09156db5a816dc3670e55ad4aa8cc188c490bc55ce65"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "vercel-labs",
+    "slug": "agent-browser"
+   },
+   "sha256": "2512cf7ffb2a57fae35c1d3aa4f1ef792d74c02429c9de2f3ecc8c59e442f896"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "vercel-labs",
+    "slug": "agent-browser",
+    "detail": "full"
+   },
+   "sha256": "69a25112b509f825a3a68708f4243e8add07b78afc473b9fc76a376d58767efa"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "agent-browser",
+    "limit": 25
+   },
+   "sha256": "4de9d482a4c2d6346de6d09285f052baa3a44fd2355469f54d8d2dc6d4da7380"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "coreyhaines31",
+    "slug": "ai-seo"
+   },
+   "sha256": "6c532afc0e6fb3696db0f402c87fa6791199f61c870754362c23fe5fd124d81e"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "coreyhaines31",
+    "slug": "ai-seo",
+    "detail": "full"
+   },
+   "sha256": "b3f053848dc78b771280e7e97d9daa592e0a77eb2b2be94768617831f589d8f1"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "AI SEO",
+    "limit": 25
+   },
+   "sha256": "ed5ae9f2b3722e71ad0cb1ee1394a35f243a1d69c992d8ae2f9fb08d0902ea90"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "anthropics",
+    "slug": "algorithmic-art"
+   },
+   "sha256": "90972ec3ad6c17b1cd13b1f876080a330659a3b4e57a342be639e2caaa14b469"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "anthropics",
+    "slug": "algorithmic-art",
+    "detail": "full"
+   },
+   "sha256": "f6726e360fffe69792aa7a280fffeb01db38089f69801660f6c756e81e7acc3c"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Algorithmic Art",
+    "limit": 25
+   },
+   "sha256": "c6998b23f4bbf4b75e90cd6fec691583506a5c9e427eecabdb3309ade122c632"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "microsoft",
+    "slug": "azure-deploy"
+   },
+   "sha256": "c554e4c892478a1ac1afe79ef32cffdfbecf8dd0f84954d07c3b6b0fcff2d2e6"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "microsoft",
+    "slug": "azure-deploy",
+    "detail": "full"
+   },
+   "sha256": "a088c3c9b5e0f0b1da02772207cb9870861756be574ea20e7e4ddd04313793a4"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Azure deploy",
+    "limit": 25
+   },
+   "sha256": "3113e312a2046700a9484f773dd29bc77a49af661c5a48ee8f0228a180295f68"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "microsoft",
+    "slug": "azure-diagnostics"
+   },
+   "sha256": "8b27eab7f5ab8513fec24f66c51d57d02c5c8995a90126f5fabe8924bdceb401"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "microsoft",
+    "slug": "azure-diagnostics",
+    "detail": "full"
+   },
+   "sha256": "2ca4ddb992336ebcbeff6b8fdf4e9b7655fa0c51ff75c9330e29a0051259d55f"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Azure diagnostics",
+    "limit": 25
+   },
+   "sha256": "49ec933cf0922dd39fc4371663764a8c1644d169ca2717da212f87bb596da664"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "obra",
+    "slug": "brainstorming"
+   },
+   "sha256": "cde5cec9262586a1dbb59366467ed94ae6bcbb8e600d4e9a0bffc8f4634997da"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "obra",
+    "slug": "brainstorming",
+    "detail": "full"
+   },
+   "sha256": "070bf349f0afd60e47c174ba4be6ed1baaa133088e95311f7556c0d26f8e6ab3"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Brainstorming",
+    "limit": 25
+   },
+   "sha256": "213e9cf1d313209472e9e7aeb62c4808205615bbe727f953378a2708860d9d41"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "anthropics",
+    "slug": "brand-guidelines"
+   },
+   "sha256": "be14b0d67c03f20e76ed8205ae5e75a666a0c03e7cbc1d4afb5eabe7f8691dc6"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "anthropics",
+    "slug": "brand-guidelines",
+    "detail": "full"
+   },
+   "sha256": "9477677985a409b4c8e94e98f8c7958f5c3aad31064a16b037ad3799455b857f"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Brand Guidelines",
+    "limit": 25
+   },
+   "sha256": "0e5d894386fd658bd0dcfc6a37b09b9109b7db9737bf8e39dd64fe565b6a932d"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "anthropics",
+    "slug": "canvas-design"
+   },
+   "sha256": "068faf39a58265c247415f0ac1aa5222d574f9dd928510d19bb3c08b28ee4c8c"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "anthropics",
+    "slug": "canvas-design",
+    "detail": "full"
+   },
+   "sha256": "81c86bf0d530908501682d2b1b3ceb165bc24a2040a2a8cf75a434eb1b2e8de2"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Canvas Design",
+    "limit": 25
+   },
+   "sha256": "3ed4d7c312e0624ea72619f5bbd100afd5a231d1f10f958f1a089edc1ca673de"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "anthropics",
+    "slug": "claude-api"
+   },
+   "sha256": "a11e1e138250dce12f2d37281e2ddbcf404be16c8abee9b04aa61d1e1f2760c9"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "anthropics",
+    "slug": "claude-api",
+    "detail": "full"
+   },
+   "sha256": "e9f96bf20040e826392979951345678d80a3aae1744d936afc031bbc53f226c3"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Claude API",
+    "limit": 25
+   },
+   "sha256": "2bfa959bef7705a4f92904519ab3db800a7a3d3d3256914934201d7e5d100d04"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "getsentry",
+    "slug": "code-review"
+   },
+   "sha256": "c1c8d60c0765c9518e1f1d232b9dbcf06e7bbf6678f5a8880bacf1964131a036"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "getsentry",
+    "slug": "code-review",
+    "detail": "full"
+   },
+   "sha256": "14005e237a944f1756a76709a7afc2fd40a7e9f503254789d1b567292258b352"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Code review",
+    "limit": 25
+   },
+   "sha256": "9886f9600a3705dd3080147d97796ead8fd71d90ed11f8e6ceadb535f70ca36a"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "wshobson",
+    "slug": "database-migration"
+   },
+   "sha256": "182f844a50602307801883884f2ca053d60592815b2c11946cf72ffc5da16ae5"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "wshobson",
+    "slug": "database-migration",
+    "detail": "full"
+   },
+   "sha256": "ec01767cdd69a19e522ba72b85ee242bf8e6917674bd3815265070cf9d5d27cd"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Database migration",
+    "limit": 25
+   },
+   "sha256": "67989cc3ff3693547fd72fe4ff04fca7d0cf36c9d5fe30d5e59c2cd1555412eb"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "vercel-labs",
+    "slug": "deploy-to-vercel"
+   },
+   "sha256": "f2be6cd3e01bdfb827f02c16cd5a44e290483fc8dde391a6c8309bb690a3bf34"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "vercel-labs",
+    "slug": "deploy-to-vercel",
+    "detail": "full"
+   },
+   "sha256": "885e22302b95db0d9032f6e68b708425791ffdac20be2f92f433349cf9b0977c"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Deploy to Vercel",
+    "limit": 25
+   },
+   "sha256": "c1bf2743246fcdfee632b87fc66b83fa00a104c9c9ea0bf87eb6513492bda21a"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "leonxlnx",
+    "slug": "design-taste-frontend"
+   },
+   "sha256": "b8f770d39b1024d274abdb2a9006c1533967e5532d6143922126d980e1cf469e"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "leonxlnx",
+    "slug": "design-taste-frontend",
+    "detail": "full"
+   },
+   "sha256": "5abcd87f546c60c9bc6de8071fa98608326f15837632159396c4a3da25aed93f"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Design taste frontend",
+    "limit": 25
+   },
+   "sha256": "d1babecb9a877e112046313c301c029bf9b0bc18e045ea2e692b923455c10bbb"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "obra",
+    "slug": "diagnosing-superpowers"
+   },
+   "sha256": "eb892375be5cb131c64cf418e67fa1247391a990e44bb7927f73559735a14db3"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "obra",
+    "slug": "diagnosing-superpowers",
+    "detail": "full"
+   },
+   "sha256": "db4d376d7e97d101f649d259aae5490ea1afb4ffd73e8b1b8ef4237e3375962f"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Diagnosing Superpowers",
+    "limit": 25
+   },
+   "sha256": "35090d3aacb2cbe924a4a8e680dac18b0cf0359129b52beef90c60871e3e1acc"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "trailofbits",
+    "slug": "differential-review"
+   },
+   "sha256": "ea24be4ca0e6e2c1c773a9c41509aac7bcfb8f6bb7fbac7d2b8961c0a457999f"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "trailofbits",
+    "slug": "differential-review",
+    "detail": "full"
+   },
+   "sha256": "fa20454cb01f516e7d3e9bc4ed8f2e3733b906e8331ede05ada05096f557d208"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Differential review",
+    "limit": 25
+   },
+   "sha256": "d23e8d725a36f6891e48d9be84e10e35d6edae3337addd4a1a973162ede05666"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "anthropics",
+    "slug": "discernment-nudge"
+   },
+   "sha256": "e7254439182b62f231d13b235a48f7d0ee959725af50c8a5e68ae6dc4ec85a23"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "anthropics",
+    "slug": "discernment-nudge",
+    "detail": "full"
+   },
+   "sha256": "543ff4c48e73e1f24acd82f085785c0f0dbe1827efa31d522ce2ce88471924e3"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Discernment Nudge",
+    "limit": 25
+   },
+   "sha256": "8192af44b579e0c4387a6df89c26ffe142282bccf5620050bb76749304cad11d"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "obra",
+    "slug": "dispatching-parallel-agents"
+   },
+   "sha256": "cc2cab96ec85bd7427095872f4c44450d0e595b24ebd33ba424f0b26ab16913d"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "obra",
+    "slug": "dispatching-parallel-agents",
+    "detail": "full"
+   },
+   "sha256": "7802e8891ab617d3b5e316c048fd54fa831adbb74c2cfc379e794e9003b57969"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Dispatching Parallel Agents",
+    "limit": 25
+   },
+   "sha256": "87a2df80334bcf9179f223a5b37606b517ca3308d1b273f4286d7f065fb6bf0c"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "anthropics",
+    "slug": "doc-coauthoring"
+   },
+   "sha256": "837e9ba7e4503f137e4bcb1780d020e4b8225e3c6dbf5929d85413902beb33b8"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "anthropics",
+    "slug": "doc-coauthoring",
+    "detail": "full"
+   },
+   "sha256": "6f27469510815720c80343373bb72df7817b6a362ecb288190c34376f24ffaea"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Doc Co-Authoring",
+    "limit": 25
+   },
+   "sha256": "7a538c25e3741d1c3da86cab5fa71649f3d6fcab8415b9b3e3f624d135ac4048"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "anthropics",
+    "slug": "docx"
+   },
+   "sha256": "c3d736deb4bf634f8be9807c13f6d837c46acae649fd88a88e248408eb28548f"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "anthropics",
+    "slug": "docx",
+    "detail": "full"
+   },
+   "sha256": "c0f455acdd46ca65f935b6f5d5300e5847e810d375c841a9fbd1841906260ddf"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "DOCX",
+    "limit": 25
+   },
+   "sha256": "21da32b41ffa45c97571cf62550d48751bec76556e7004d7ac33ee23aac160b6"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "expo",
+    "slug": "eas-app-stores"
+   },
+   "sha256": "a49c4869bbb22df855697681f231dc8bbaec86d834533f776f670c4b7c2711ba"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "expo",
+    "slug": "eas-app-stores",
+    "detail": "full"
+   },
+   "sha256": "2a6d202e392dbf76ce630ddfd65974aa69c5e05c624a011413a3f934f51092f4"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "EAS app stores",
+    "limit": 25
+   },
+   "sha256": "ced133b95d136ab6544ab86d86619ecc00e9ecd9094db9fa2ca24bb77298b74f"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "obra",
+    "slug": "executing-plans"
+   },
+   "sha256": "047418845e0452d02d8c871c037d0f66b2575a02332b28bc3f5a9c8f1d24479a"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "obra",
+    "slug": "executing-plans",
+    "detail": "full"
+   },
+   "sha256": "c05dbeb61fb51f2c2413c09a698f539561efa9fe01ae8c51e84ae0813ce82021"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Executing Plans",
+    "limit": 25
+   },
+   "sha256": "df734f627184215f6caa6ea8a0069916b8bfae42d511b15b3a9cb672583693ac"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "expo",
+    "slug": "expo-router"
+   },
+   "sha256": "117f640fb4f38a52f831fc03e13a35acf3b6bda02b1a4863ebcb8ce070e747f7"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "expo",
+    "slug": "expo-router",
+    "detail": "full"
+   },
+   "sha256": "4148e64425c1e1d1daf0f46c9c9786cbb5406cf89fddd68ca4fe7eaec10f1b9a"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Expo Router",
+    "limit": 25
+   },
+   "sha256": "091f6beb8dc592a010cee266ba0ab3c6dab4a8ddcb49ed695bc5227d6599ca67"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "obra",
+    "slug": "finishing-a-development-branch"
+   },
+   "sha256": "c505b95c5e7698cdf05d53fbe2b6b779a1aadc64e4dcde363d3cf6ce1eef0425"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "obra",
+    "slug": "finishing-a-development-branch",
+    "detail": "full"
+   },
+   "sha256": "a06d3083cebf6d2c2b688bf3c3b12020333b9f544383f5c2270fd6cbe4c12c4c"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Finishing a Development Branch",
+    "limit": 25
+   },
+   "sha256": "96eea2ecbcca9380d1b0da126f411c32751dbc5b2eb1a71e6c590d86ab3cb654"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "firebase",
+    "slug": "firebase-security-rules-auditor"
+   },
+   "sha256": "1c2b329883a7eca2ba32d63774defd5a4bcc500aa06b7cccb1680312b2fa601f"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "firebase",
+    "slug": "firebase-security-rules-auditor",
+    "detail": "full"
+   },
+   "sha256": "d4d8bf48b37860645f4631988189b35f42cbd5a2b2044cc44bf06b1061773d2f"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Firebase security rules auditor",
+    "limit": 25
+   },
+   "sha256": "33e412af5e8faf95319559a2ab4b15b187299d4985f041915c22dd90ba79d5e8"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "firecrawl",
+    "slug": "firecrawl"
+   },
+   "sha256": "785cd9b06d858b7830e1de74cd204f475ece57f36fc4861bded087b53c1393e5"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "firecrawl",
+    "slug": "firecrawl",
+    "detail": "full"
+   },
+   "sha256": "17340f6ce84396cc7a7cd29e30ed88451522f141965f1f9782026e0ba9e2a483"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Firecrawl",
+    "limit": 25
+   },
+   "sha256": "e92769a87fbfb57e60f026c932db4e6e2f0bfe057baff31cd864eca284e74289"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "anthropics",
+    "slug": "frontend-design"
+   },
+   "sha256": "a87fa464f0c4e0b14353aa3456ad19c426efd31dcced2ae2d631e3ab2894dca4"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "anthropics",
+    "slug": "frontend-design",
+    "detail": "full"
+   },
+   "sha256": "e9602c70c0aebae6b540e120dcd168a76f67a4f99711e7e70a155381a701e51d"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Frontend Design",
+    "limit": 25
+   },
+   "sha256": "dd4941a764c8743cf176f21d14a49c9e1fe994dda74552a223b972b697518654"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "getsentry",
+    "slug": "gha-security-review"
+   },
+   "sha256": "50aad7b4ed9a363bfb06d694dfb7251706af40c46480def80c498b1ed13d9429"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "getsentry",
+    "slug": "gha-security-review",
+    "detail": "full"
+   },
+   "sha256": "af4795730b71bcfc3da4f33c749468afafb41b42823e0ec93a54093d2c7daa62"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "GitHub Actions security review",
+    "limit": 25
+   },
+   "sha256": "1bd83f59ddd37af3c4efe90979b6b6496403a9e0604681cf34849a7ce576608a"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "openai",
+    "slug": "gh-address-comments"
+   },
+   "sha256": "59bf42746c61e505e4aa4824e3419c6243be79a3f5a1c5f35edc4b16b25feda6"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "openai",
+    "slug": "gh-address-comments",
+    "detail": "full"
+   },
+   "sha256": "56dd295613224c64604100827a2034b768c2b14639901fee6f0b4bba606e7836"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "GitHub address comments",
+    "limit": 25
+   },
+   "sha256": "9b1f9d88a169c693baf5dcfeac0a7386cb6d955037a56824f078542bdb7952d9"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "openai",
+    "slug": "gh-fix-ci"
+   },
+   "sha256": "8eaa68f496eeae98d4c3f340d76dec4ab29bd59d16b315d2226ff5c5ff334ad6"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "openai",
+    "slug": "gh-fix-ci",
+    "detail": "full"
+   },
+   "sha256": "d07f9572c2b307342abd8044faf54ccf5730549c2643f1a80e159183d81005f1"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "GitHub fix CI",
+    "limit": 25
+   },
+   "sha256": "e0e6d8435bcb96e72d0c3309305f6425fbeee20e2c1abf5c8a162129670f644b"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "googleworkspace",
+    "slug": "gws-gmail"
+   },
+   "sha256": "66e3464e7a867a9f9535ecd41cee59ba4dcfb727668d68a5cfad575fe3740471"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "googleworkspace",
+    "slug": "gws-gmail",
+    "detail": "full"
+   },
+   "sha256": "1dfe015c613586012972758742062ebd237909666eaea185fdeb8ea608391247"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Gmail (gws)",
+    "limit": 25
+   },
+   "sha256": "aebf2026eab7fdbeb0e807cc44eee897b9621ca3226b3e216a3e175f41f9bac0"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "mattpocock",
+    "slug": "grill-me"
+   },
+   "sha256": "3965e2f87f5e1b3b6feda54c8f6dd05d0de4df492da72d2a1a11c769d7807332"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "mattpocock",
+    "slug": "grill-me",
+    "detail": "full"
+   },
+   "sha256": "35deed216018731102cdcc2f61b307b19f061705d971e3c8c65a3915e2fba57c"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Grill me",
+    "limit": 25
+   },
+   "sha256": "c42387c1b581352334c1033aa068850f602719c673528ff9c6f60409bb1dca3f"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "huggingface",
+    "slug": "hf-cli"
+   },
+   "sha256": "4c671cb4a08c247052c3807c0c9dadda59ca3aa29df35ed110e2920ffed80b25"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "huggingface",
+    "slug": "hf-cli",
+    "detail": "full"
+   },
+   "sha256": "9bc0cf009a800d4fdf858b57e0b580d3c8ecf723dd6bfe794cebdfa9c98188b3"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Hugging Face CLI",
+    "limit": 25
+   },
+   "sha256": "ba25afc088a81c961b61f22251e09d5c51433fed4f81f57ca660e166c2f45cb1"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "huggingface",
+    "slug": "huggingface-llm-trainer"
+   },
+   "sha256": "e9678e51f5983ea12d960ad2ff9c551abec80f341593d4f6167c97e461f98e6a"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "huggingface",
+    "slug": "huggingface-llm-trainer",
+    "detail": "full"
+   },
+   "sha256": "4dcf092e53536844f6b062aae9463457463217c84f4436f07f42cd69d3e505fe"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Hugging Face LLM trainer",
+    "limit": 25
+   },
+   "sha256": "f8ee41d8e29d97073bc5c4627baaa2e1c40dba1f24414c280e715a65ac548312"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "heygen-com",
+    "slug": "hyperframes"
+   },
+   "sha256": "6b097d4c74ccd01371b705c0b03e6b04a68c02e0ec3c45ec1067c7a4ed42a556"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "heygen-com",
+    "slug": "hyperframes",
+    "detail": "full"
+   },
+   "sha256": "76d20fda730b24efbebffba20b24dcb71469a66fb327d5d74e5071dd7bd91fd0"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "HyperFrames",
+    "limit": 25
+   },
+   "sha256": "e9d03cde2eb74880b1c433bc4fe7d4dd54a918614c552ae14ad04cf5ceade687"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "pbakaus",
+    "slug": "impeccable"
+   },
+   "sha256": "71c864c18fce79205620e8226e1a06e5f04c46a13ee9adfd9d030b6efdc8d881"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "pbakaus",
+    "slug": "impeccable",
+    "detail": "full"
+   },
+   "sha256": "cacf3a20b96a9f7c90dfba640c4ea2be7f832862d0c1ef00408a59cc5d6a9279"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Impeccable",
+    "limit": 25
+   },
+   "sha256": "28b3f64ee770e030d787813a9d976467484bb2d50a5e54570c4af61dec640d44"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "anthropics",
+    "slug": "internal-comms"
+   },
+   "sha256": "e73c8dc1c7ec6937e622ec52c3bac3d05f404700076592195ac16d069bd96869"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "anthropics",
+    "slug": "internal-comms",
+    "detail": "full"
+   },
+   "sha256": "c9dfa4b13e0f27389b0c5cd385d4c3929af6b2d6210df076906ead69405d85f2"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Internal Comms",
+    "limit": 25
+   },
+   "sha256": "f9c02c18e9cbdc82f7751a8377db27e8f1ce6e908eab9c7d52911379047e8810"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "getsentry",
+    "slug": "iterate-pr"
+   },
+   "sha256": "c830d34d1bddfd011aee286f31776c823d288931859ada3b551b0336b6b1cc1f"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "getsentry",
+    "slug": "iterate-pr",
+    "detail": "full"
+   },
+   "sha256": "4e5fdcc60f633ae6b655372aac9d3dbedf7c7fe9ddf9d4cf87ded691e2e2862a"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Iterate on PR",
+    "limit": 25
+   },
+   "sha256": "62b0bbc43b6556d2786e160495b23278aaf3e6c1662bd6c49ccd9eacbc0f15d8"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "anthropics",
+    "slug": "mcp-builder"
+   },
+   "sha256": "3dceb7eed0ca2d7521e6958022ec511883359b3be2d913f0c1d8b81696ca4d2a"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "anthropics",
+    "slug": "mcp-builder",
+    "detail": "full"
+   },
+   "sha256": "87b8d28afc6dfd3600015f0ab1c83fb3930bf8cda638fc4f1f7ee4c205c37c0b"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "MCP Builder",
+    "limit": 25
+   },
+   "sha256": "c6482bce5aaf4c61d63139929ac705b6eee90b1093e685618e5f7044b019e71c"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "trailofbits",
+    "slug": "mutation-testing"
+   },
+   "sha256": "561743eaea0a1e6d83464fdf1afdcdd2bc349d544bd7ca3a9863768df5ebcb3e"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "trailofbits",
+    "slug": "mutation-testing",
+    "detail": "full"
+   },
+   "sha256": "813d15bdffd0b0fcfaf045ccf56ea4c7da1c9745c662b8b92509b48be732b758"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Mutation testing",
+    "limit": 25
+   },
+   "sha256": "59e90c97d36399cf6e542ed27ebba39f0620630f09e9473aa8965bbaee35e0d6"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "neondatabase",
+    "slug": "neon-postgres"
+   },
+   "sha256": "11c92d5612a6728f453f1890f5223fbc4fcc360cd8150b56af5f1c3a37f5db27"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "neondatabase",
+    "slug": "neon-postgres",
+    "detail": "full"
+   },
+   "sha256": "0688957984eaf10a18a2f07dbd47ee7c0e0c801af7628679ed8a4d13847c6048"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Neon Postgres",
+    "limit": 25
+   },
+   "sha256": "32a7cf5c3969c13c5faaacaf9e93965f01656190c146dd45c91fce861e5263e6"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "kepano",
+    "slug": "obsidian-markdown"
+   },
+   "sha256": "5db23548a177d3c03aec88719081cc57217a0410668e763306eb2d9aa78a86d0"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "kepano",
+    "slug": "obsidian-markdown",
+    "detail": "full"
+   },
+   "sha256": "e0274b521703393a0a6e8d5c919b071dd4bd51ce6c25108e50fa4b6038ca5fb8"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Obsidian Markdown",
+    "limit": 25
+   },
+   "sha256": "056f4edd66d28e390f6598310ddf0c1a3e4b613bde17cb091d81f0ea6f57b893"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "anthropics",
+    "slug": "pdf"
+   },
+   "sha256": "76544c5ef462da094c34a638ac194ba9c809e0a3bc8b340c4e6482ab8002a1e1"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "anthropics",
+    "slug": "pdf",
+    "detail": "full"
+   },
+   "sha256": "b8247d80ca557807b6b7b0ed6712f5e18bd48d28fe2bb75b0c16039405f757a1"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "PDF",
+    "limit": 25
+   },
+   "sha256": "1ad0ec5bd4aa6a056421ae4bb03ce13903d1f3900a5a7b29817f638860ab6487"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "openai",
+    "slug": "pdf"
+   },
+   "sha256": "a57ced01684dd3e35a7594a3803aa9af23cb1e754686517f0046469c2bc4c55c"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "openai",
+    "slug": "pdf",
+    "detail": "full"
+   },
+   "sha256": "1c93f6ccacf847af85cf389aad6994f86cee732b8e7e4be7c79f9bfe8a1c6483"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "PDF (OpenAI)",
+    "limit": 25
+   },
+   "sha256": "e3e8a1fda86ea1a5eb6c7b5a10f8b99e9b56b3b04dca3bdd5b4f7677b5431ac2"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "microsoft",
+    "slug": "playwright-cli"
+   },
+   "sha256": "9b1f157112ac1d3db1ad2423d9756ce510a7e9941a19344364cdc313e5fc90df"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "microsoft",
+    "slug": "playwright-cli",
+    "detail": "full"
+   },
+   "sha256": "9272ebdaddc6edd5f3de8a92661fe633a3cd007fe86220b130da4a6e6e212380"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Playwright CLI",
+    "limit": 25
+   },
+   "sha256": "180514b4a321e78c1001415ee9f91171fbe36f2d6d41846f0e102b1e1182fcd6"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "supabase",
+    "slug": "supabase-postgres-best-practices"
+   },
+   "sha256": "c572bc78abea72f959d849df4b30cc88d5db0c7a1687ca7f536fa1aaa3c392ed"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "supabase",
+    "slug": "supabase-postgres-best-practices",
+    "detail": "full"
+   },
+   "sha256": "73104adff504fbc3ce7122d7040e26bda2410bda8b9866a899de319504aff484"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Postgres Best Practices",
+    "limit": 25
+   },
+   "sha256": "c9f19e875e41e3898d18faf30e2e8e06016cfbea6b84a32bb8d09070bb2a4c95"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "anthropics",
+    "slug": "pptx"
+   },
+   "sha256": "34dd5074cf19d2278389e3a986567f8c9076aab47ea66b00a1c5ab052c932857"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "anthropics",
+    "slug": "pptx",
+    "detail": "full"
+   },
+   "sha256": "8d02de802db0006ea1026d2c29f50e33d54068032e03c2769bfd47147ce3d6f0"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "PPTX",
+    "limit": 25
+   },
+   "sha256": "6e7eefb29f4b426daf94704564f12a7026a0461738a2cc1bbd85d8d14f52c8f1"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "prisma",
+    "slug": "prisma-upgrade-v7"
+   },
+   "sha256": "54ad715f24dbacbe3eb3a378efdc6be4c4cec100236e3dcc17c9411928dfee0f"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "prisma",
+    "slug": "prisma-upgrade-v7",
+    "detail": "full"
+   },
+   "sha256": "798460e22c7559064b1384f615b8346f354a71602b931d5b5762106fc82dd7a1"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Prisma upgrade to v7",
+    "limit": 25
+   },
+   "sha256": "bece73b68260c4504a7202c4ba817bad2ab678668dc2a9b9407cb12b8fdc23c0"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "coreyhaines31",
+    "slug": "programmatic-seo"
+   },
+   "sha256": "c716986918e04c8e69b751a4444dcbfb221b0834dba3abc3c90a9ee935d8f57c"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "coreyhaines31",
+    "slug": "programmatic-seo",
+    "detail": "full"
+   },
+   "sha256": "6a524447c32a6d30123823929602dcf9ce6826ad6804eafaf3146876c4b420c8"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Programmatic SEO",
+    "limit": 25
+   },
+   "sha256": "826f0cd5ec596e6bcf65c4ab74020554e4c0b5dc86ca280c20833712e7d03f19"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "vercel-labs",
+    "slug": "vercel-react-best-practices"
+   },
+   "sha256": "9a085250719f3d3aeda23e4831322ba5ff55e7c74cdf76d5778da298798eaae2"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "vercel-labs",
+    "slug": "vercel-react-best-practices",
+    "detail": "full"
+   },
+   "sha256": "be8a5f86b6bea6379a35bb8dfaf1de8a132970f2abc78eb84a32b5848313f3d9"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "React Best Practices",
+    "limit": 25
+   },
+   "sha256": "6b2d18f7367e7c267a64eeccc93d6f2536f67439b30e665077af00ccacfbc4ee"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "vercel-labs",
+    "slug": "vercel-composition-patterns"
+   },
+   "sha256": "ea18f4ce875e3abfb03e25461916458fa5cc17b2930d7da55cd58698252785ff"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "vercel-labs",
+    "slug": "vercel-composition-patterns",
+    "detail": "full"
+   },
+   "sha256": "051e0a6fd7f0ba01a33913fab8cd008eeacd8c21daee2a550958d4f3c48be15e"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "React Composition Patterns",
+    "limit": 25
+   },
+   "sha256": "ac15bd33719592494ccdd572b605d602a7c6c1b29fc43d855bf8974bf9377020"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "vercel-labs",
+    "slug": "vercel-react-native-skills"
+   },
+   "sha256": "0558f645ba137b8c71e62ed8727e198371d563f362ce7fc313bb4e6539087790"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "vercel-labs",
+    "slug": "vercel-react-native-skills",
+    "detail": "full"
+   },
+   "sha256": "7f1f3d4d1d0642901cf2c47ee2dc010bc602b714a2bd9802e0179bd7c2d9e777"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "React Native",
+    "limit": 25
+   },
+   "sha256": "6c602f843b452a940af82871a2f4530c0708f26cba00993eee5a1ddf48ef6c7e"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "vercel-labs",
+    "slug": "vercel-react-view-transitions"
+   },
+   "sha256": "579a3311e09e2aa6a9efdeae77afd2e127d11136b6749b259a5792d7ae0f9093"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "vercel-labs",
+    "slug": "vercel-react-view-transitions",
+    "detail": "full"
+   },
+   "sha256": "675d621959570d83baaa35de655514a9adf5e57ac9e2dc98c59cac0697176cec"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "React View Transitions",
+    "limit": 25
+   },
+   "sha256": "1992bc534e9c87f7671d42fc6c6d8d1c01e74246a63e5bd6d250b1bb75b90d15"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "obra",
+    "slug": "receiving-code-review"
+   },
+   "sha256": "b3de7e4913a4e39f2efe78c669d74f9f63e2c3bb4abb986e207cd9d73d13b4e1"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "obra",
+    "slug": "receiving-code-review",
+    "detail": "full"
+   },
+   "sha256": "3256a7ac56865f680c7ae756bf3ded39a9e5b1ff948637a87f225a3962622041"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Receiving Code Review",
+    "limit": 25
+   },
+   "sha256": "4badd19d2d980af3082f0a6954801867972acacb371fd855b7ceba1c7dbed26f"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "hashicorp",
+    "slug": "refactor-module"
+   },
+   "sha256": "4cc34b8b8d4078ebc8967c91500df4bf6be836550c0375e6c182d5e41f489169"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "hashicorp",
+    "slug": "refactor-module",
+    "detail": "full"
+   },
+   "sha256": "0e655a6e81b29214b028f1bd31e723c4fdbbc0b3b3a7173e28385a876ff7b1f5"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Refactor module",
+    "limit": 25
+   },
+   "sha256": "7ad1d28655a7e5be1db8192b8e4481b43e23e58e9c356969491b8758b101e55e"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "remotion-dev",
+    "slug": "remotion-best-practices"
+   },
+   "sha256": "8ddcafa29c63d7aa2177a3822a21fea4d0e909feb4e68cec63d517612e66458a"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "remotion-dev",
+    "slug": "remotion-best-practices",
+    "detail": "full"
+   },
+   "sha256": "26148f28f7d856e9cb995c0450bb7de4b39fb8262fb4c765ec9bf248df4c2b5c"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Remotion best practices",
+    "limit": 25
+   },
+   "sha256": "dcab64153aeac985c591830797cb21057126fc436c02febf61ee9dbde3f304d7"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "obra",
+    "slug": "requesting-code-review"
+   },
+   "sha256": "a2820be4769236a2f398047d4b81227d2f3040841df640654085d7b7e9d7b792"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "obra",
+    "slug": "requesting-code-review",
+    "detail": "full"
+   },
+   "sha256": "44e97a550f41d50bb0c8194781108a1e5ea38297a4bdf923911a6e82a283ec4e"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Requesting Code Review",
+    "limit": 25
+   },
+   "sha256": "cb00824997317e7273d55475b324a09fd14046f41fedecec434d9f61590039fd"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "getsentry",
+    "slug": "security-review"
+   },
+   "sha256": "9988bfc1ac2863a8661f958f36734576514ea81bb818debf2821f6e927172c0b"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "getsentry",
+    "slug": "security-review",
+    "detail": "full"
+   },
+   "sha256": "4de0761d820feb3a7f4873f0b29e4e1bfd6e38369ecc017552c25fa63114a2e3"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Security review",
+    "limit": 25
+   },
+   "sha256": "75cecf7a965ec62a99b0aa466797e4f30a7c5a9e1d388d3c3df68d49926b20e2"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "trailofbits",
+    "slug": "semgrep-rule-creator"
+   },
+   "sha256": "2bed5a34caeaecddaa5507e78492c57c6560887d6a9b462168bb67558e1f2ab1"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "trailofbits",
+    "slug": "semgrep-rule-creator",
+    "detail": "full"
+   },
+   "sha256": "ba52cd885e9b52f54684b058ee48657ae83e6e63b9dafa0eaa2e4c730680e471"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Semgrep rule creator",
+    "limit": 25
+   },
+   "sha256": "9bab97fd4c47dc607f9a496b62aad8cfd31f3a744236429ac892ec1041d3fc72"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "coreyhaines31",
+    "slug": "seo-audit"
+   },
+   "sha256": "6b75e1203f18f42bb7e5712a2f0a1a87d206205bea74ba4149cc396fa081716e"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "coreyhaines31",
+    "slug": "seo-audit",
+    "detail": "full"
+   },
+   "sha256": "a08fa41fd23d8b755fb08d68e3dc8d643b749232fb1c6f7c1e27b8b5c26562d0"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "SEO audit",
+    "limit": 25
+   },
+   "sha256": "2bcae64e87d97f13f3241cd28e97663bf481d4de62c9738068376606d4091ede"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "shadcn-ui",
+    "slug": "shadcn"
+   },
+   "sha256": "e782645ddc9b7c206b2fe203bc0a87b9301c82a4b1eb9e3e8db19575e8d70aa1"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "shadcn-ui",
+    "slug": "shadcn",
+    "detail": "full"
+   },
+   "sha256": "bb0b5a9bd528fd7a871b045e8949cda80e98c357fd27c814cb0938a4ca0a8719"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "shadcn",
+    "limit": 25
+   },
+   "sha256": "ce48e6e1097920737e95d55c9a8f14cec7b03d8b605cf19c84ed4fea3c1ae73f"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "anthropics",
+    "slug": "skill-creator"
+   },
+   "sha256": "fa39f6c2bb6f805f880e483142b84af0fd4da17f3a49620b91c8b20c885d9328"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "anthropics",
+    "slug": "skill-creator",
+    "detail": "full"
+   },
+   "sha256": "5dfd72e9a6bb814f9976859249658a13f2b97714229861081d14f7d2c00f60d3"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Skill Creator",
+    "limit": 25
+   },
+   "sha256": "b59ccbcf8064f13fc46135f7f70d06f517ebd06d1c9bee2625a4cca3ed25c673"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "anthropics",
+    "slug": "slack-gif-creator"
+   },
+   "sha256": "51a7b08d3f1f5896b2719dfcdb0d20a878d22a6a61d6fbe9e1540020b6db1415"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "anthropics",
+    "slug": "slack-gif-creator",
+    "detail": "full"
+   },
+   "sha256": "e712713d59316f890c5df5fb1ff71893828f114ed1c19b64e24b9ada14642ebf"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Slack GIF Creator",
+    "limit": 25
+   },
+   "sha256": "4771d4178f724a4d5c6f37da7d4edc5f4c80b3dec38cc25db35ba1abb3bcda2b"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "stripe",
+    "slug": "stripe-best-practices"
+   },
+   "sha256": "38c915888bf3962d900968b65d980a432a01477401c0907fb457dceaf63bc37c"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "stripe",
+    "slug": "stripe-best-practices",
+    "detail": "full"
+   },
+   "sha256": "b860d4def138c9d5c931d1ac6331c955396e2c4f75626ce93b3bcaa5b20a27ef"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Stripe best practices",
+    "limit": 25
+   },
+   "sha256": "00a4a727f9b2a0f590021be23cc13b0742abca355734d21b3b442f70f795f914"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "obra",
+    "slug": "subagent-driven-development"
+   },
+   "sha256": "b05c61f69573875f36c82c4dbd2e0525804dd74d02c9b4912c2f0c87401dce4e"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "obra",
+    "slug": "subagent-driven-development",
+    "detail": "full"
+   },
+   "sha256": "6092ff0badbf86e6ff8269bb5416628b943a42fac507236534d35483b663e5f9"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Subagent-Driven Development",
+    "limit": 25
+   },
+   "sha256": "53b398187888d900fc0ef0ccd70f8789f3415d958e62353b0d81d8093ae892cc"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "supabase",
+    "slug": "supabase"
+   },
+   "sha256": "ab7d0129d16169a00d33e7b5a66953e47644776d6e49e4dea51980f4837bcdfd"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "supabase",
+    "slug": "supabase",
+    "detail": "full"
+   },
+   "sha256": "fbe78fd2b290db68204c36e3609293bb4fd7021d87c586c68cb5e85fc11952f3"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Supabase",
+    "limit": 25
+   },
+   "sha256": "fcbc54a25dcf3d392fc0c1b29c1098e3b5ee0cacecf43f9a3b9b3ac9c5116f05"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "trailofbits",
+    "slug": "supply-chain-risk-auditor"
+   },
+   "sha256": "5d28e4be27a8828320bc78ed3dc05b4279916494b42c436f288cec3d04cb0739"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "trailofbits",
+    "slug": "supply-chain-risk-auditor",
+    "detail": "full"
+   },
+   "sha256": "93026fc03198f8b0059ebef44b8ae191ed7d7a959031b9c1e92d3cd2acdc7e39"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Supply chain risk auditor",
+    "limit": 25
+   },
+   "sha256": "9c4b06438909fe839aea164d594ca1a1a32c09f548a2dfea3eb53b1b55f3ea7c"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "obra",
+    "slug": "systematic-debugging"
+   },
+   "sha256": "6fb931178100b097b2232ca1e76ae6080ab609774cdb97e67093f9a394dbfc31"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "obra",
+    "slug": "systematic-debugging",
+    "detail": "full"
+   },
+   "sha256": "1c5006654212f658526da54b068e677a2e7bfc5e8fcc3503242a85ee993a6d36"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Systematic Debugging",
+    "limit": 25
+   },
+   "sha256": "3bdb5f65498070eca7e05a1857c4505d3ab6d71fcee7b1875a0895b6c30d3fd0"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "mattpocock",
+    "slug": "tdd"
+   },
+   "sha256": "ad2f5dc7095b4b0bb6bd18801390c1e92bf8fd9e6c279f6968224cd661913d88"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "mattpocock",
+    "slug": "tdd",
+    "detail": "full"
+   },
+   "sha256": "ac3207237b879a2ee1c8eed4b392826e25be80f0813dfdb13e4c5ff2b2ee369a"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "TDD",
+    "limit": 25
+   },
+   "sha256": "bf7231d6d24fc2c42ae130869454a2575325dbc315966d1a3b2af315f57f9f6e"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "hashicorp",
+    "slug": "terraform-policy"
+   },
+   "sha256": "8191cc8c57d45bf9ece10005eb37634ff0e9ed1aa8eaf4aa54ea604dbe8c07a3"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "hashicorp",
+    "slug": "terraform-policy",
+    "detail": "full"
+   },
+   "sha256": "7d971bf5ae8b63cc87910feb4eebe54d353a5b06b4760243bf32ab629a3c0a51"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Terraform policy",
+    "limit": 25
+   },
+   "sha256": "5b4e4b22346921a4760130d6f7c9dd81642d97dcf2660092cd1441e5d4456ff4"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "antonbabenko",
+    "slug": "terraform-skill"
+   },
+   "sha256": "4153f0d3816e55d8a37a3a83d994cd9f42787b5ff86dca508b5e6b64258cd7ea"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "antonbabenko",
+    "slug": "terraform-skill",
+    "detail": "full"
+   },
+   "sha256": "bd8d2c58524e7bcd4306438e8f7f8ef0ffff1af57552eb3ac739ead659a3ea8d"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Terraform skill",
+    "limit": 25
+   },
+   "sha256": "67250512618592f1c75af1817b8f1597a030b8c98a3d382ab54863146d9be301"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "hashicorp",
+    "slug": "terraform-style-guide"
+   },
+   "sha256": "5c24fb32ea142942d72378c0067e3d123296ed88866b5ed11e7d65d21515bbd8"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "hashicorp",
+    "slug": "terraform-style-guide",
+    "detail": "full"
+   },
+   "sha256": "d3c2a22d928322ced6be92adc18072d53b50772baa99ba02da4043d8d8195671"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Terraform style guide",
+    "limit": 25
+   },
+   "sha256": "b81d539c909591e65511802ca000a9b89a89526d583c5c4bf2385c293e656850"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "hashicorp",
+    "slug": "terraform-test"
+   },
+   "sha256": "412b1b77f5b9695a81dcce0e43b2672b5b89ec4ea4f057338485784e6c9d53d5"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "hashicorp",
+    "slug": "terraform-test",
+    "detail": "full"
+   },
+   "sha256": "ab651aadfc45632221ee8499ea9fbcb62cb38cc0f27fac9f0eec85da32e8c6ab"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Terraform test",
+    "limit": 25
+   },
+   "sha256": "ec221c5cbb2164c9b5aef597f0b605083b11f8e02387c3e0c822feb5099c27ff"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "obra",
+    "slug": "test-driven-development"
+   },
+   "sha256": "26e310bace0d6c7ee4effabbf42dd5ccb81eae1024849201d4be2035a8fbe6a3"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "obra",
+    "slug": "test-driven-development",
+    "detail": "full"
+   },
+   "sha256": "7e0a719cd566105c8ddac2094a0bb5f91f60a37ea233d03e6edf555c3baff5bb"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Test-Driven Development",
+    "limit": 25
+   },
+   "sha256": "de0e3bfc8c174bb738aad1461fdab4ec84164479ca5052733663a88382d0ba18"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "anthropics",
+    "slug": "theme-factory"
+   },
+   "sha256": "43fe41f19f255f8919b62b2714906ab8569a52b58fc357e57211eaf2e4149ae9"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "anthropics",
+    "slug": "theme-factory",
+    "detail": "full"
+   },
+   "sha256": "db2c095fdd6c60e3449a4fe002ffbdb04a7a6887b6b704ed3a5c2c13a4f32752"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Theme Factory",
+    "limit": 25
+   },
+   "sha256": "d95132dd86f6fd51d6aea397facd6d9c289de39c702af9a0eeadba169dba6e8e"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "nextlevelbuilder",
+    "slug": "ui-ux-pro-max"
+   },
+   "sha256": "8b48b61d4529b728276b2b17c0bfc878e51f0c0bf818598fa8dbb6aa312565e5"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "nextlevelbuilder",
+    "slug": "ui-ux-pro-max",
+    "detail": "full"
+   },
+   "sha256": "e8b09cd2535e28c4b56dc11409af10add8b2f48047fd96c6b6f343261247828e"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "UI UX Pro Max",
+    "limit": 25
+   },
+   "sha256": "06efa324662b437804d9ef2a430570a0d940c4324438eb43601f5c5c587ad507"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "obra",
+    "slug": "using-git-worktrees"
+   },
+   "sha256": "e8c45b7b06513d65f55603f469c8c3481650e0746aa720923ce73db514cd55da"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "obra",
+    "slug": "using-git-worktrees",
+    "detail": "full"
+   },
+   "sha256": "e6f2eb9212b4af9a169ec94f467fdab2d8c9414919e7d5b6e4184a44dd7d8289"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Using Git Worktrees",
+    "limit": 25
+   },
+   "sha256": "9659125914e4ed65731715504df753840d973faf2b7565b6f65463f4e9a9acd7"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "obra",
+    "slug": "using-superpowers"
+   },
+   "sha256": "1d6479cd47621859769b34e8bd6e021bbf244117943d12ae5d09bf7ff7691c1c"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "obra",
+    "slug": "using-superpowers",
+    "detail": "full"
+   },
+   "sha256": "5aadc306df338d64878bbf1f1ff23a70f36a7dcc6d68d837dbd737acd508be27"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Using Superpowers",
+    "limit": 25
+   },
+   "sha256": "77f52f7f3f289de1ed7fdbf3c4e6ae73c667b80fd7bdeff52b743eeefea9cd8a"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "vercel-labs",
+    "slug": "vercel-cli-with-tokens"
+   },
+   "sha256": "c8e47ba2722240422a14887cfa0114d68eeb2b65004c2f5616156802419f283e"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "vercel-labs",
+    "slug": "vercel-cli-with-tokens",
+    "detail": "full"
+   },
+   "sha256": "0fb82657809a35a650eeec6966889c6fd76c7e7ed8fc502d950e00dd8d2503fa"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Vercel CLI with Tokens",
+    "limit": 25
+   },
+   "sha256": "84bae1e200792c61437a20fb672e47b00c4b938b8f59efe1103341dc5e819d79"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "vercel-labs",
+    "slug": "vercel-optimize"
+   },
+   "sha256": "37f8db93203e652333d981da2575f858adecc20ba17d686b18aa163e56eabd8e"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "vercel-labs",
+    "slug": "vercel-optimize",
+    "detail": "full"
+   },
+   "sha256": "660ac7739ec9bff1e769baa5ebdeb8e40a7746f659f3545efcc465f4b2c07ea5"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Vercel Optimize",
+    "limit": 25
+   },
+   "sha256": "4775500a6835d44b2ca4fe61fd3b697f44b8e096be7e08307d10eb074e42c4ac"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "obra",
+    "slug": "verification-before-completion"
+   },
+   "sha256": "4db43ff52838ba8f8f8e430d5377ad7b8c6bbc7270a805bf94a5480e0fb0948b"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "obra",
+    "slug": "verification-before-completion",
+    "detail": "full"
+   },
+   "sha256": "143c560fe28771ae82a1ba3978ced3219460cfeb5f36a53dd6b3a059e9fe51be"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Verification Before Completion",
+    "limit": 25
+   },
+   "sha256": "167089a5168553d78271c942a96ea413ea4051987411ed0f34da3e7179599ba7"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "bradautomates",
+    "slug": "watch"
+   },
+   "sha256": "dd20c7310100d4980459ccfda57955b2d45c269572151e62d4e13d6ba3fd7e02"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "bradautomates",
+    "slug": "watch",
+    "detail": "full"
+   },
+   "sha256": "65bb8c7e451c457c123624a173d76c45b9438328781ad06ce8d4b07717e3dd59"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Watch",
+    "limit": 25
+   },
+   "sha256": "71435420177d2123b0e3bde551664383063982dd29c066b7e0066d6bdf650811"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "anthropics",
+    "slug": "web-artifacts-builder"
+   },
+   "sha256": "0accb7e3b4b69d1295d58d370968e4ca42090526d579a045b721c281c6d0e019"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "anthropics",
+    "slug": "web-artifacts-builder",
+    "detail": "full"
+   },
+   "sha256": "3f4ab2666e8688664c470ffde44afdb95de2162d120eb02ab3a1218ce957281c"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Web Artifacts Builder",
+    "limit": 25
+   },
+   "sha256": "e4a2b0176083904a5a2b15a2870e8a4bb9454e28e90674920967a471cc3d834a"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "vercel-labs",
+    "slug": "web-design-guidelines"
+   },
+   "sha256": "596d3b57ca3095c469e59adf1e97547f0bf7a14f66ad05ebaf4079ea42f7640a"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "vercel-labs",
+    "slug": "web-design-guidelines",
+    "detail": "full"
+   },
+   "sha256": "4c4db60920ca8f4c41e54db3ddaab15832a7225bdda7b9783682641c2f5427fe"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Web Design Guidelines",
+    "limit": 25
+   },
+   "sha256": "95273b89e5a260fd8f344f95055b00663e5d95002f7383825afc1f58c377353c"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "anthropics",
+    "slug": "webapp-testing"
+   },
+   "sha256": "9bf443f492a95703cfd0ab9dd333b1f008324f49026836f435e18359b2b02158"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "anthropics",
+    "slug": "webapp-testing",
+    "detail": "full"
+   },
+   "sha256": "4b5bbc3c83474a9aafe2170b3e34dbf58c8bd5c1e1ef8bcaa3ac0e2d0e3598f2"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Webapp Testing",
+    "limit": 25
+   },
+   "sha256": "69e8197ea68c6398c9e2f1b09dd4f92ac1ce32424cdce761b0a1886eb6078bbe"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "cloudflare",
+    "slug": "workers-best-practices"
+   },
+   "sha256": "15d5fba5cfa9477d13fbc872f21eb8ecc754ae347117890da8be2be4d1ed3711"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "cloudflare",
+    "slug": "workers-best-practices",
+    "detail": "full"
+   },
+   "sha256": "a7b9666d7f303fcea94b637edd35b0ee029a6c7d877bc4b0cdfba0587cd79517"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Workers best practices",
+    "limit": 25
+   },
+   "sha256": "34bd33a7854bda6bc8af576c67de264c75320f7cfedc2847b58a0873b5e31287"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "cloudflare",
+    "slug": "wrangler"
+   },
+   "sha256": "498221c51c61bb009e804d16264bdc23e77d1a4a71147c304004a4e34bf5917d"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "cloudflare",
+    "slug": "wrangler",
+    "detail": "full"
+   },
+   "sha256": "8c54b5f07a698f74a7d71189a50acd3692ba31c351aef6a597ecbdc948e9816c"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Wrangler",
+    "limit": 25
+   },
+   "sha256": "f00f36281cf197bbcc505a9542c7e13f56ff9ebb4368e28bd09f09808022f345"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "vercel-labs",
+    "slug": "writing-guidelines"
+   },
+   "sha256": "29e555b70a175d79d56dd473a9a1451c263b340343b182c26c8b33bc88ee8c33"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "vercel-labs",
+    "slug": "writing-guidelines",
+    "detail": "full"
+   },
+   "sha256": "c188962678f96bd1275fcbd1b263ad9ea529b24007b3b9dfe9810e70df3c2838"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Writing Guidelines",
+    "limit": 25
+   },
+   "sha256": "41bb24090d946c9b6d4b7fd68a2bdf17367225986248e601f39f9c623ebab63c"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "obra",
+    "slug": "writing-plans"
+   },
+   "sha256": "a587c73202139b95f76ccae53bdf6591d3b071f2070a96b17bf3d1f2b2e697a7"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "obra",
+    "slug": "writing-plans",
+    "detail": "full"
+   },
+   "sha256": "e5139958e900ca8f5dafe53f1c0db4b7cf05023d8684bcefd20d5b90a1367d57"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Writing Plans",
+    "limit": 25
+   },
+   "sha256": "ef9ea7596a76810cb591d2bc39459af69ca6343e2e5aa3ebd2493447285eb4f3"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "obra",
+    "slug": "writing-skills"
+   },
+   "sha256": "9caeadfdb16c9282842f2e0e3a7c71ad1450fe9e6b95c2df57dbfbf355d7f92a"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "obra",
+    "slug": "writing-skills",
+    "detail": "full"
+   },
+   "sha256": "862021a0f6f70ff816851980eeca7f8b6ad31d1e6d398800ac23d41dacb10888"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "Writing Skills",
+    "limit": 25
+   },
+   "sha256": "72fdcd327624740ce741ace37728211cfb10d1a76fbd0f167818171c552766a8"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "anthropics",
+    "slug": "xlsx"
+   },
+   "sha256": "9bbb2f33bfce7521fe15544adc47cb5de6b59da59958390960569e9cef1cf1fc"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "anthropics",
+    "slug": "xlsx",
+    "detail": "full"
+   },
+   "sha256": "6a54d55c46fd4152bab21c48cc3c7d61a1bf6feb6bd431b53b584615a3500958"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "XLSX",
+    "limit": 25
+   },
+   "sha256": "9299a59d311d3361304bc6fd87e3decacf1eba7804a8cd7913d23810ebc87eba"
+  },
+  {
+   "tool": "get_skill",
+   "args": {
+    "owner": "nobody",
+    "slug": "nothing"
+   },
+   "sha256": "578d16f04cb2124b587633737586dc424a0414d4b83fc66aeca33b5d70173f97"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "database"
+   },
+   "sha256": "e5b67f97effe93d94b217253cfaaf3ab1b278438cdd7b2bcc5ef1f95ae2f0140"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "browser"
+   },
+   "sha256": "106f0520cfc62caef33deb64a796617a7e8a8d4bfae8ddad10a781c27c559c33"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "github"
+   },
+   "sha256": "8910a4ba5cc575e131d125b982724926f7a29d4b59f52c606ecf3b61658e95fe"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "test"
+   },
+   "sha256": "03eb5e19539e4b7a7467a9e3d86ec04e363b04c75ce6eeff148e6b7a5f77df72"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "docs"
+   },
+   "sha256": "2ebfdc7fa64adf6580c5de43497cd8d9c437d35da35d8563f36b09f6c720c38b"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "design"
+   },
+   "sha256": "847d994e192f730e41c6823daa95a0f0d36a9b3cdc9ac5a90768686bf992da09"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "deploy"
+   },
+   "sha256": "164c918ea51d839b057624f7e0c07574c1914657357b3f457f31ee4b823b24ef"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "search"
+   },
+   "sha256": "6df217b84249ee4f4b33aeb332ba4fd7a254442015f0bcdd0d6a4e03d600c0d7"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "pdf"
+   },
+   "sha256": "226d68ee48d5492b7cd499171f086e3a386a7286a97e51bddb5a64fe659a09c5"
+  },
+  {
+   "tool": "search_skills",
+   "args": {
+    "query": "zz-no-match"
+   },
+   "sha256": "2584e07a94a9c042a6c597c5a70949ee58d5998ec123f00ce4010cf00d9d607a"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "apify"
+   },
+   "sha256": "829c9d2c80cb855ff17294e36ac794bb35cc5d564b9bddaf1d6f863b4b39c9f9"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "apify",
+    "detail": "full"
+   },
+   "sha256": "df1ca57b16d1b36d3bba46411296c6d875cf4459b86238ad33a08028d74c407d"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "Apify",
+    "limit": 25
+   },
+   "sha256": "8de20af6492003177df2c56a31272c88676659ecd123f57ab4571820e07da20b"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "atlassian"
+   },
+   "sha256": "acb62096425852e569caafc6a244a96f0bde47a21682fb94ae79e22aa0c9382e"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "atlassian",
+    "detail": "full"
+   },
+   "sha256": "b205ac5e2a2091efd8b69e3f257ee9df54f56b92d58c5ef7c841c50f8c564649"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "Atlassian",
+    "limit": 25
+   },
+   "sha256": "2bc37bd0ee5275f5cb5fb59e990dfdecf05ec39dc7451860c885b3ff3921fac8"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "awork"
+   },
+   "sha256": "fe51155494689ac20773729806b10a9d6348c66e34b0d69c691e28cdbf3e1728"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "awork",
+    "detail": "full"
+   },
+   "sha256": "482ee530fdf608d4997f96a756ffbb67d8f7c0eea42a69ab8648dd89e63a3149"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "awork",
+    "limit": 25
+   },
+   "sha256": "5923eabc609bf320e06b8d373e1c66216a4287089f3da8cd40bd66de3eca2129"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "aws"
+   },
+   "sha256": "9e60dd21bddb489d8c7ee76ded5c1f5de93c3e03bbcecd5fde495a0d5a221566"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "aws",
+    "detail": "full"
+   },
+   "sha256": "3f08ad677b0a1d1c6097b0541bf17a75e92d356e47c971af74154c4b99f4b2c2"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "AWS",
+    "limit": 25
+   },
+   "sha256": "23f919a4d64161aa57084a454b8e56b170a5675aa2a52e76a2666ebe00987898"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "blender"
+   },
+   "sha256": "ba089460dd8044884cb4adb42e90b8e6acd81100168dd9dbea72197fbea2ef4c"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "blender",
+    "detail": "full"
+   },
+   "sha256": "8932d6c60291830612d95d090c9dd7565bc5d725080c24db38ea49aaa4fd2dfc"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "Blender",
+    "limit": 25
+   },
+   "sha256": "b73d7a606213cc224d9df26a3dcf84a803b9b73baa3c2346de9dc190259bc6f3"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "brave-search"
+   },
+   "sha256": "91b24818a96d367aac42d96897a8dc65ed25adeb713881995e18b2ca5e1d4778"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "brave-search",
+    "detail": "full"
+   },
+   "sha256": "5da110042ff50ad0b840fbcb496ea04eacd854fdbc4c02e9d617260ae332c2cd"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "Brave Search",
+    "limit": 25
+   },
+   "sha256": "dfe73f50d139653883c7a1c481e8e0ab141221cacf2b9df7b2ecf5a23b4c68a7"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "browser-use"
+   },
+   "sha256": "dcb3113cd2b08830bcf0c1e5db75d12191b07babe0bd9ef18e1ef90f322685ca"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "browser-use",
+    "detail": "full"
+   },
+   "sha256": "3e14178209635594ec6a45895e9739ff8003d4c0ca0c7250c7cf98953a141578"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "Browser Use",
+    "limit": 25
+   },
+   "sha256": "b1797bc0796c763bd01000891b37933853f6b9b9498eae77474bebf8b4ba07fc"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "browserbase"
+   },
+   "sha256": "607f99b58bd11786efc540ba34c2dfc4d29c1abf70e818aaf3d9af1074da51f3"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "browserbase",
+    "detail": "full"
+   },
+   "sha256": "382883b12c254214ba0590dfacf9778fc4fedc254fde4d1037bb3856234ae71b"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "Browserbase",
+    "limit": 25
+   },
+   "sha256": "d98d2bf6ef19f963270717811564d9b7e143f89a4c5b245c44444217be3f5be1"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "chrome-devtools"
+   },
+   "sha256": "71e610f2b538f52fc4fd8b82b07e5f830500d9d9aa1974db0cbe18a8c1f61748"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "chrome-devtools",
+    "detail": "full"
+   },
+   "sha256": "f121823fd883931492fd333bd4781916ba23ac88a7e0722a335da806ffaac61b"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "Chrome DevTools",
+    "limit": 25
+   },
+   "sha256": "7510f9098955f542c8fd6ce04334c8a79a58f2fa6e214044011966501a888c05"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "cloudflare"
+   },
+   "sha256": "1804cf1c6ef7908acae1c80bdac439a8a1e6ab7b8d4bc977b239a147aac4a8bd"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "cloudflare",
+    "detail": "full"
+   },
+   "sha256": "49875b28e8df38b34223a886782f2d9ce8e469b7564d2cb187ce21d7895f0981"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "Cloudflare",
+    "limit": 25
+   },
+   "sha256": "dbef67200803f15735febe0e451a4c012531eaae02642d24fd2b782d09c628ac"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "context7"
+   },
+   "sha256": "740b4e6a18ed7ffa7c8727cc4a1ff20a7902978f39ca0ea3abe103ead9c18c69"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "context7",
+    "detail": "full"
+   },
+   "sha256": "7cff07b277984fb7af097869359607622d09372cc0e467559ac90b0c6f008135"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "Context7",
+    "limit": 25
+   },
+   "sha256": "cad193cd889e46511544a52b87fd6a839da44d960238d5a5a1134b9f1018a036"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "dbhub"
+   },
+   "sha256": "282718f9170fdb4f44c33a03c84c214cc2cc9d4f49715d75561aa550f856c651"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "dbhub",
+    "detail": "full"
+   },
+   "sha256": "db25633fd57502eca973607ada964ed2d25a712dc0968554742c17fa710565b0"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "DBHub",
+    "limit": 25
+   },
+   "sha256": "53d065eaefe71fc786c4559a2e2406ba04123eadfc952763baed73f0b152e1dc"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "deepwiki"
+   },
+   "sha256": "21cde4293be7be31ab84fde51da87df4439acfaf9f95d74684d452ca385016ac"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "deepwiki",
+    "detail": "full"
+   },
+   "sha256": "e5f3f494ba7e68f6e01ce6e80968cf152ef644ff3ae5713d7da76f987c5f4fd9"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "DeepWiki",
+    "limit": 25
+   },
+   "sha256": "f6e4f45a67519b73717fcbd331277d6ed908134ee38faf460c659dcd4b77f3de"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "exa"
+   },
+   "sha256": "f66172e4d4265b624a56537da9ebcb963d5b9a3586c535c594bb23b95c097f7b"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "exa",
+    "detail": "full"
+   },
+   "sha256": "e8ec4d225162591c9c2abf5d5187de01f38607d81b15e94fe9b5deebac2370cb"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "Exa",
+    "limit": 25
+   },
+   "sha256": "6f559f2627bd549ab98cbca270d85c1ddc7b683546580339e306670cd9672b3e"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "figma"
+   },
+   "sha256": "679aec5f485a5e4f1d703a0d765bd76f9120db1c19b6e32c8cd2c1c03d63acf1"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "figma",
+    "detail": "full"
+   },
+   "sha256": "c9cebb8948ab15a0adef9d5a20faa757d1e4b73dd05a12126bf88cb150825aa0"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "Figma",
+    "limit": 25
+   },
+   "sha256": "4fdd3f020bbabff25aaacc4bb5db5ea478bd2199299c0343e9e118283ba8c8be"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "firecrawl"
+   },
+   "sha256": "359364ce0a869372ac61ba074f61dde59a983c4dd54cc4814026f44a65f60bb0"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "firecrawl",
+    "detail": "full"
+   },
+   "sha256": "6ca0d46832990dba8f5d58e7b6636b13d7b5a42d2d948e5fbd4420ab0fa4a25c"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "Firecrawl",
+    "limit": 25
+   },
+   "sha256": "d46ee8b062298d9525881b9a2797089b9907ae019e4e33f127fac7c085078465"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "github"
+   },
+   "sha256": "ad1a7a1f77ec2af4235c4a0da285c7e3014b897d8e3c5b84bc61d573b5131458"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "github",
+    "detail": "full"
+   },
+   "sha256": "5fbdc88c61eaf986e1227326eeaa5c7e4ec3e34c08413259a2b9609512dea26f"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "GitHub",
+    "limit": 25
+   },
+   "sha256": "3f65c0cb517b0f5e016c4338146d185cb58dd03c9bf3a79e4c6c9ecb349e69d0"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "gitlab"
+   },
+   "sha256": "89d6db08522cb6825d2aae8b09021da2ef14dec4cb26ccc9ff108dc05450893e"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "gitlab",
+    "detail": "full"
+   },
+   "sha256": "80814bc2661945e3fa550e9c349837796bf76406b244021d00141011357cb468"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "GitLab",
+    "limit": 25
+   },
+   "sha256": "8ce87bfa5d94ed98510e50ba3b044ead1c82a7991f5f6b31bd12db74dd58d23e"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "godot"
+   },
+   "sha256": "bfd7564b163f55a9f7d3d7d033a00e6f9ae9f85a4ffdbf3abc559bdcdbddd8d7"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "godot",
+    "detail": "full"
+   },
+   "sha256": "ad39142bdcfdba4a7aed6d863ff67cf16d5409a94f0845cd04b92a28d7b2c983"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "Godot",
+    "limit": 25
+   },
+   "sha256": "b0f21d5446750c76f9d38250b655ba66dc521571d2e5f3200cf09e805880e77d"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "jina"
+   },
+   "sha256": "cc51653aa46eab873e373aa7a7bf72c9c8885d7a0edf2266d6566641bd6c0cd1"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "jina",
+    "detail": "full"
+   },
+   "sha256": "9147a8835b64e54437b87764daa985bc6ae79339acd3c10a5e20556a68055613"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "Jina AI",
+    "limit": 25
+   },
+   "sha256": "7ed81e854c9585a3d6db15c2175273167ca92990068f98c271346e57ac34bcde"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "kubernetes"
+   },
+   "sha256": "2f05e81631d798ebfba3fd2f616287b5f7e2f7e63c3021592d157036f91f24ae"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "kubernetes",
+    "detail": "full"
+   },
+   "sha256": "86886bba955254e93159524fa881a99545aaa65d8ff5cba5649e9e7a3c19a443"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "Kubernetes",
+    "limit": 25
+   },
+   "sha256": "10851f87162a441affff09f21ec4f0ea5d7159a58d458f1ab0dcd17a5515671a"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "linear"
+   },
+   "sha256": "b0ed77394cafbb44645fdbf469bf580070fbaa20ee9c18636d53598050e81592"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "linear",
+    "detail": "full"
+   },
+   "sha256": "7bf5def5209795ec941013f9962c802c5520eda486c444031a76608c53766bae"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "Linear",
+    "limit": 25
+   },
+   "sha256": "f36bc5f4166608652dece837e12ca0f21fe19a3ffb9a16f198c4a3365c3de8d4"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "meistertask"
+   },
+   "sha256": "374a644d3a759f72e9de555c831274754b01c0f78afa30b4e6c75da6176277c8"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "meistertask",
+    "detail": "full"
+   },
+   "sha256": "6e95afce3fef4e7df61464fb29082a81d858c863bc3c18922249d96d5a72afcd"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "MeisterTask",
+    "limit": 25
+   },
+   "sha256": "f028d506671a5517a5e23c756b7bcfd8cebbc6b610d73b8370851d29465af6b3"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "microsoft-learn"
+   },
+   "sha256": "9820bd1dc93b30664dece929cb21910afccf0ac4397d97096e493f957f299102"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "microsoft-learn",
+    "detail": "full"
+   },
+   "sha256": "dd032a827020da7ff0f8398f9e95f2981dda88364b40473c5ae878f9ec69c7f9"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "Microsoft Learn",
+    "limit": 25
+   },
+   "sha256": "a398f7a49be06fad1d587aa0eca6b9b3754b29b269e577522658e28fa014003d"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "mindmeister"
+   },
+   "sha256": "60c006d76b24b59a9eb1b98fcf690d533940d822c4962bdcacd4dc781fd1b2f9"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "mindmeister",
+    "detail": "full"
+   },
+   "sha256": "b07b9c23da03e2f8d58c2f80fd030fa71ea2f6bf5ce293e2bfa75a91127bc3dc"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "MindMeister",
+    "limit": 25
+   },
+   "sha256": "f1e5547003b59b02d00b4ddeee23f1569d823a19231797cc9cdbecb3d4646b0b"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "mongodb"
+   },
+   "sha256": "05f12e9cd7ac27fb2ce4c9a22cb9687ba5b0d8b491e830f625604a78364a685e"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "mongodb",
+    "detail": "full"
+   },
+   "sha256": "475b779203ec4f282253bf5b105a879648818184a0b8e254ecb3930fa19a0ee4"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "MongoDB",
+    "limit": 25
+   },
+   "sha256": "648efe2a837031622f1d3406bb5818713abba490f42b3b2361ec93fe9fa72ccd"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "n8n"
+   },
+   "sha256": "f5632f2a0a328bbb6c8603159c48d51797c27ac249c2f7b1ab7d3b752da48b43"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "n8n",
+    "detail": "full"
+   },
+   "sha256": "12e9a5cd15d067ccb8fa5fb04d748c20566e4cf7497734de64b12f9432a001d8"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "n8n",
+    "limit": 25
+   },
+   "sha256": "3230c1e71d4848562f60905dc8e7b9b703c40b3f26c4f5bd9ef26c549ecac15c"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "neon"
+   },
+   "sha256": "bb2e979ab16d7a6978c1fba9964224aaa9da3fcabddb9a62d142c1ef150645aa"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "neon",
+    "detail": "full"
+   },
+   "sha256": "d930152550c690517c68106f547a98e9509b7b93f45355e78a6a67d576a9e678"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "Neon",
+    "limit": 25
+   },
+   "sha256": "2ee38834e201b28099ae789c636e92b692aadbc05d9383378902227611658107"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "notion"
+   },
+   "sha256": "28c7ac5a49ae21d8782a5e38be1c6bbe85faabb9964cbfc2a836cd68c342f927"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "notion",
+    "detail": "full"
+   },
+   "sha256": "466433e0f2964e98c87857271014576aabb1fc1c57a52e307572adcca91c1dce"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "Notion",
+    "limit": 25
+   },
+   "sha256": "7dcdd98a716e9abfafe87bc02c3da16784824de9ff4886fc53bb87a1a035e55d"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "obsidian"
+   },
+   "sha256": "e7ef6345dfa04b7fddc053fba189dec1d0a37b42b4113dc51c021bd5b5dd6b2f"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "obsidian",
+    "detail": "full"
+   },
+   "sha256": "18f89e3f2810149f00f7ed78c0c52285e39b571b0352792ef7e138aa9d3b9eb8"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "Obsidian",
+    "limit": 25
+   },
+   "sha256": "5b1418520118def292389207760db4c425d8a4befbf6ca02eadd410cfa94b2b1"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "perplexity"
+   },
+   "sha256": "823ac64d4b7f05cc7933dafd02aad61d2d986c0e292873cc1602e91a4cd58f6d"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "perplexity",
+    "detail": "full"
+   },
+   "sha256": "f5f28e0a630ef0456ad7337608621bdfe4a1730aebee6e3426b51ff79aaf302a"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "Perplexity",
+    "limit": 25
+   },
+   "sha256": "efd2d37a470677a596d6faffad7032055a5790e50cce755d057905d54248350b"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "pitch"
+   },
+   "sha256": "52a5d911a6d5cb6279494964e12eb074491a90a92739bdbcc6dfa7a4ebba179c"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "pitch",
+    "detail": "full"
+   },
+   "sha256": "d36d07444ca73050f5f7ed00b216daa500345f2b5102cd24c6cc5829f125ef78"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "Pitch",
+    "limit": 25
+   },
+   "sha256": "d032129de73340dadf0ad5612af2f4efc8a11b23a8b63c05adb134f11042c0c0"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "playwright"
+   },
+   "sha256": "0d069d1e2fe5f679c13cd64261e00340894996520975090dd0a740013f85ed18"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "playwright",
+    "detail": "full"
+   },
+   "sha256": "8c23f2a283d81945778d26240be0d31e654d6253a46b80b2f195fbff2c0262e2"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "Playwright",
+    "limit": 25
+   },
+   "sha256": "772e9b77392405074547129e9fc260f933177c2d38d22550aaa41758fb56890a"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "pleo"
+   },
+   "sha256": "96923019dcbf62895fcd3bdcfd835cc9c011e21cb1f029ee40f945726da5b6b1"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "pleo",
+    "detail": "full"
+   },
+   "sha256": "36616745d0d848b071d617c48829ad87d1c276742c8b6b00c7bfca3bdb884d2c"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "Pleo",
+    "limit": 25
+   },
+   "sha256": "6ebdd10f0476ea88b1889652664f2b029b35faf3750e36f32b29c657a5bde280"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "postgres-mcp-pro"
+   },
+   "sha256": "56337430a0e7a0e61abe831273b3a9cd740079b3a93214b61e901e9fca076199"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "postgres-mcp-pro",
+    "detail": "full"
+   },
+   "sha256": "3ab6064e0b6a315a212f76a85fc58e5d67f029ee1939ba9e124dfde995c168a4"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "Postgres MCP Pro",
+    "limit": 25
+   },
+   "sha256": "16358f15e68e277a4a725754cd16aad0fb5092d1a192c1cf1b04ead65b43c841"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "qdrant"
+   },
+   "sha256": "e198092283f4673e005b7a6d03c2d55b4d6095e4705923356edaf6a3adcbc94a"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "qdrant",
+    "detail": "full"
+   },
+   "sha256": "35194d72277053e2cba394f25da62bb8af36d09f07c6be1d9d68497addbc0844"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "Qdrant",
+    "limit": 25
+   },
+   "sha256": "301e75bb7c4ed57d50230fa0b9f82606887b6faa2a309f7c928d70a7773cc00c"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "redis"
+   },
+   "sha256": "0000c0883e4fc52768790dcf6fa498d193271d296a61f317e4f54fc0bb82682e"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "redis",
+    "detail": "full"
+   },
+   "sha256": "6852f6eb3a308873b2c1daf45be2913fa98c30516dc8fd4cb138192bd265a1bb"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "Redis",
+    "limit": 25
+   },
+   "sha256": "b3ff8505a1357da59e9ac4a8a3f1f7c32525e8322c30bdc30518f9e31041f59c"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "sentry"
+   },
+   "sha256": "5ec2b2417dc595c2ee1ea3386ea40040fd1e6effa1488a2ca6fbae6811383ffb"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "sentry",
+    "detail": "full"
+   },
+   "sha256": "e1d68eddb711b024cdca4b00feb54afc35fa85eaeeeb6f3d465898ad23af7104"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "Sentry",
+    "limit": 25
+   },
+   "sha256": "e4119ada4f8fda7b7197118fe21b84be65bf5450e27c66f95a645bf12e29afec"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "slack"
+   },
+   "sha256": "4d128e02a5a82fa1839ad42bded4a0a80f8b09fd5821870105f859ac3ce85ab6"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "slack",
+    "detail": "full"
+   },
+   "sha256": "fd2f789215ab3dbc9f67c3b00d92695aa93b5ead3d0b628eaff088f935c79b20"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "Slack",
+    "limit": 25
+   },
+   "sha256": "23bd12a2317c7b037e20e9b3dc264ef3e924db8e044e7b5fcd7cb240b25cb9a2"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "stripe"
+   },
+   "sha256": "50cde7c9a2f031964703d68166d90d809b0937b987e01b9884a0395ffbb6f5c5"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "stripe",
+    "detail": "full"
+   },
+   "sha256": "f67e5c9bfe1a1dbb80095fd5503ef68c1cd723269a7ebe8c5d3923ef56e01e82"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "Stripe",
+    "limit": 25
+   },
+   "sha256": "7d47bb6e2071d4666b219190f0583a38db27140959621fba01bbf4fa2cea70a5"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "supabase"
+   },
+   "sha256": "1284c1d21214fa3e3dc64f86c8f04d83b1e998471cf9bcde8b8b829935097e21"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "supabase",
+    "detail": "full"
+   },
+   "sha256": "a42423d614b1c4c88490b9b43f2a9715d6bc949a27ccb7310f8242c48a262660"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "Supabase",
+    "limit": 25
+   },
+   "sha256": "b981e25582b6e3fca5685e8428f8236a72f435bbbf4b232165a760e824352253"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "synthflow"
+   },
+   "sha256": "60881eaee259a90c1e7665aac5300e12b7ff2a4c3f5d1ac83ac2409fa7940f70"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "synthflow",
+    "detail": "full"
+   },
+   "sha256": "e1583655c00481947951ec6ee915f4faf85555b115511b8c978ead3ea7eabf91"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "Synthflow",
+    "limit": 25
+   },
+   "sha256": "52fd5dad78c82903f0314264800c41fb9ad908867332798d4a4707feb4efbed7"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "tacto-cost-reference"
+   },
+   "sha256": "be9cc59ca6dc22364b385411e4a5cf0a665ae607c41ef663e0493c53d9ce470b"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "tacto-cost-reference",
+    "detail": "full"
+   },
+   "sha256": "41e711e26aa52d8d91dc5123878467cfc98d3bb8c8a3b64f027505f99bd521b0"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "Tacto Cost Reference",
+    "limit": 25
+   },
+   "sha256": "f029e81524ee02840fdb1a8b5234a18a027a1f9be211e71f8ac83d9a9674ff49"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "tavily"
+   },
+   "sha256": "a58584438f4f74fd4836642d8ef964c8eb825b9f6b9bcfdd2cbe407ef299131a"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "tavily",
+    "detail": "full"
+   },
+   "sha256": "37a2f36fed8787d7d2a3647a93378c943f837785ac753606ed557a561d3ed808"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "Tavily",
+    "limit": 25
+   },
+   "sha256": "2755124709662ca8f75f64e86069943ebeb163ccbcef948897a38a3c33ff3945"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "teamtailor"
+   },
+   "sha256": "59d1dc3e838950b6e18cf6de1d34e5c62864c0ba6c9682b689cb603cd7a688f7"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "teamtailor",
+    "detail": "full"
+   },
+   "sha256": "18cbf553be801cf99b4dfbecdb524d20ed90f25551f65f827833ce743de0faf3"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "Teamtailor",
+    "limit": 25
+   },
+   "sha256": "4980797472aa1893a2e9ccd69a1a0cbc1da4e15c9aaea1f168bd9acbc1dd36c2"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "terraform"
+   },
+   "sha256": "49b42f9fe6c0de5fcc20079baa94b326cb6ce90087df9399836027ff5764636d"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "terraform",
+    "detail": "full"
+   },
+   "sha256": "d0553a27cfc8517e9bfc649b1b5f124cfbf2c46ed6c4faf86b790f812156c97c"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "Terraform",
+    "limit": 25
+   },
+   "sha256": "ee0e38901e8068a1b7c93fc47db6902f2c242123782d7f7b7485f6bf03f07dd6"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "unity"
+   },
+   "sha256": "4dcb65a804db22e2d7fa0685cef959a2bacecc36421ce117623e6097e7500f07"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "unity",
+    "detail": "full"
+   },
+   "sha256": "55eac910b663e8add31cf8e384b9f5941b6448780b66234381e41146cb4f1ef3"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "Unity",
+    "limit": 25
+   },
+   "sha256": "d15e4b9ba58c23072dc35b5f6e1fca048d079b4395ce6c01682e44ffe1aec370"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "vercel"
+   },
+   "sha256": "40ecd8b06f8b41dc73adea8f7bd71abdb636ef8c5064dc9c5f03b4f7cc08e28f"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "vercel",
+    "detail": "full"
+   },
+   "sha256": "b82ff6e150c33da5ffc209a0d4b8b4b3a431b76da6ca8ea08d8ec041d0fcfe54"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "Vercel",
+    "limit": 25
+   },
+   "sha256": "be22d7adacab51d93b692483393fb25edd5f339ee12084f5cfc0b35571963f35"
+  },
+  {
+   "tool": "get_mcp_server",
+   "args": {
+    "slug": "nothing"
+   },
+   "sha256": "f84df72f9c2fd28e127d9c35afeb7563996d3398305c9aee4860aa6dbdf72239"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "database"
+   },
+   "sha256": "294b1a54ca347cd01aba03e1141fa5efdc87b74aa8c99a402f402831376398f5"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "database",
+    "official": true,
+    "limit": 25
+   },
+   "sha256": "c897856fa99b50c667344f0ff6c3470b29ddf0226017be381cfed35b30e5f5e6"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "database",
+    "official": false,
+    "limit": 25
+   },
+   "sha256": "f11017b7930d4da8e314b592a2e9299afa07316937b6eabb8a1fbd17dea014fb"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "database",
+    "freeTier": "free",
+    "limit": 25
+   },
+   "sha256": "50132cb5ad0517d21ccbb31226347fc33cd47c91c443ad59471a439f9273eb85"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "database",
+    "freeTier": "free-plan",
+    "limit": 25
+   },
+   "sha256": "9c9c850d49dbf4f30f654c5db4a2a94c810633f81fd7c450c2ad654b5257155e"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "database",
+    "freeTier": "trial",
+    "limit": 25
+   },
+   "sha256": "672c3e63e373c2e565ef01147b247da4adffca7f55ea64fa1956454d61b3c687"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "database",
+    "freeTier": "paid",
+    "limit": 25
+   },
+   "sha256": "672c3e63e373c2e565ef01147b247da4adffca7f55ea64fa1956454d61b3c687"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "browser"
+   },
+   "sha256": "577e1d65a2fdb0e09deb1cd587a6a9d3ef5d57efc8604f566f5d016dd857e964"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "browser",
+    "official": true,
+    "limit": 25
+   },
+   "sha256": "577e1d65a2fdb0e09deb1cd587a6a9d3ef5d57efc8604f566f5d016dd857e964"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "browser",
+    "official": false,
+    "limit": 25
+   },
+   "sha256": "47eaceff714cfa199e86ed142d9fc872cfe7bdf846be60ae7424a2c74daf54a9"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "browser",
+    "freeTier": "free",
+    "limit": 25
+   },
+   "sha256": "8f891ff06cb1578c3934de16df794a587b9d6ac7583b90abd81a24adbd6f2850"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "browser",
+    "freeTier": "free-plan",
+    "limit": 25
+   },
+   "sha256": "7aec8a25504e37fd3cfba504abe9d369e7e92dfa90145d50a79fa7b2886ed0d0"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "browser",
+    "freeTier": "trial",
+    "limit": 25
+   },
+   "sha256": "47eaceff714cfa199e86ed142d9fc872cfe7bdf846be60ae7424a2c74daf54a9"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "browser",
+    "freeTier": "paid",
+    "limit": 25
+   },
+   "sha256": "1a3000c43cc31274ee40bc3f644ee7a87ff7b6146bad9e282b493e862211af48"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "github"
+   },
+   "sha256": "4796eb5ac75bb5cee8318b87430012a941158010d60ae60e2df3bda8a18f2d39"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "github",
+    "official": true,
+    "limit": 25
+   },
+   "sha256": "a86e9d89812e99c3d8361275740fcbad7cd63d09071d8cab02f47bb2a0709f66"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "github",
+    "official": false,
+    "limit": 25
+   },
+   "sha256": "170af8cdf9a40910b689d71fad75eeec9400159a40ea4df9e0080ce3701b733f"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "github",
+    "freeTier": "free",
+    "limit": 25
+   },
+   "sha256": "6560cb4672fce6151fd7534ae9348868d803e84f54db32727d123161daa5cafb"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "github",
+    "freeTier": "free-plan",
+    "limit": 25
+   },
+   "sha256": "0abbfd4e6b69d1adeec6d22688085463ca206292d91ad236702ec2824d52a16a"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "github",
+    "freeTier": "trial",
+    "limit": 25
+   },
+   "sha256": "23f12e8f5f18bea41d52d398c8a3f06de5e6b8ef8882c3bfc46f14d82c9cb5dd"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "github",
+    "freeTier": "paid",
+    "limit": 25
+   },
+   "sha256": "23f12e8f5f18bea41d52d398c8a3f06de5e6b8ef8882c3bfc46f14d82c9cb5dd"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "test"
+   },
+   "sha256": "fdd1830651c3ed3b91d9a8deeea2899454aa3331cc09847d79535d7ddbf5de4e"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "test",
+    "official": true,
+    "limit": 25
+   },
+   "sha256": "0fd7006186e7d2ff9ac8fed276183b000da91dad826b2f2e4f3e1ac1e4215fd8"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "test",
+    "official": false,
+    "limit": 25
+   },
+   "sha256": "9e578b5cb2cede287637c1881375de6b912e24fcbc0a5e8009319323557bdd7c"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "test",
+    "freeTier": "free",
+    "limit": 25
+   },
+   "sha256": "0d7a9023e3ea3cf4f8b8cfaba88e0701fa2cd3c8efc75f766f5dd43b087e5e32"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "test",
+    "freeTier": "free-plan",
+    "limit": 25
+   },
+   "sha256": "a573050119b884a6b885305405bfc4382643eeaa06aeb5acbb2c337b810411e6"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "test",
+    "freeTier": "trial",
+    "limit": 25
+   },
+   "sha256": "e805d841679104c0417fb3b161622b9e6bd3281abc830a26b10d31ef122fed18"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "test",
+    "freeTier": "paid",
+    "limit": 25
+   },
+   "sha256": "f9f63b6c054c212caffff3200e0d91eddcde50a5c0614acd27252f13f762cb33"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "docs"
+   },
+   "sha256": "120807c0f8709734c7c77fcd604d04eb9bb1b718bbc78578ad96808d7c32c11a"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "docs",
+    "official": true,
+    "limit": 25
+   },
+   "sha256": "0d8153e8583fd39257cbe7859ac477b9b6fa5c13ee6de514281c42882cb57dcf"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "docs",
+    "official": false,
+    "limit": 25
+   },
+   "sha256": "31bc6b4427f2b0df130d87de213dfedc5fc84be5642a577bf121bef65ddf1b41"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "docs",
+    "freeTier": "free",
+    "limit": 25
+   },
+   "sha256": "71e5cba6759637ec8c7fb693aaf04a0713a286126149a55d4fb86572a6b33722"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "docs",
+    "freeTier": "free-plan",
+    "limit": 25
+   },
+   "sha256": "9d84fc628424d54ce20345188e67447ff4e85c9ecb93d9190e9a138999480202"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "docs",
+    "freeTier": "trial",
+    "limit": 25
+   },
+   "sha256": "8165cb71b7ecce2aa09c101456c2d10d978d0bc1016ce4db5ba074ab18366060"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "docs",
+    "freeTier": "paid",
+    "limit": 25
+   },
+   "sha256": "8165cb71b7ecce2aa09c101456c2d10d978d0bc1016ce4db5ba074ab18366060"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "design"
+   },
+   "sha256": "e2e3abb970e2a94c1543fc249f311c1d92ed16a46438dcbb9af3665e3a1f2a95"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "design",
+    "official": true,
+    "limit": 25
+   },
+   "sha256": "e2e3abb970e2a94c1543fc249f311c1d92ed16a46438dcbb9af3665e3a1f2a95"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "design",
+    "official": false,
+    "limit": 25
+   },
+   "sha256": "95fa1b4b1ea153a3829a6edfc5d25ab678f927747b1b8ab7e9058d62da1fa325"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "design",
+    "freeTier": "free",
+    "limit": 25
+   },
+   "sha256": "95fa1b4b1ea153a3829a6edfc5d25ab678f927747b1b8ab7e9058d62da1fa325"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "design",
+    "freeTier": "free-plan",
+    "limit": 25
+   },
+   "sha256": "e2e3abb970e2a94c1543fc249f311c1d92ed16a46438dcbb9af3665e3a1f2a95"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "design",
+    "freeTier": "trial",
+    "limit": 25
+   },
+   "sha256": "95fa1b4b1ea153a3829a6edfc5d25ab678f927747b1b8ab7e9058d62da1fa325"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "design",
+    "freeTier": "paid",
+    "limit": 25
+   },
+   "sha256": "95fa1b4b1ea153a3829a6edfc5d25ab678f927747b1b8ab7e9058d62da1fa325"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "deploy"
+   },
+   "sha256": "616cd784e6527c3019b00ce67eb6b9a5c3bede5563fb77f1b5d22fe6639ea6e0"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "deploy",
+    "official": true,
+    "limit": 25
+   },
+   "sha256": "616cd784e6527c3019b00ce67eb6b9a5c3bede5563fb77f1b5d22fe6639ea6e0"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "deploy",
+    "official": false,
+    "limit": 25
+   },
+   "sha256": "3d3ba62dead9e80007e0bd3b12d86ce06a2bdbdf2c6aafc27f6db3ba8934aa66"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "deploy",
+    "freeTier": "free",
+    "limit": 25
+   },
+   "sha256": "3d3ba62dead9e80007e0bd3b12d86ce06a2bdbdf2c6aafc27f6db3ba8934aa66"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "deploy",
+    "freeTier": "free-plan",
+    "limit": 25
+   },
+   "sha256": "616cd784e6527c3019b00ce67eb6b9a5c3bede5563fb77f1b5d22fe6639ea6e0"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "deploy",
+    "freeTier": "trial",
+    "limit": 25
+   },
+   "sha256": "3d3ba62dead9e80007e0bd3b12d86ce06a2bdbdf2c6aafc27f6db3ba8934aa66"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "deploy",
+    "freeTier": "paid",
+    "limit": 25
+   },
+   "sha256": "3d3ba62dead9e80007e0bd3b12d86ce06a2bdbdf2c6aafc27f6db3ba8934aa66"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "search"
+   },
+   "sha256": "f31fddf3b6c64be2d269d9bc46d36bb1061f5bb4c3f7161ef1a093c748b1522f"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "search",
+    "official": true,
+    "limit": 25
+   },
+   "sha256": "2a94e4601d2b9ad77e27dddac618c542c0189137fe07dd1bafb7b3926050d1a5"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "search",
+    "official": false,
+    "limit": 25
+   },
+   "sha256": "50ef2d666319e1119e082fd3943b251310e35dc60bb36fc7a14ad2a6a7be56ca"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "search",
+    "freeTier": "free",
+    "limit": 25
+   },
+   "sha256": "8df04eecfc4cd5646059f4647259e83b9e447221620457de8f055d914429b043"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "search",
+    "freeTier": "free-plan",
+    "limit": 25
+   },
+   "sha256": "b61883f9efbe0ff1e1fd307b9ea1e6af1787d1f21b84fb901e82f991c765cac9"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "search",
+    "freeTier": "trial",
+    "limit": 25
+   },
+   "sha256": "cb31537c0f19f4aa2539cec67c1b4f69e4f643a123cf05fb3c43ca2e4fde27a0"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "search",
+    "freeTier": "paid",
+    "limit": 25
+   },
+   "sha256": "c892e4dca2a90aa48148ab23a522bdd8d8bbc24c04650979a4ce13f0dede9fd5"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "pdf"
+   },
+   "sha256": "3e138c0e6caa1e67017398c8947a9806cfa1aa567785a134e3ef66f00bf7f536"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "pdf",
+    "official": true,
+    "limit": 25
+   },
+   "sha256": "3e138c0e6caa1e67017398c8947a9806cfa1aa567785a134e3ef66f00bf7f536"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "pdf",
+    "official": false,
+    "limit": 25
+   },
+   "sha256": "462fcbcee9db6c96951983c0d88641e3b3ace9f86e2eea470abdc69370c5f0f2"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "pdf",
+    "freeTier": "free",
+    "limit": 25
+   },
+   "sha256": "462fcbcee9db6c96951983c0d88641e3b3ace9f86e2eea470abdc69370c5f0f2"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "pdf",
+    "freeTier": "free-plan",
+    "limit": 25
+   },
+   "sha256": "3e138c0e6caa1e67017398c8947a9806cfa1aa567785a134e3ef66f00bf7f536"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "pdf",
+    "freeTier": "trial",
+    "limit": 25
+   },
+   "sha256": "462fcbcee9db6c96951983c0d88641e3b3ace9f86e2eea470abdc69370c5f0f2"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "pdf",
+    "freeTier": "paid",
+    "limit": 25
+   },
+   "sha256": "462fcbcee9db6c96951983c0d88641e3b3ace9f86e2eea470abdc69370c5f0f2"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "zz-no-match"
+   },
+   "sha256": "ec36b8bcc67ae05d905928424f7cb1794d3eca940eb8884537d629a342dbf9ae"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "zz-no-match",
+    "official": true,
+    "limit": 25
+   },
+   "sha256": "ec36b8bcc67ae05d905928424f7cb1794d3eca940eb8884537d629a342dbf9ae"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "zz-no-match",
+    "official": false,
+    "limit": 25
+   },
+   "sha256": "ec36b8bcc67ae05d905928424f7cb1794d3eca940eb8884537d629a342dbf9ae"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "zz-no-match",
+    "freeTier": "free",
+    "limit": 25
+   },
+   "sha256": "ec36b8bcc67ae05d905928424f7cb1794d3eca940eb8884537d629a342dbf9ae"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "zz-no-match",
+    "freeTier": "free-plan",
+    "limit": 25
+   },
+   "sha256": "ec36b8bcc67ae05d905928424f7cb1794d3eca940eb8884537d629a342dbf9ae"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "zz-no-match",
+    "freeTier": "trial",
+    "limit": 25
+   },
+   "sha256": "ec36b8bcc67ae05d905928424f7cb1794d3eca940eb8884537d629a342dbf9ae"
+  },
+  {
+   "tool": "search_mcp_servers",
+   "args": {
+    "query": "zz-no-match",
+    "freeTier": "paid",
+    "limit": 25
+   },
+   "sha256": "ec36b8bcc67ae05d905928424f7cb1794d3eca940eb8884537d629a342dbf9ae"
+  },
+  {
+   "tool": "compare_coding_tools",
+   "args": {},
+   "sha256": "b3c93d8444598bce78242abf958fb5dee5f69ba04c5efe8b1c0b4d8c49217a82"
+  },
+  {
+   "tool": "compare_coding_tools",
+   "args": {
+    "slugs": [
+     "aider",
+     "amp",
+     "claude-code",
+     "cline",
+     "continue",
+     "cursor",
+     "devin",
+     "gemini-cli",
+     "github-copilot",
+     "antigravity"
+    ]
+   },
+   "sha256": "1af13375c1835b69c7a6874e681842b2e5718dfaa0ce1a6899c0140791a230d1"
+  },
+  {
+   "tool": "compare_coding_tools",
+   "args": {
+    "slugs": [
+     "goose",
+     "hermes-agent",
+     "junie",
+     "kilo-code",
+     "codex",
+     "openclaw",
+     "opencode",
+     "roo-code",
+     "windsurf",
+     "zed"
+    ]
+   },
+   "sha256": "aafb17a3452bd42e7f9c81942df0c214c018f13b0d181e5bcc69a014d0c4002b"
+  },
+  {
+   "tool": "compare_coding_tools",
+   "args": {
+    "slugs": [
+     "aider",
+     "nothing"
+    ]
+   },
+   "sha256": "9de4f3c4f2faeb536af9909855aba1989fc4a173a351f1f0f50721e8d7a390c2"
+  },
+  {
+   "tool": "compare_coding_tools",
+   "args": {
+    "slugs": [
+     "nothing"
+    ]
+   },
+   "sha256": "424886b51463b0641fe6c460caff55603c589f419843a8b13a6c4b206233acbf"
+  },
+  {
+   "tool": "compare_coding_tools",
+   "args": {
+    "query": "cli"
+   },
+   "sha256": "ec6ff1858b25b56d4dbefee21f0755a5971cd88853fcba30ba0f3669d333c62f"
+  },
+  {
+   "tool": "compare_coding_tools",
+   "args": {
+    "query": "editor"
+   },
+   "sha256": "b8979c38723652445063dd02256d26fcfbddd210a531645f39cd4d99b9076bf7"
+  },
+  {
+   "tool": "compare_coding_tools",
+   "args": {
+    "query": "open source"
+   },
+   "sha256": "f3da9a586f5f852a7a164878741e204ffea24bd703eea4e590ba03137da829bc"
+  },
+  {
+   "tool": "compare_coding_tools",
+   "args": {
+    "query": "agent"
+   },
+   "sha256": "e2e08f1503f0736b49c5b03e3695563da6260d30011a8475c9e8acbce70e03de"
+  },
+  {
+   "tool": "compare_coding_tools",
+   "args": {
+    "query": "zz-no-match"
+   },
+   "sha256": "5390bedc0b770122f94ac16b4ca5d72567109b0eea02f22083ec4cdd9f5b570b"
+  },
+  {
+   "tool": "get_tool",
+   "args": {
+    "slug": "aider"
+   },
+   "sha256": "cb6b4b9bea31d89b73fcea86413a9884005d18a00a6f988266919e7c2f7f3b80"
+  },
+  {
+   "tool": "get_tool",
+   "args": {
+    "slug": "aider",
+    "detail": "full"
+   },
+   "sha256": "6529adb5d2c98280c9ba31e0dc8752371b552acd74b610ccd3c3329480e97869"
+  },
+  {
+   "tool": "get_tool",
+   "args": {
+    "slug": "amp"
+   },
+   "sha256": "9a9943e3332cbc46c7f8289d8734fff6b9d7a4cbd49f935b7e8e41595a9bada8"
+  },
+  {
+   "tool": "get_tool",
+   "args": {
+    "slug": "amp",
+    "detail": "full"
+   },
+   "sha256": "43d26899795409e75b432a9348ac408d7c821b51ff65f2b5e54068ea9523c935"
+  },
+  {
+   "tool": "get_tool",
+   "args": {
+    "slug": "claude-code"
+   },
+   "sha256": "bae77dfdba68c1be81032f875d900c31b4eb9183b4ec189403a1cbe351fb69d8"
+  },
+  {
+   "tool": "get_tool",
+   "args": {
+    "slug": "claude-code",
+    "detail": "full"
+   },
+   "sha256": "51ff94366f4fa4ae2ea40f03cd466dcb2822188959ef1767af0a6fd7e4485022"
+  },
+  {
+   "tool": "get_tool",
+   "args": {
+    "slug": "cline"
+   },
+   "sha256": "e540c94118914e8e517fd4c3698d4c9a2b8fca7a5ed5f17611006e354e7fa2e1"
+  },
+  {
+   "tool": "get_tool",
+   "args": {
+    "slug": "cline",
+    "detail": "full"
+   },
+   "sha256": "a7dc7bd09073c0516fc6466123f70c80f6a26a5c6cad5963c45a865429cd6579"
+  },
+  {
+   "tool": "get_tool",
+   "args": {
+    "slug": "continue"
+   },
+   "sha256": "6ed03d6f083d00b6a1921535f26289e98f0cc5e432c622d72ec64ad673a8349a"
+  },
+  {
+   "tool": "get_tool",
+   "args": {
+    "slug": "continue",
+    "detail": "full"
+   },
+   "sha256": "bad6d136ca14c406e97ea3d4eb7765064ea2c657e189b271735ab04ccd13e430"
+  },
+  {
+   "tool": "get_tool",
+   "args": {
+    "slug": "cursor"
+   },
+   "sha256": "b8069d0d6dd136463d6a8a5f1a13694bfd84dbbf24b8030b566c5f617f2b9d85"
+  },
+  {
+   "tool": "get_tool",
+   "args": {
+    "slug": "cursor",
+    "detail": "full"
+   },
+   "sha256": "6cc780d6a07439220bca90bf98446da44d4620e1386c07436ee0e598488e13a7"
+  },
+  {
+   "tool": "get_tool",
+   "args": {
+    "slug": "devin"
+   },
+   "sha256": "c700fa91e7b9f29b960f2e128fad740e6de4952fc377dd19b6c8dc5cfa7edc78"
+  },
+  {
+   "tool": "get_tool",
+   "args": {
+    "slug": "devin",
+    "detail": "full"
+   },
+   "sha256": "91a6b9d0169ec48deea2ee448d357805a8d2faa7fb89ef301caca1690320309c"
+  },
+  {
+   "tool": "get_tool",
+   "args": {
+    "slug": "gemini-cli"
+   },
+   "sha256": "c75002296251017636716da2e788ad7439c81b36536294c170e40283bcce1012"
+  },
+  {
+   "tool": "get_tool",
+   "args": {
+    "slug": "gemini-cli",
+    "detail": "full"
+   },
+   "sha256": "9d337a33b3c4efb54bded1b7876565670b2fa99ac63b74f7c16a627b0b79b628"
+  },
+  {
+   "tool": "get_tool",
+   "args": {
+    "slug": "github-copilot"
+   },
+   "sha256": "2220d3e1d5df30a90af3f8a47a15aaab97fc5da66ab0c394af2bd67a0b193068"
+  },
+  {
+   "tool": "get_tool",
+   "args": {
+    "slug": "github-copilot",
+    "detail": "full"
+   },
+   "sha256": "0353b5ed5816503310b417c8b85f99ee7ff5022463a1b2f65aaffb8987a34fe5"
+  },
+  {
+   "tool": "get_tool",
+   "args": {
+    "slug": "antigravity"
+   },
+   "sha256": "df77483f63ff2f11546dd1a6a3449ce8fd1acd0b5f82799472ffab1c4e324e32"
+  },
+  {
+   "tool": "get_tool",
+   "args": {
+    "slug": "antigravity",
+    "detail": "full"
+   },
+   "sha256": "497e4b9fb5987e509092f8731ed47389c8a2533e0783a4850b07521f8f021829"
+  },
+  {
+   "tool": "get_tool",
+   "args": {
+    "slug": "goose"
+   },
+   "sha256": "857954d38b2bd7211f3c734462f6a8de48bf3958efd898ee63f4c2699db05262"
+  },
+  {
+   "tool": "get_tool",
+   "args": {
+    "slug": "goose",
+    "detail": "full"
+   },
+   "sha256": "b06a50fb77d18a92555e0f3b0b947616e6633f509d06ceea335ada5f0b810c59"
+  },
+  {
+   "tool": "get_tool",
+   "args": {
+    "slug": "hermes-agent"
+   },
+   "sha256": "5b6df7f49309184ed1729cd80d8e9feb6c6e87c6bab01888cc4939338b617fc1"
+  },
+  {
+   "tool": "get_tool",
+   "args": {
+    "slug": "hermes-agent",
+    "detail": "full"
+   },
+   "sha256": "d9454cff3c7cce3f06618ed51ef77761f55a17a40e8cd84acee5f82920b47729"
+  },
+  {
+   "tool": "get_tool",
+   "args": {
+    "slug": "junie"
+   },
+   "sha256": "d53d6bafc17792ba4223f0e91de2e4b54cb51fd9275c1c14a75dc87e4f73858f"
+  },
+  {
+   "tool": "get_tool",
+   "args": {
+    "slug": "junie",
+    "detail": "full"
+   },
+   "sha256": "7f0feb17283955a28155247af957f6eb35ba23f7536766728b9f005523f53c0d"
+  },
+  {
+   "tool": "get_tool",
+   "args": {
+    "slug": "kilo-code"
+   },
+   "sha256": "3ad9b410cb69a675214f86200475c6f243121d83547378b25ac81d2686606131"
+  },
+  {
+   "tool": "get_tool",
+   "args": {
+    "slug": "kilo-code",
+    "detail": "full"
+   },
+   "sha256": "08d236eaff89ccf757e82c36926f7ad4cec119ff49322aaf183c32d804e2c229"
+  },
+  {
+   "tool": "get_tool",
+   "args": {
+    "slug": "codex"
+   },
+   "sha256": "497321dca77a80bff01995600b64260fbe6b6cb8ae09dd827750d64159126235"
+  },
+  {
+   "tool": "get_tool",
+   "args": {
+    "slug": "codex",
+    "detail": "full"
+   },
+   "sha256": "d45251f7c9d9ff50f6074f81fb832a23e6433b392555eac52f4cece75c679a39"
+  },
+  {
+   "tool": "get_tool",
+   "args": {
+    "slug": "openclaw"
+   },
+   "sha256": "a66b340396747515a782d7318d95543640a6d90730980736d22f64c2cf91e419"
+  },
+  {
+   "tool": "get_tool",
+   "args": {
+    "slug": "openclaw",
+    "detail": "full"
+   },
+   "sha256": "74e5db7b741bde4f4635e02bd7442c891402866d5d5489d24793436e8d4638c9"
+  },
+  {
+   "tool": "get_tool",
+   "args": {
+    "slug": "opencode"
+   },
+   "sha256": "858c3ff697b7d3a12128bb40cb09f3efc6e8194877b66c9cd1f0658ddf82a8d1"
+  },
+  {
+   "tool": "get_tool",
+   "args": {
+    "slug": "opencode",
+    "detail": "full"
+   },
+   "sha256": "55c3be9bf363c6f1195b216e54044f222ec6157929310eb80935cec8d85b379c"
+  },
+  {
+   "tool": "get_tool",
+   "args": {
+    "slug": "roo-code"
+   },
+   "sha256": "6ccba3844ea5681fdf5c355c0796b7d3541b20c600c04b27fe3825b202b4651c"
+  },
+  {
+   "tool": "get_tool",
+   "args": {
+    "slug": "roo-code",
+    "detail": "full"
+   },
+   "sha256": "80c35e4d6e646a0e22e0a91292ace73737c9e5167b1c2af130ada47e750eb773"
+  },
+  {
+   "tool": "get_tool",
+   "args": {
+    "slug": "windsurf"
+   },
+   "sha256": "5a95ae1b220cac2a95ef1f290b858ec372d8da6b8422682d0ca06a36a1027f64"
+  },
+  {
+   "tool": "get_tool",
+   "args": {
+    "slug": "windsurf",
+    "detail": "full"
+   },
+   "sha256": "22d406f8e5e502fe416d8fc85283b6adeff9055017c8b3b3a1093ea02ae9b4ea"
+  },
+  {
+   "tool": "get_tool",
+   "args": {
+    "slug": "zed"
+   },
+   "sha256": "d28d23bf428efd0500cdd4909862ba2d3dd32dd32d7ec28b669b771e061f07c4"
+  },
+  {
+   "tool": "get_tool",
+   "args": {
+    "slug": "zed",
+    "detail": "full"
+   },
+   "sha256": "2a2fa7976eadccb15df8056c6b022a19cf7bac20b23b3e521b2452f2be89d275"
+  },
+  {
+   "tool": "get_tool",
+   "args": {
+    "slug": "nothing"
+   },
+   "sha256": "2b04b796e374c87af6801a674daaf0714912db0d4e6a4bd655bed42e93dea674"
+  },
+  {
+   "tool": "search_changes",
+   "args": {
+    "limit": 50
+   },
+   "sha256": "d9c6aa46e49979ae06019341eb70088b8d39b5b1fbf0c588dfaa1e81a45eaa2d"
+  },
+  {
+   "tool": "search_changes",
+   "args": {
+    "limit": 50,
+    "cursor": "50"
+   },
+   "sha256": "9ac9e6311bce35ea91635323e6c76fe20c670f6a12a586c211cbd775c5cc1ed7"
+  },
+  {
+   "tool": "search_changes",
+   "args": {
+    "kinds": [
+     "shut-down"
+    ],
+    "limit": 50
+   },
+   "sha256": "50721a17ce2429b68412d17d02db878a24f239d8331298d1432cca815c669701"
+  },
+  {
+   "tool": "search_changes",
+   "args": {
+    "kinds": [
+     "shut-down"
+    ],
+    "limit": 50,
+    "cursor": "50"
+   },
+   "sha256": "5b7730d59d954738831e5710db421f78379b524267fc29af3a1fc8044fa23bd5"
+  },
+  {
+   "tool": "search_changes",
+   "args": {
+    "kinds": [
+     "renamed"
+    ],
+    "limit": 50
+   },
+   "sha256": "cf097bf3e3bd92f59b3f7bf31426a05bf0acb06a9215fdbb998373bf94b859d1"
+  },
+  {
+   "tool": "search_changes",
+   "args": {
+    "kinds": [
+     "renamed"
+    ],
+    "limit": 50,
+    "cursor": "50"
+   },
+   "sha256": "25c2f887c979899525aa186dda78b9e7d3656c7501625c02644a6e6b3ec37595"
+  },
+  {
+   "tool": "search_changes",
+   "args": {
+    "kinds": [
+     "acquired"
+    ],
+    "limit": 50
+   },
+   "sha256": "fb9b1d08b28d26e28ee3968a1e2e33337dbdbeaad41ca0c18ca74d5d9e22ab21"
+  },
+  {
+   "tool": "search_changes",
+   "args": {
+    "kinds": [
+     "acquired"
+    ],
+    "limit": 50,
+    "cursor": "50"
+   },
+   "sha256": "d884ebb77eab1531b177c2fd84312586348214b3f0743fda9623828648af6598"
+  },
+  {
+   "tool": "search_changes",
+   "args": {
+    "kinds": [
+     "replaced"
+    ],
+    "limit": 50
+   },
+   "sha256": "2db4087868c7c6c85f83c7f46d842163196b3f43ced72a5ad1ffafec67800db0"
+  },
+  {
+   "tool": "search_changes",
+   "args": {
+    "kinds": [
+     "replaced"
+    ],
+    "limit": 50,
+    "cursor": "50"
+   },
+   "sha256": "25c2f887c979899525aa186dda78b9e7d3656c7501625c02644a6e6b3ec37595"
+  },
+  {
+   "tool": "search_changes",
+   "args": {
+    "kinds": [
+     "access"
+    ],
+    "limit": 50
+   },
+   "sha256": "3b79a8465216baf70a4f09d8f9c3ae4291e2032601ccea32a731202d570ce082"
+  },
+  {
+   "tool": "search_changes",
+   "args": {
+    "kinds": [
+     "access"
+    ],
+    "limit": 50,
+    "cursor": "50"
+   },
+   "sha256": "4382a0c618a9f58cbdcea2780062456e17394da4b2c56cc13f8018e394cb41eb"
+  },
+  {
+   "tool": "search_changes",
+   "args": {
+    "kinds": [
+     "model-retired"
+    ],
+    "limit": 50
+   },
+   "sha256": "9f655426c3cf92d6d70bb10da6fa13df0e923836771510b9c8c9e46cd6068523"
+  },
+  {
+   "tool": "search_changes",
+   "args": {
+    "kinds": [
+     "model-retired"
+    ],
+    "limit": 50,
+    "cursor": "50"
+   },
+   "sha256": "4ae902df0189a31847ea5a50ff888d62f23be3409c9c5a3483e11909ba265fbb"
+  },
+  {
+   "tool": "search_changes",
+   "args": {
+    "kinds": [
+     "launch"
+    ],
+    "limit": 50
+   },
+   "sha256": "7c922c07dbce082de3ceea92bb2972a08cc0002d3d2ccc3a2e5e1c8cca4ffa73"
+  },
+  {
+   "tool": "search_changes",
+   "args": {
+    "kinds": [
+     "launch"
+    ],
+    "limit": 50,
+    "cursor": "50"
+   },
+   "sha256": "25c2f887c979899525aa186dda78b9e7d3656c7501625c02644a6e6b3ec37595"
+  },
+  {
+   "tool": "search_changes",
+   "args": {
+    "kinds": [
+     "feature"
+    ],
+    "limit": 50
+   },
+   "sha256": "49e9475e1534613830a02a0367b5b5870f1e088c18d7e3827122b3f0bf8f9236"
+  },
+  {
+   "tool": "search_changes",
+   "args": {
+    "kinds": [
+     "feature"
+    ],
+    "limit": 50,
+    "cursor": "50"
+   },
+   "sha256": "9c55a31ef39a8712f857d7f365087813299b0a8f195bd967a37e9cccec708ceb"
+  },
+  {
+   "tool": "search_changes",
+   "args": {
+    "kinds": [
+     "license"
+    ],
+    "limit": 50
+   },
+   "sha256": "826eb79ca33e98f260147fb75444e461cbbbde8cf78d73d8fc2b9b417bf56e2a"
+  },
+  {
+   "tool": "search_changes",
+   "args": {
+    "kinds": [
+     "license"
+    ],
+    "limit": 50,
+    "cursor": "50"
+   },
+   "sha256": "826eb79ca33e98f260147fb75444e461cbbbde8cf78d73d8fc2b9b417bf56e2a"
+  },
+  {
+   "tool": "search_changes",
+   "args": {
+    "kinds": [
+     "country"
+    ],
+    "limit": 50
+   },
+   "sha256": "dbeb28bc5d6498f213e0a5312725385fe776aba05c566e9db375d991239fb20b"
+  },
+  {
+   "tool": "search_changes",
+   "args": {
+    "kinds": [
+     "country"
+    ],
+    "limit": 50,
+    "cursor": "50"
+   },
+   "sha256": "7abe8134c3d99a19078ff92884b55350eb62f66412675633e8f2c8694c1c1a6b"
+  },
+  {
+   "tool": "search_changes",
+   "args": {
+    "kinds": [
+     "price"
+    ],
+    "limit": 50
+   },
+   "sha256": "826eb79ca33e98f260147fb75444e461cbbbde8cf78d73d8fc2b9b417bf56e2a"
+  },
+  {
+   "tool": "search_changes",
+   "args": {
+    "kinds": [
+     "price"
+    ],
+    "limit": 50,
+    "cursor": "50"
+   },
+   "sha256": "826eb79ca33e98f260147fb75444e461cbbbde8cf78d73d8fc2b9b417bf56e2a"
+  },
+  {
+   "tool": "search_changes",
+   "args": {
+    "subjectType": "tool",
+    "limit": 50
+   },
+   "sha256": "840d84983a4cf17c19f5b3161538cd2826c5a40aaaac5e63e69d917f71e4449a"
+  },
+  {
+   "tool": "search_changes",
+   "args": {
+    "subjectType": "tool",
+    "limit": 50,
+    "cursor": "50"
+   },
+   "sha256": "5f538f96e7107b120942e35c60d30ec4728aebf522f1350573715880e923c86f"
+  },
+  {
+   "tool": "search_changes",
+   "args": {
+    "subjectType": "model",
+    "limit": 50
+   },
+   "sha256": "e2985b22faaa8ef0d4f01e3e274787b7df17ecfd3fbe106640b60948204ec4f2"
+  },
+  {
+   "tool": "search_changes",
+   "args": {
+    "subjectType": "model",
+    "limit": 50,
+    "cursor": "50"
+   },
+   "sha256": "6b076cde4b3d3b99f9b3d6d3d65fa96c98703192838c409338c422293bba6cd6"
+  },
+  {
+   "tool": "search_changes",
+   "args": {
+    "since": "2026-10-01"
+   },
+   "sha256": "cde68e4699b1e76dbe031628cf1bfb56dfd3ec9b53fe985e4064df42c773b271"
+  },
+  {
+   "tool": "search_changes",
+   "args": {
+    "until": "2026-10-01"
+   },
+   "sha256": "e79870ded3ab48f8241129218452fd43f7dd737154b131c87079d815f485bb45"
+  },
+  {
+   "tool": "search_changes",
+   "args": {
+    "query": "zz-no-match"
+   },
+   "sha256": "13e7ff2bc907e6d876ea3d3206249623f0c2b8e4694f40b7a6ede9a157b02dc5"
+  },
+  {
+   "tool": "search_changes",
+   "args": {
+    "query": "database",
+    "limit": 50
+   },
+   "sha256": "3fe044c6b33b4e2885135126d24a174c89e0cd18b948209fb7a9227fbae4adb2"
+  },
+  {
+   "tool": "search_changes",
+   "args": {
+    "query": "browser",
+    "limit": 50
+   },
+   "sha256": "514c29e00120111dddce034feb859131f4cb5142eca523b36992a9770282eb3d"
+  },
+  {
+   "tool": "search_changes",
+   "args": {
+    "query": "github",
+    "limit": 50
+   },
+   "sha256": "88978098fda8367b43f991bac8d5554e8813f658291a06a8d27a2b54ea461a68"
+  },
+  {
+   "tool": "search_changes",
+   "args": {
+    "query": "test",
+    "limit": 50
+   },
+   "sha256": "b4aa64b4512db1561349106e09fc0d558d86f1433c431a953752bb1e4d4cdb71"
+  },
+  {
+   "tool": "search_changes",
+   "args": {
+    "query": "docs",
+    "limit": 50
+   },
+   "sha256": "0f88fa165976f66c9144988240c14efb5e0408d461e0e7afe4002b534579e264"
+  },
+  {
+   "tool": "search_changes",
+   "args": {
+    "query": "design",
+    "limit": 50
+   },
+   "sha256": "98c17e3ca2227c2484e9739caa8879b4568fd6938f677de113945ee5ac126a5d"
+  },
+  {
+   "tool": "search_changes",
+   "args": {
+    "query": "deploy",
+    "limit": 50
+   },
+   "sha256": "3dc1359c8d89842af890719e902d84a8b918c13075fb7c521abe649bf8161566"
+  },
+  {
+   "tool": "search_changes",
+   "args": {
+    "query": "search",
+    "limit": 50
+   },
+   "sha256": "3fda5c3a2254d32c4b29fdd43dd464cf441eadc45a80239144486f4d0c634e51"
+  },
+  {
+   "tool": "search_changes",
+   "args": {
+    "query": "pdf",
+    "limit": 50
+   },
+   "sha256": "7399c64a5416c2addd3c5683465e3387eb9ce2dffc06cbcee9e3d47ac41b8d16"
+  },
+  {
+   "tool": "search_changes",
+   "args": {
+    "query": "zz-no-match",
+    "limit": 50
+   },
+   "sha256": "13e7ff2bc907e6d876ea3d3206249623f0c2b8e4694f40b7a6ede9a157b02dc5"
+  },
+  {
+   "tool": "query_mcp_measurements",
+   "args": {
+    "limit": 50
+   },
+   "sha256": "335f85d5984a7702c95d609dbbda42bca4767d15c1a621e39b4417d7502fe5c0"
+  },
+  {
+   "tool": "query_mcp_measurements",
+   "args": {
+    "sort": "name",
+    "limit": 50
+   },
+   "sha256": "335f85d5984a7702c95d609dbbda42bca4767d15c1a621e39b4417d7502fe5c0"
+  },
+  {
+   "tool": "query_mcp_measurements",
+   "args": {
+    "sort": "tool_list_tokens",
+    "limit": 50
+   },
+   "sha256": "4bb3551327dc93cd8ee752106de669955e2755bfffe5e805d8a250180df189e6"
+  },
+  {
+   "tool": "query_mcp_measurements",
+   "args": {
+    "sort": "tool_list_tokens_desc",
+    "limit": 50
+   },
+   "sha256": "fc5349957d40b5855b1b759053e1e5f075ef5f98f28c4d21bc1a29157147257e"
+  },
+  {
+   "tool": "query_mcp_measurements",
+   "args": {
+    "sort": "tool_count",
+    "limit": 50
+   },
+   "sha256": "4d602ca3d1e542c0914a7a68671c1f66d353776aabd1800a9e511089ea9d5f26"
+  },
+  {
+   "tool": "query_mcp_measurements",
+   "args": {
+    "sort": "tool_count_desc",
+    "limit": 50
+   },
+   "sha256": "ea85d611b1d3dd6438710d16ee5addaba11b03fa36bc002ef0255d296d3f3706"
+  },
+  {
+   "tool": "query_mcp_measurements",
+   "args": {
+    "sort": "per_call_tokens",
+    "limit": 50
+   },
+   "sha256": "e7a15c0b5c665280450809a72378508ff633ff71376292e4c7c8c2decf789580"
+  },
+  {
+   "tool": "query_mcp_measurements",
+   "args": {
+    "status": "alive",
+    "limit": 50
+   },
+   "sha256": "4f3cd773beff8514093153412b0b648054aa5a40440047e0b09040307c475617"
+  },
+  {
+   "tool": "query_mcp_measurements",
+   "args": {
+    "status": "needs_key",
+    "limit": 50
+   },
+   "sha256": "1a2cf083a533274f14d9278e38c237c60bec7c20d4db33df9c7f6c0c2c824ebe"
+  },
+  {
+   "tool": "query_mcp_measurements",
+   "args": {
+    "status": "not_run",
+    "limit": 50
+   },
+   "sha256": "8d0b7ab6498da686df9f5a0e01fec6330d04554964f9a78ff6493d1249dc5c3e"
+  },
+  {
+   "tool": "query_mcp_measurements",
+   "args": {
+    "status": "down",
+    "limit": 50
+   },
+   "sha256": "81d53b030a7e9b7065ee1e98adfc7a4319c722a09c7d7bfb6652eba3647f4692"
+  },
+  {
+   "tool": "query_mcp_measurements",
+   "args": {
+    "status": "error",
+    "limit": 50
+   },
+   "sha256": "81d53b030a7e9b7065ee1e98adfc7a4319c722a09c7d7bfb6652eba3647f4692"
+  },
+  {
+   "tool": "query_mcp_measurements",
+   "args": {
+    "slugs": [
+     "apify",
+     "atlassian",
+     "awork",
+     "aws",
+     "blender",
+     "brave-search",
+     "browser-use",
+     "browserbase",
+     "chrome-devtools",
+     "cloudflare",
+     "context7",
+     "dbhub",
+     "deepwiki",
+     "exa",
+     "figma",
+     "firecrawl",
+     "github",
+     "gitlab",
+     "godot",
+     "jina",
+     "kubernetes",
+     "linear",
+     "meistertask",
+     "microsoft-learn",
+     "mindmeister",
+     "mongodb",
+     "n8n",
+     "neon",
+     "notion",
+     "obsidian",
+     "perplexity",
+     "pitch",
+     "playwright",
+     "pleo",
+     "postgres-mcp-pro",
+     "qdrant",
+     "redis",
+     "sentry",
+     "slack",
+     "stripe",
+     "supabase",
+     "synthflow",
+     "tacto-cost-reference",
+     "tavily",
+     "teamtailor",
+     "terraform",
+     "unity",
+     "vercel"
+    ],
+    "limit": 50
+   },
+   "sha256": "335f85d5984a7702c95d609dbbda42bca4767d15c1a621e39b4417d7502fe5c0"
+  },
+  {
+   "tool": "query_mcp_measurements",
+   "args": {
+    "slugs": [
+     "nothing"
+    ]
+   },
+   "sha256": "81d53b030a7e9b7065ee1e98adfc7a4319c722a09c7d7bfb6652eba3647f4692"
+  },
+  {
+   "tool": "query_mcp_measurements",
+   "args": {
+    "maxToolListTokens": 5000,
+    "limit": 50
+   },
+   "sha256": "2aac3e63c5624da7f5407c13aa1391efb86ea46b41d7f36be8f945ec81b3845a"
+  },
+  {
+   "tool": "query_mcp_measurements",
+   "args": {
+    "query": "database",
+    "limit": 50
+   },
+   "sha256": "c59138c8911086d9c33baed4bab77d6ba6dc4c592e2ac7314d3ab74e430a06d0"
+  },
+  {
+   "tool": "query_mcp_measurements",
+   "args": {
+    "query": "browser",
+    "limit": 50
+   },
+   "sha256": "d804aa2e918ad428e8fe9347f41a7de4b1844e5b0a0a8f6e6a6137bd6081bc3d"
+  },
+  {
+   "tool": "query_mcp_measurements",
+   "args": {
+    "query": "github",
+    "limit": 50
+   },
+   "sha256": "90b82ce244caf27e12c56e94ac7abfdf03bd9a919ba7a9717db286e3fbd42050"
+  },
+  {
+   "tool": "query_mcp_measurements",
+   "args": {
+    "query": "test",
+    "limit": 50
+   },
+   "sha256": "2d115844fe2302d87c839e73ab2f19a7c565bcbac7c85f21f4099a060c4e52cc"
+  },
+  {
+   "tool": "query_mcp_measurements",
+   "args": {
+    "query": "docs",
+    "limit": 50
+   },
+   "sha256": "9bfe7626565341313dda8a932be7dcd02632f4598ec975997f822431df7a3e2d"
+  },
+  {
+   "tool": "query_mcp_measurements",
+   "args": {
+    "query": "design",
+    "limit": 50
+   },
+   "sha256": "737b97b248f74ab5cbfeaee60d5886227cb5b4018647aadeae20948a4507e1c0"
+  },
+  {
+   "tool": "query_mcp_measurements",
+   "args": {
+    "query": "deploy",
+    "limit": 50
+   },
+   "sha256": "d2ba257d3f230eeec9a3c8c702d664b381f10e8d15408d6bb7c07c72d3a66411"
+  },
+  {
+   "tool": "query_mcp_measurements",
+   "args": {
+    "query": "search",
+    "limit": 50
+   },
+   "sha256": "8f0faf69e65fd1fe5e7b343bbf0b91f516e7b46f4cd6beb470f91678d96150ee"
+  },
+  {
+   "tool": "query_mcp_measurements",
+   "args": {
+    "query": "pdf",
+    "limit": 50
+   },
+   "sha256": "478d332b29cfd7c33bd2da696b2ff4e5f9b95bb35f60a5fc03e55d26c3f90186"
+  },
+  {
+   "tool": "query_mcp_measurements",
+   "args": {
+    "query": "zz-no-match",
+    "limit": 50
+   },
+   "sha256": "81d53b030a7e9b7065ee1e98adfc7a4319c722a09c7d7bfb6652eba3647f4692"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "andante"
+   },
+   "sha256": "60c4f357b2da9f87d47bacf9cbca61f22c3f711c09e045c0ddc6c78e6d953be8"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "andante",
+    "detail": "full"
+   },
+   "sha256": "c0466dad67ad043396b4ec9e3c8a7492eef8128d31db5a5cb9efbdd3924c456c"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Andante",
+    "limit": 25
+   },
+   "sha256": "f623ffc7ca0e536afa145ae87ee30be115db2a05678e952e08eaee438e16d29f"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "antiyoy"
+   },
+   "sha256": "3756a42d49004f9e0ab96775357bd475e1f98230d972178ce1f993e86fa2d506"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "antiyoy",
+    "detail": "full"
+   },
+   "sha256": "0b820e0f3ce7d83b3f4afe254e91804b44335746dc21cca41d569268c0ed6ed5"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Antiyoy",
+    "limit": 25
+   },
+   "sha256": "2dc8016be29813c87c36f337649c4a89d2143418012b046cd4cfe9811bb9ba59"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "awesome-habits"
+   },
+   "sha256": "8dac802756ba80b0281250ddcc2c98c36cf320991fb5109a5a1070da353d4f0e"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "awesome-habits",
+    "detail": "full"
+   },
+   "sha256": "c36d07b16046eac8fc1349a1e02f49f3eb3d1d7f2b7a1d6403f82ff7509a547b"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Awesome Habits",
+    "limit": 25
+   },
+   "sha256": "2134a93b448f921d57e9e8d1deebf4f5d19b2c9849914f2b3c50cde84b25aab7"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "beanconqueror"
+   },
+   "sha256": "f0d64b460d24e30300236d260c4821fee6e1d34811640f7ff8ce913ce37fb8f8"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "beanconqueror",
+    "detail": "full"
+   },
+   "sha256": "32e93120abb718cff3a980acc12287a92123a5c684b7f8d0912f00132a6d7d99"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Beanconqueror",
+    "limit": 25
+   },
+   "sha256": "8b0be43b0b5dbb6f5f411036686dbc54820460120360232fce6319923da8435c"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "billout"
+   },
+   "sha256": "3a7eb1ad88a0908771fe4892ab71b9e13ec686de25e5edf44e5ef8a224ba290f"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "billout",
+    "detail": "full"
+   },
+   "sha256": "2a1a46f4b7acc37ca384f2906d973d7dfa2cb29c03c5c04fe565e5b80e510bb2"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "BillOut",
+    "limit": 25
+   },
+   "sha256": "0a641cbab7b799d0f8d66a27aa6e656ce9ef8740963d347785dcc97c6ce9f739"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "birdr"
+   },
+   "sha256": "a109a1333b05beedf52d8fd6cf3cd28981e2d85601fa5a1c47582ba9ad6e7a45"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "birdr",
+    "detail": "full"
+   },
+   "sha256": "ad9b387f158c16e70cd69b2f878bd8781e13cdec4429c40539ae682259e78ed3"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Birdr",
+    "limit": 25
+   },
+   "sha256": "89e318a86e09e89239bc0b3b9d1ccd3690226946d593050d4d38216b4f1feea0"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "board-game-stats"
+   },
+   "sha256": "a6e0bf0b169a3f38ea6e666616a95e7b0b7da33d267e1126787977f48a4fb2da"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "board-game-stats",
+    "detail": "full"
+   },
+   "sha256": "ca18920b3c33c86d624c8faa1c986eb0834e1fe76b03ca9c5a9833c84cf945a7"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Board Game Stats",
+    "limit": 25
+   },
+   "sha256": "4ebe390fe643609ba46612ae2b1095b0b643e33a22809742d1fc4080de7f308b"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "brewin"
+   },
+   "sha256": "112f1ec3ce37dee297f14a0bc7db078905859abdf6ff83e5a84d3d6d01f2be0b"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "brewin",
+    "detail": "full"
+   },
+   "sha256": "f70ff8801e62d607d324fa02b06d67cff29ccb356533ca8417b28f496f9f3f2a"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Brewin",
+    "limit": 25
+   },
+   "sha256": "acfd949e8507a5c968f3dcbb7694a500f806d911e09cbcc6af4c788bf61a6415"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "buckets"
+   },
+   "sha256": "5bdf64e60a478ddafd6eeaf6972085c92cf9677a0d81af1851307871c626c8dd"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "buckets",
+    "detail": "full"
+   },
+   "sha256": "59e5ed6da7d07307e21b29884e8946d5a8f4be2747793ba9ba5c320845cc1f40"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Buckets",
+    "limit": 25
+   },
+   "sha256": "ab2689fba1e75f0e7fcbd956e983815c97b948501b23bbc82155ff421e484ff8"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "burrow"
+   },
+   "sha256": "e4018f6ad411531b1ddced2fea359cbad65a791a9aa7b5188a164cbac5cc3970"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "burrow",
+    "detail": "full"
+   },
+   "sha256": "fa6f94aa59af0320c23011526c147064d67aedd0d04b82a57e811b535da535d7"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Burrow",
+    "limit": 25
+   },
+   "sha256": "c52d7e9d2658473c448665b2e389c9cb17103d8bf2ddde5b8e326b90ff9c31ad"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "calendar-op2"
+   },
+   "sha256": "78c22210e6b9cc87750dbbc238425502d3048f3286376c21b7acebf5b47b7351"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "calendar-op2",
+    "detail": "full"
+   },
+   "sha256": "24e73157f0285d4ca39adf6858d08a20d1a78046ad1966047b4d01d99be62c32"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Calendar Op.2",
+    "limit": 25
+   },
+   "sha256": "0999b98a05652b1416147cbb11d62edfaf137ae1c795678dbd503d5fd66ad0bc"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "cardr"
+   },
+   "sha256": "59c8533c557f8f62f21ada793f1a6ed157618b42945e096996852d8222a302ee"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "cardr",
+    "detail": "full"
+   },
+   "sha256": "18503af110e431fd69cdf5c998da0e8b5659c3ad6004c2fbe459ae1a9481253f"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Cardr",
+    "limit": 25
+   },
+   "sha256": "c67e636aea1dbc3d7aed42b42aa74cb08e74af693ef9018efc771f541fdfbd3b"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "koji-checklist"
+   },
+   "sha256": "633c62e868e50999ccb09db84d34c317816aee5d9185a23ef6bf2ce27c77234a"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "koji-checklist",
+    "detail": "full"
+   },
+   "sha256": "fa55e0a456fc10969ee7af1cfcf5383403ea60a5098cb8e871ac37b1ee1bba5a"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Checklist",
+    "limit": 25
+   },
+   "sha256": "b1b1ae9246763112319c6b3d43517893f963ca856be21a99e9c20bc83f283a45"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "chronicle"
+   },
+   "sha256": "3a54ebea85764b97152c6acc0b75650ce825ce63397f2686ff2df6e09efaafe7"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "chronicle",
+    "detail": "full"
+   },
+   "sha256": "3098e32652ec2592962b76a449d8611bf8b5c4dd5d45716a655254c94dd03950"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Chronicle",
+    "limit": 25
+   },
+   "sha256": "375e4189a319ad5538ff7b851efbb44a8abf437616b987de0ed8eebaa5553e7c"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "clickclack"
+   },
+   "sha256": "e63152e6a864c36fd2105edc8d07316103cde4abdedbcf5aed47d4ab17780d6b"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "clickclack",
+    "detail": "full"
+   },
+   "sha256": "75f2421d015fdd76efa2f27a79eb44f471225bdda0288a3c450395b036e448cb"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "ClickClack",
+    "limit": 25
+   },
+   "sha256": "564426e5ea25e42e7cdc04c1b22a12c3960fd4917322aa040ac45eae5cfe2014"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "collect-photo-journal"
+   },
+   "sha256": "2f1831b0b086abc96dc49d826fe0b14a84bcdefc17b0786d59b65a8826703039"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "collect-photo-journal",
+    "detail": "full"
+   },
+   "sha256": "41c1c7424d8da36112d6c219b37db36ae53889836b9163f36353ebffe779b832"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Collect",
+    "limit": 25
+   },
+   "sha256": "dcef691240bff140454da07f93783a2c875826f0fc4f6234e89c3e1feaed40b9"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "conjugato"
+   },
+   "sha256": "0ef7bc6ec2a38db4e3d8aba7a72ec0da928ba09d2384acae38bb7ea92839dca4"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "conjugato",
+    "detail": "full"
+   },
+   "sha256": "bb00eddc94fcd7dc41655b52711a6513a9a0b786ebb5a39b9d4a1ca93a481499"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "ConjuGato",
+    "limit": 25
+   },
+   "sha256": "ffcc301650c0e5995dd46b64a365e4b2d95a34063365ee5b17139acc35d54a42"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "countries-been"
+   },
+   "sha256": "c57575c2c73249bd094c9dc5e2b73cec7edda14f6c1989cc3003be06366c1467"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "countries-been",
+    "detail": "full"
+   },
+   "sha256": "212a98846e9f90b03d9692d2605b4d883aaff3856b4b7a5538606d827621e43d"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Countries Been",
+    "limit": 25
+   },
+   "sha256": "ea113c8f862386b16485ab8fc9273a0a37dfd118f656f4d56d16bb197abf26dd"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "cute-cut-pro"
+   },
+   "sha256": "06984e3d9bd3647e3da6d4833adb15101deb22915ab3d12bebb87b27d19bd845"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "cute-cut-pro",
+    "detail": "full"
+   },
+   "sha256": "a49bfdb90768403ae5ad51b97666e8947eb74e38c1a69e6d1b1c7b6d6d06d360"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Cute CUT Pro",
+    "limit": 25
+   },
+   "sha256": "fbb0a85526cb42d4ee4555f9c1b1d9fdd447df3647ea08c8b2603f8690a43e6b"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "darkplug"
+   },
+   "sha256": "d382eb273558a994ebc5e15812f4fe5db9c41ca2f70aedea8c0256d1f9ccfbde"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "darkplug",
+    "detail": "full"
+   },
+   "sha256": "08f9496cb1bfe6fc9f6f338c8e1a9bfc9b1db99bcf634861830eb9ccd4aca2bc"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Darkplug",
+    "limit": 25
+   },
+   "sha256": "2e45eb1c9285f4c64481c4ca71c82eddee0fab913a8d59ad64e582bb06cf2dc1"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "deckades"
+   },
+   "sha256": "9585e89956f6d86c78daaa2fce3799e7c8f8ac584451ea46d3e012656a920b43"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "deckades",
+    "detail": "full"
+   },
+   "sha256": "f3b47f37640b8630734aaf223a7edd1066d2899b71983cf5bdd8d37a0ad171d7"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Deckades",
+    "limit": 25
+   },
+   "sha256": "86ce426c7a2843d4de28f4c2c0f18c4299dbdc6a710a2e330586c333a80b3600"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "diarly"
+   },
+   "sha256": "c412984913d2026f4f281c08650c53721ba0e6155bb25cfe297b92bab169fa84"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "diarly",
+    "detail": "full"
+   },
+   "sha256": "257d557156e10ed5a82cd6e8a4bd0ee1eea9f561fd3b4d5cb79794a6fa530581"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Diarly",
+    "limit": 25
+   },
+   "sha256": "b200c0abef14c09e5a6cd84ffb9dbf6130868491f73a4850d8fbe208e032fc16"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "eagles-descent"
+   },
+   "sha256": "8cf9067c08f3abf0b2ab86711d0967120391b57f48d351490c3a812d05e37b64"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "eagles-descent",
+    "detail": "full"
+   },
+   "sha256": "ad6a9bb01d6bd8e77659292a0089ccd1360f93f7019a52d6868a05677ab0556c"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Eagle's Descent",
+    "limit": 25
+   },
+   "sha256": "d0b183d8017e8676540cbacec719f886caea99290ab471f7e9fcd6e5b66ed0ca"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "feelinmyskin"
+   },
+   "sha256": "1f8d20fa98de30a08ac0f40591af451b01f336fc3aaf1ff6c6125161113585dc"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "feelinmyskin",
+    "detail": "full"
+   },
+   "sha256": "bc363aeab1ebe52346e1ae796e30c0d57dad4244ebdedf29f0d6c7e5045da88b"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "FeelinMySkin",
+    "limit": 25
+   },
+   "sha256": "e4f3e98b2e069599a2353cef5620fe4eaf892800ae482c668fe9a88717871511"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "flashcard-hero"
+   },
+   "sha256": "5920ea875a65a762cdd0c82bff3dbc937bcbd47596913c0905af2a1c36317763"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "flashcard-hero",
+    "detail": "full"
+   },
+   "sha256": "a967c7cd8d1e7bd0bd3fbbf6ab65ba283b04de9bc2159b0c8093f33c9ff84de0"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Flashcard Hero",
+    "limit": 25
+   },
+   "sha256": "841e61ba58a1f2d598da569a8057b4620eda3abfcdbb5a45e36df945c6083fc5"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "flexishift"
+   },
+   "sha256": "7027b9afbc459b81eb3a70206bf56a7964dd22378417fc97c74ea3092c79d6c2"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "flexishift",
+    "detail": "full"
+   },
+   "sha256": "10e9526d7f1a9728a5da3b8f4ec4cd262b88f94253a0d9bd7f9bd74ae2a2e2a5"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Flexishift",
+    "limit": 25
+   },
+   "sha256": "74b18901408e1388ecfc0adffa8106261750974a3e785ca30b603e87e5ae3858"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "flight-ledger"
+   },
+   "sha256": "28927685cc76308e18ab35f98a722dcd08dbaa05a87c1698c1a58b3e856e66b6"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "flight-ledger",
+    "detail": "full"
+   },
+   "sha256": "e3fd6b7e87c4f95fe682b4449f0ee4517720d50f3ac7c4f667880cff400cce2e"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Flight Ledger",
+    "limit": 25
+   },
+   "sha256": "824a19b241c3b678f6cc44ecb6d54f0e0c439fe11bf5df7841d441d22bd2e5be"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "flow-expense-tracker"
+   },
+   "sha256": "dec6eca873826d74c402cdcfa78b6464258d2f12e9284897c57c9b77d0953a90"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "flow-expense-tracker",
+    "detail": "full"
+   },
+   "sha256": "b68e307fcb9eb0d3d065677041eb3d7006cbcc674a9733b1f9e8c8fc2f36acba"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Flow",
+    "limit": 25
+   },
+   "sha256": "d10a71ee0a6afaba6127213283423e4da5e9390374126104c8d9f25013cff6e8"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "fly-flight-journal"
+   },
+   "sha256": "1035e17cf0151b6a2069205ebbb180c56f46c24731e22ce3345d3f9de6e92b3a"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "fly-flight-journal",
+    "detail": "full"
+   },
+   "sha256": "58ee6efb0102f66f86274ddceff6fe933c5fd8038966bf8bf4f6c113b951b026"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Fly",
+    "limit": 25
+   },
+   "sha256": "e79d5fbdce68df53cb7e65d5049102662f7c0b715012704480b2718c923993a6"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "focus-monke"
+   },
+   "sha256": "43b0b672471e293f0f51161c6440858cba4e5f046ff2532614bbb3db7a08931b"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "focus-monke",
+    "detail": "full"
+   },
+   "sha256": "04e295eb3bde309b0e1317fb9497dbbfca3c923b8664f7ff7efa293744f23dea"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Focus Monke",
+    "limit": 25
+   },
+   "sha256": "f5458a1526be1b0539757ab80e84f68bebcf8a4c694bc9893e4b64c44a1489de"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "foodbok"
+   },
+   "sha256": "6818662eed3d4dcf8f0586972f48106fca4ea61baf04bf38d6f0320ad80729c3"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "foodbok",
+    "detail": "full"
+   },
+   "sha256": "d0d3002cfd60c815581cd747fc3195c39f929d77a58a4b50a098b6952af51ab3"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Foodbok",
+    "limit": 25
+   },
+   "sha256": "eae96810e0cad5a3bc2751f9e13daea17e6186973045da9ca57bba466b485b4d"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "footsteps-pedometer"
+   },
+   "sha256": "1da8ba5a369380d1157fcf103a61d3c0b8b8dd977fb65e3c48c9b1dfaa84e530"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "footsteps-pedometer",
+    "detail": "full"
+   },
+   "sha256": "f2f249a42831c4840911ec7a0b93c566ec37ec627dbb6f0a4c02f99deb0171ba"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Footsteps Pedometer",
+    "limit": 25
+   },
+   "sha256": "5dee886aa97036c924f221cbaa959c2e8052fb2db4e56ae20de0a80b930eaad4"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "grandpa-games"
+   },
+   "sha256": "1176cb93b7ad0da5d8ad057cd08d06caf2146f019463ba977f8924a5914fbab8"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "grandpa-games",
+    "detail": "full"
+   },
+   "sha256": "5bcb046cd9dc84a004054eb86f7fddc6d336a1af707d7442e54b748585a77080"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Grandpa Games",
+    "limit": 25
+   },
+   "sha256": "7ac8bbdd33819907ef654367b26f114dbf6106da4d3bb03d803bb96026e34f3a"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "grocery-smart-shopping-list"
+   },
+   "sha256": "64d04935605fad0535e992ce84080f976ce4f5921118ede6685c5867eec2351a"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "grocery-smart-shopping-list",
+    "detail": "full"
+   },
+   "sha256": "ba2484f3efbd7203e214cf8fd289e1920f9329f9f3ad0add235836e6b6c40df4"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Grocery",
+    "limit": 25
+   },
+   "sha256": "40cb8f18cb5b4cd7ebe985e93280f392cc23e8b7d7fddbeb6af0c28b42777f42"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "gymaholic"
+   },
+   "sha256": "661bc907618bb790cbce79ce3dff48910781216c6ae817da327332aabe4ff595"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "gymaholic",
+    "detail": "full"
+   },
+   "sha256": "6661d51504f73982d19ad4e3881e1578813758343d794c5705092749fcbae0cb"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Gymaholic",
+    "limit": 25
+   },
+   "sha256": "6458934256db038d168a635e686d1d86ff7233286c7878aa7f0f0fecc726d91a"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "hoplite"
+   },
+   "sha256": "bc5add5d6b683a9f06912c1e84225fb1b1216a20c5caf118ff859f5261b0d4bb"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "hoplite",
+    "detail": "full"
+   },
+   "sha256": "d1042b6cc5fe5b02bcc6be8160c5ccaa1492b8de977adaa500cd9ede0159b187"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Hoplite",
+    "limit": 25
+   },
+   "sha256": "d4a0d6eb439af5405c50c06c55890e5d9500ccbe1304a42cb62c7c691e31d05c"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "housebook"
+   },
+   "sha256": "7b8aa1a6bcd0166f087891cadaf1666e85e4feb6e072ad7d429ab80b672bde71"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "housebook",
+    "detail": "full"
+   },
+   "sha256": "a48591d60ae4d12878f0f4ed91d9b5c1f797e07664a9aeedd21dc216ee3aa044"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "HouseBook",
+    "limit": 25
+   },
+   "sha256": "f6ae579d8942f082b6f43084dd0402d8f04aec1e2ef2d07e12e02d06b0016236"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "idle-slayer"
+   },
+   "sha256": "df5247f1e0eab77ac44617130c3dbfba8e784b4fb81910b80d954a41cb4a9c68"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "idle-slayer",
+    "detail": "full"
+   },
+   "sha256": "449fc058a5533462618c96396d8a147d9698bc767790e488d63f815c831e61d4"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Idle Slayer",
+    "limit": 25
+   },
+   "sha256": "9e5cfac77f0e21e3f647121254a0d2b8a9caea8b719f6b5599cb330019269b79"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "inspec"
+   },
+   "sha256": "5a7f868b679abe3a18a9b1ac31e47664311c7d07ba109fe670a43b56bd0e8fb5"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "inspec",
+    "detail": "full"
+   },
+   "sha256": "228e2c35686b462a4802308c3e8a37907b3c24769b66951e29b508eee4bfd5b1"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Inspec",
+    "limit": 25
+   },
+   "sha256": "361dc4440df0904dc6f3e259d34885c893360fe499d1e8555b49f016b7d6129c"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "ironotes"
+   },
+   "sha256": "bb36ac1f98ff0e1cdeac61709a1b5cae00540b8ffb200a4eca10104051fbb1a6"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "ironotes",
+    "detail": "full"
+   },
+   "sha256": "fd0e678d16bd4057ae4a9774eeec87d6c7dd08899114d78df25ba8072bc11ae7"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Ironotes",
+    "limit": 25
+   },
+   "sha256": "e2057f5427ae15d21072417ff4c41b94decb06580fa69ca5ca2e1be088a06dca"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "iskra-studio"
+   },
+   "sha256": "d99379106b678bf4719ffc9589292ca47b65ef7f1d02fa4661c0821de612cc55"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "iskra-studio",
+    "detail": "full"
+   },
+   "sha256": "78362e0b88926d0d3c84a9e088f4b49f8726fe9e0ac351f4995e203081bcd61d"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "iskra studio",
+    "limit": 25
+   },
+   "sha256": "6376b9a38d1fc687e548878ff6dcbe54690ecf7eac165262b877628c5d41acf3"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "itemido"
+   },
+   "sha256": "259c227022bfe1178ac72ce3974c871208108ad6b5e274a4620313ad7c0b2c97"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "itemido",
+    "detail": "full"
+   },
+   "sha256": "3ad4b39f1ede8bcfdd6d6afe4d5f3953f15ce266b24cd65649d63dc859f737c9"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Itemido",
+    "limit": 25
+   },
+   "sha256": "711daf8a491f1fe5b362dc13214700a337cbf8bfad362e1d9236e23a87a48bf9"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "itsyhome"
+   },
+   "sha256": "1a817dc2cfaf22e0bf4688a2fb81677af7180d2d9bfad7e88b36913bc39848aa"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "itsyhome",
+    "detail": "full"
+   },
+   "sha256": "195511a4515004a118ba22880cc67631caff188fe38c1b0d5b6686d1be729961"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Itsyhome",
+    "limit": 25
+   },
+   "sha256": "219957ca2d0d0b888bf0e3082c1c586a7d3ab91b666ac875111f33cba0af6913"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "ivy-berlin"
+   },
+   "sha256": "b3a9eeffc0df0b31c4e2e32c58241af3fca04227fd7c9008848bca2940594af1"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "ivy-berlin",
+    "detail": "full"
+   },
+   "sha256": "47c38e8256ae5d7e7d63c1a1af3b73aeaf6d6c949bdad91ab9b74f582f11e31a"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "IVY Berlin",
+    "limit": 25
+   },
+   "sha256": "02765ee642444f59890e32067ac9277b144a2a279c1a4789c67abc4d484daf82"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "jigger"
+   },
+   "sha256": "b9f566ceea281db497369b3d33f07d8d4cae477bc7a161cea904fc18a827caaf"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "jigger",
+    "detail": "full"
+   },
+   "sha256": "0ceb4e7e08cfb05a12befdf35feacae89c3ede64f5fdab5eb3a20ae320665cb5"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Jigger",
+    "limit": 25
+   },
+   "sha256": "94e5dd92516f382636a114b982472ac80c6115ccf99612995259c07d26f711fb"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "lottapaws"
+   },
+   "sha256": "9e61aef1de1cdbe152b183590f338e325b7c47ce0d40b076618e2d3ea0b86036"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "lottapaws",
+    "detail": "full"
+   },
+   "sha256": "4600e86be4e8fe4d7f40ef6929e743219e2563bdba5f1cba3614a6d9bf01c0b0"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "LottaPaws",
+    "limit": 25
+   },
+   "sha256": "13d083c0bc258779c81acedeb4ccd98b5b44b98db60703cdb806e1e6ef2c09cc"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "loudreader"
+   },
+   "sha256": "3b723930efb084c70eb1ba6116070a95080f3e874c450026dfe6277b48865de6"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "loudreader",
+    "detail": "full"
+   },
+   "sha256": "020917657497b04cc1b2a0d357745592a80ddaf44ee015d0c8a83de46e4c97e0"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "LoudReader",
+    "limit": 25
+   },
+   "sha256": "37e2e120dd4a72b9cfaa5672946f10e95c3c76899473de853d0625e7dda96b72"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "mela"
+   },
+   "sha256": "05dcd2ee5f37338b736cf439db9614fcbe3cb4c38828efa51feae72967faa237"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "mela",
+    "detail": "full"
+   },
+   "sha256": "60de6a313fa66f4d828ac505b2c363e2820199438a03366d6357cfcb41eb560e"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Mela",
+    "limit": 25
+   },
+   "sha256": "0fa2053d4cba57258f813e0cc09e0db5997293c0f41dd0152a3a73f1a051b1b2"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "micasa"
+   },
+   "sha256": "d173189945b93c9f51cf8bd169798953e25ef3843f4cdf4970081cb3c1374c21"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "micasa",
+    "detail": "full"
+   },
+   "sha256": "ca5311450b4be54b33df4493423fbad699e8fc31410f2a568ae2768127d13b17"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "micasa",
+    "limit": 25
+   },
+   "sha256": "e0495b039e835542a2eb31e8255b96a8be25555165fcdf2a2aa099feaea73dc2"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "mini-bike-computer"
+   },
+   "sha256": "b0f2d7ce64c6972ea480aca03b4e7807640367164c196162d6f9e8f171ee081e"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "mini-bike-computer",
+    "detail": "full"
+   },
+   "sha256": "b6c854af274caf89d3299061b6eed8212ec63e982f4d2f4a66f4834947063a66"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Mini Bike Computer",
+    "limit": 25
+   },
+   "sha256": "1afd83c4800e32d205dad0048426572c11a18fc1fc2a8969467b2cc0f3672492"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "mochi"
+   },
+   "sha256": "72b52237731dc0230b2770b531f07add4c270495557b01cfd5edafb13c0b7742"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "mochi",
+    "detail": "full"
+   },
+   "sha256": "c67d18f2180d922cf7ecbf676c06b5c1aa7e8f359fb5a10e1e25334012425a82"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Mochi",
+    "limit": 25
+   },
+   "sha256": "941e6ddfdefaad15fb5bec0bf64a5562d290fbb20c12e80c9afec4fc8200864d"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "momentra"
+   },
+   "sha256": "1f88ebf621dc6df6328290727fd6fbc4e009b80630a74bdbdeeca5bf28780712"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "momentra",
+    "detail": "full"
+   },
+   "sha256": "14295322522db13d62e686da9f1786113063011151c3437f30433a75cbe34025"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Momentra",
+    "limit": 25
+   },
+   "sha256": "aed314afaa0478b5781c5837604c3730dae01539b64a0e75114f847886e458fe"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "monetal"
+   },
+   "sha256": "80303605a6b4f435a200cdd9d167ced2855a2cdd7074fc05cf755771481956a6"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "monetal",
+    "detail": "full"
+   },
+   "sha256": "e05f9ca32b019e65e9347fe5ada7c297b97a2f81834e862775828bcec9da3a8f"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Monetal",
+    "limit": 25
+   },
+   "sha256": "9d6cdd924a01e367c4bbe7db78bea8b1b34d50d9ec4fa0d21fc53d690a1754b5"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "moviepro"
+   },
+   "sha256": "3f5cad42459c2013088cfbfea5f881c8b69fd28ed832bdcaa4eee27593329205"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "moviepro",
+    "detail": "full"
+   },
+   "sha256": "460da1328e69863b9527319144f9c5ec5adec75520b5739465fb5e181537c946"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "MoviePro",
+    "limit": 25
+   },
+   "sha256": "9326c87bdc08dc6f552179e06f15cd58d753a7363e282631394bd80a347179be"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "mystuff2-pro"
+   },
+   "sha256": "b2d7f34c22dfc3da6a3708fcc38e67f5573252bcca0a9d99a59580c0c6ecc18e"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "mystuff2-pro",
+    "detail": "full"
+   },
+   "sha256": "28244015527d1a32272526ac9a245d1406956f8ddef8ccbcbf8cb9972298671b"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "MyStuff2 Pro",
+    "limit": 25
+   },
+   "sha256": "965d7ce8d5616d31a6afddbc2f2a5cbf0c56f7d647990714027b53b527e47c1e"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "nagare"
+   },
+   "sha256": "abd35251119a2fba9e72f46f03438cdf682a080493ccf592fd03e1e64e2c7549"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "nagare",
+    "detail": "full"
+   },
+   "sha256": "b63d757b55fe86bfc851af6db89da3ee714765c81dc93582888686cd464e1082"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Nagare",
+    "limit": 25
+   },
+   "sha256": "1fe061885411004870ab6e1a5a25a3dd982f5bbed9eb187f858262f8dbe2107a"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "neatnook"
+   },
+   "sha256": "360673770102e85746da60b385feb5ceaeb1b7f72ff16cb8011f3aaeca9f30cc"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "neatnook",
+    "detail": "full"
+   },
+   "sha256": "30fb31df82e1cb03e2c7d476d574e459d81b63d5d93e8919fc073f3a28c5e8f1"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "NeatNook",
+    "limit": 25
+   },
+   "sha256": "609a4bdeb72c3987963affcf231723cf7bf59741757c58dcf7d4ecf99ead973b"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "needlentory"
+   },
+   "sha256": "f2eda7093a78949dff6d2a88ddc510f5f5883b2a0c4a84da2997c48efad9c6ee"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "needlentory",
+    "detail": "full"
+   },
+   "sha256": "ac3a61ca50d1650642a63e6394dcea99c36bfa94c03095f7965d496d70b1a850"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Needlentory",
+    "limit": 25
+   },
+   "sha256": "6127005e7a668b145eb3566bae6d388abb8312210eec85b6c6700c0fd3ba5526"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "numbio"
+   },
+   "sha256": "ca49675870ff2e0a0c2c033cb3a92931a78ccb054c6d3c70419fcc7682b549d8"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "numbio",
+    "detail": "full"
+   },
+   "sha256": "e5344f2fccad1fec72ac6cbb08db9aaaddec431f795f97bca63e40128aa11149"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Numbio",
+    "limit": 25
+   },
+   "sha256": "29712c5674b19b804ce60f99d20d0c0bb56c1eef2d9dbc19320ffb23b0452319"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "obscura"
+   },
+   "sha256": "21254c942d3520e9572d4f57c2c230e80954d440d62893a34aaa96753a9bab50"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "obscura",
+    "detail": "full"
+   },
+   "sha256": "89c4de8ec8b7e03338d67c0e49fa2322586d720989f714cef5eec18de3acdb2b"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Obscura",
+    "limit": 25
+   },
+   "sha256": "5011708159337e878058b7d93f45ded2df4fed5bb1957ba4ea9e539eacb44f03"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "onebit-adventure"
+   },
+   "sha256": "bce0b85c3fe2f7a3a3404cef65ac0d8edc419939701e1af1f300dde754f639be"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "onebit-adventure",
+    "detail": "full"
+   },
+   "sha256": "5e69e06b72510e8d79b79e7a1b4e6b1801118c0b3016bb074b47c06f953ea730"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "OneBit Adventure",
+    "limit": 25
+   },
+   "sha256": "c073001d94e46e8ae46854341613814bc558cefa5ede3f1c99da2b8b97124ff7"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "outread"
+   },
+   "sha256": "09296332f4468449508c0a7d3990afdf547595d26a108b2abe52d5185958f471"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "outread",
+    "detail": "full"
+   },
+   "sha256": "f0a4d593a4a5cce2d4b711b6c8cfafb475be7118baa5fadfee45b811fe45b4d2"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Outread",
+    "limit": 25
+   },
+   "sha256": "f8d06741517213367b2ca4f0a64a5167e25c1bd441afef01898085e020456c4f"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "owntime"
+   },
+   "sha256": "ea109bc6bddb68310168c343fba08d4306b7c08cd7b91e88d2d2700afdc102b1"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "owntime",
+    "detail": "full"
+   },
+   "sha256": "86a0ac8269dcee1fd84e76728585625b639aa07a88984da25ae13074aafe7a9d"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "OwnTime",
+    "limit": 25
+   },
+   "sha256": "e26604c5b5747ebcbc5d24237a78bd32a85f75e6006620cb1f9e150dc957b5ba"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "packr"
+   },
+   "sha256": "c806d64e90c45babcef986d701b056f61732b13c75f048df1bfc8987bb3ecce0"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "packr",
+    "detail": "full"
+   },
+   "sha256": "858e7849d33f72c3f5d2da8afce1ea3c9c4419e29091cb61d0eeb8ee0b8013ad"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Packr",
+    "limit": 25
+   },
+   "sha256": "d18bec00f8264c00f277fdfeff449eccf91134cfbd20d5fae14def0f93534794"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "pennyworth"
+   },
+   "sha256": "5ad1fd6525a1bd023fa01224bbccfb048eb0d9f63d55d44e60154c4f6dec1267"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "pennyworth",
+    "detail": "full"
+   },
+   "sha256": "97db2272fe2d5768397be4bb23463a5d2cb4e2cd17d9c9813f7859b6527835ac"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Pennyworth",
+    "limit": 25
+   },
+   "sha256": "76a2912e596c2fcca141c50ab1142349fd3cf7d8a06080286c07c11e77f3b3ff"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "pestle"
+   },
+   "sha256": "53514c87e331f79572ff07eda75b668f2372bb2cc3a4a88fe6605b63d064ee84"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "pestle",
+    "detail": "full"
+   },
+   "sha256": "bc12f64b1ec4c103810c6ee6f7eea2e50565c59bc620aaf9bf32565cec03a59d"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Pestle",
+    "limit": 25
+   },
+   "sha256": "e1a842adf76f746729f55214efd8abb754eb976075d9c21f5b3c15f77fe3581b"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "photosynthesis"
+   },
+   "sha256": "15a540b60ef717f65eca186a58caa3d3f6dbe296d14a771dface625d75bc9f18"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "photosynthesis",
+    "detail": "full"
+   },
+   "sha256": "e11cc319b9840ee4e6c07a7edc9599acd1959d3c39752628aea323a7255268cb"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Photosynthesis",
+    "limit": 25
+   },
+   "sha256": "a8a883fad6bb86d2d848e02de996f23e2d39c04c04ee89595e61202f3ef0af8b"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "pinnacle-climb-log"
+   },
+   "sha256": "66531963fa9883207b270759f7368f5e319c325cf7271013e3591c6ee5b8eab1"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "pinnacle-climb-log",
+    "detail": "full"
+   },
+   "sha256": "80da997e1d521639dd6df6f12b7ae974d767f7aa35037a43769afb8bfd6caf5d"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Pinnacle Climb Log",
+    "limit": 25
+   },
+   "sha256": "42f28ee1886b0c91cc79b4e16f84c2a37e65d7bb219701d0648acd70d6cda72b"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "places-been"
+   },
+   "sha256": "9713ffd8705990a1e057060031e2cb765d4eed3f4204bc36e0d4540c9ffd6637"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "places-been",
+    "detail": "full"
+   },
+   "sha256": "11d18ea56932b0e83f778736a12d2db7b5058c4715e9e7ee20c3db076f3571a0"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Places Been",
+    "limit": 25
+   },
+   "sha256": "d1ec56609a5691bc217cac19ba13879cee8322d569f70c939749e5cc40d1406b"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "planiti"
+   },
+   "sha256": "5ae0cd8de1443303ef117cdc5d74db2e6098543cee1ee20c40fe67d6a040fc3d"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "planiti",
+    "detail": "full"
+   },
+   "sha256": "807bec0b982d5e04f76bb6475187fd7d800b378017c453229d68ff64178700ce"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Planiti",
+    "limit": 25
+   },
+   "sha256": "ccfe5c390570ad7d1996beec4ed98ddef5ec747200cf6b417d5acb410e595978"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "pocket-clear"
+   },
+   "sha256": "05909db0277d4d78780b4ad9f161bde569aca16b32ab1958a9814f3b98399049"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "pocket-clear",
+    "detail": "full"
+   },
+   "sha256": "e972f4f5bd28c6df225a9f0ca06156926485cbae9fe59b3900bdc23ebba12ea1"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Pocket Clear",
+    "limit": 25
+   },
+   "sha256": "a2848d67f882ed9924c98646c32d1c64f5eb8b9f3750c014a343dc3be8074d8d"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "potluck"
+   },
+   "sha256": "c323f0782ac9fae8241a3c425b6a0ab7be721c2b19ed5c5aba9f9ca7f396a469"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "potluck",
+    "detail": "full"
+   },
+   "sha256": "c16ceba9afa6254cdb369464b36875437a23101c658ddd587bca06a21c1945b8"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Potluck",
+    "limit": 25
+   },
+   "sha256": "246ad3c84631aec60c567cd28b8d90c817b92cb82e11e296f9ada8e3f2cc8e38"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "priime"
+   },
+   "sha256": "9dfdbb402e807d5056150bb70e8c6e9b9f044133238f69291afce593e4aa01ef"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "priime",
+    "detail": "full"
+   },
+   "sha256": "037cee311aa75fcba87aa44e73eb1c4c1d63f1f5b44211811609ff15d346f12d"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Priime",
+    "limit": 25
+   },
+   "sha256": "fc33d23d9b6459fc17fbf42b0fa2c5c12a561c4689c15d8a82d71055cfc71705"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "readlang"
+   },
+   "sha256": "a3cf786d4b44e4b2e2595ba3c4e807b1532b3e8e56e121b934384f5a77a55e75"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "readlang",
+    "detail": "full"
+   },
+   "sha256": "44194b8a39be5e13e2773ab3e310bf17c925e5e12c9415e9b2ff670f09368f75"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Readlang",
+    "limit": 25
+   },
+   "sha256": "bfd745c5ba1fdb4f25fe7c42aecf91aaac84df49f7cc56473e80743b09d7f024"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "recipechef"
+   },
+   "sha256": "e24685212a4e5562265fd5df6b30e57a1244c0fea5a91295fa152bd95298f94f"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "recipechef",
+    "detail": "full"
+   },
+   "sha256": "fc7a4d2b8dfe7366f01ada566d8c0eacacee2ce200113e787572b3c889d6c018"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "RecipeChef",
+    "limit": 25
+   },
+   "sha256": "0fe0321336a68b69cfa24ea0d183e539f2879a51e0710ac4f6b19c5aee165919"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "remindpay"
+   },
+   "sha256": "fbac61f33b7957416701e33b5430d3e8e234d1b36380463ea44f5908f48044f0"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "remindpay",
+    "detail": "full"
+   },
+   "sha256": "f851fc60712b1364ca9320f0ff0d20e055755df168b92ba17cfe6865059166c4"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "RemindPay",
+    "limit": 25
+   },
+   "sha256": "21b89b3666f211fa620050054cf3ccb7e0c8788113fb58292b4bf9c385495fdb"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "retinelle"
+   },
+   "sha256": "ae6b7320920c22be10f9288c7b7ba2e3253f3fb1d3506283231b3e37eb3f32fd"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "retinelle",
+    "detail": "full"
+   },
+   "sha256": "558ebe33d81747327d30b998f9bdc337016332efab2aad078bc58c2d75e9e0b3"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Retinelle",
+    "limit": 25
+   },
+   "sha256": "abfe0b64325f6c90df485af1c77edf5fe33be84a1853b4e6d5dc37afd8894747"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "rhythm-fasting"
+   },
+   "sha256": "44df6a45b2ac689a157f15b407ebcfc39e849aa2cb4fea1d098d242a5a3dc4f4"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "rhythm-fasting",
+    "detail": "full"
+   },
+   "sha256": "e8dd76e69588989f4ac676a55fd855f2150f162dd9bb478599b56b07773d78d6"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Rhythm",
+    "limit": 25
+   },
+   "sha256": "c4bc6aee8d4ff6193b6d0e4f5e0c924a8449886990068e9410301a3cffb97407"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "ringotan"
+   },
+   "sha256": "d077f07ba74f810d22ce715c686afe4b3be08fb70006358301108ffa1ca9e49e"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "ringotan",
+    "detail": "full"
+   },
+   "sha256": "8a7c31f6b5cc3091e70adff8490878232378ef9bd1a83867cf2ab80e50f9de0e"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Ringotan",
+    "limit": 25
+   },
+   "sha256": "1f05b4eeb831cc24e1da95b794254e6d486e28de9be2b70b8143c78ed539d66e"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "robokana"
+   },
+   "sha256": "8ae492f95d4f9b1b9e1a864460aa7613fecdcd151feb8c8c351659ab7d8de726"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "robokana",
+    "detail": "full"
+   },
+   "sha256": "4ffea7ad113070ea43cb720b51e9d32ab42064d36e13b59d2fda1340d1b7e8a1"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "RoboKana",
+    "limit": 25
+   },
+   "sha256": "3bf6a598a3a072be637fa93b67642b37c6be961ecc711ef23da95ec3827c5e59"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "scoreo"
+   },
+   "sha256": "c0100268c4569475fd260fd4955c99aec247897fb1cb6df0d6f008d7ab923be4"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "scoreo",
+    "detail": "full"
+   },
+   "sha256": "72001f81d61baad6b17ba867ef0b900fe6f9ffdb958bd70567661da27695e925"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Scoreo",
+    "limit": 25
+   },
+   "sha256": "235f2b5518dd3d47b839466caed7b22695a1cb02cd73b9f87c7876d3f5830923"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "shattered-pixel-dungeon"
+   },
+   "sha256": "c031c03a579bff8d00ff1db03c2d1a9c3103138484349440874979986e9812b2"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "shattered-pixel-dungeon",
+    "detail": "full"
+   },
+   "sha256": "2959d9a2aa300bfaba1f86ae5abbe859f127ce839bfbe20ea258ddabe1b217b7"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Shattered Pixel Dungeon",
+    "limit": 25
+   },
+   "sha256": "1cc9fde1a5c37aa10f3ea31397e7e686ad8094e4a109e28b41cd9389646ad59a"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "shoppylist"
+   },
+   "sha256": "0c9cd26921d2eb2d83b9e3e1854b5a062b2db2fdb91abe162075a2ea062fbd90"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "shoppylist",
+    "detail": "full"
+   },
+   "sha256": "1e8c5ad3234fd9bea15bfb79b89025985c6a7ab19d0c79fb2516cfc6c1a27cb1"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Shoppylist",
+    "limit": 25
+   },
+   "sha256": "378e7694889bd85bd8775d7f1321950545972ede0c4b27bc7df49215beeb3c8e"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "skyflow"
+   },
+   "sha256": "3e145e96b97e95d654e5bc88f40461e1d1f0c824b13d2db5223641d41ce62e56"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "skyflow",
+    "detail": "full"
+   },
+   "sha256": "05f2dd99f793c7e150058726bbb6fc9a8a6082e61190db0e611d1dd787b244aa"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Skyflow",
+    "limit": 25
+   },
+   "sha256": "db12fa700c70ef248611388188623ce1a4c0604499a1b7ed1864929105be01a3"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "smart-tasks"
+   },
+   "sha256": "17455c1d2c5eb1448d0b1320f845f5199820ff290796834416464e7fa4e8fd57"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "smart-tasks",
+    "detail": "full"
+   },
+   "sha256": "6984d8015b171116afb4208d9c4f8e28bdbd3a349aab60abcfab7f736c717cd5"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Smart Tasks",
+    "limit": 25
+   },
+   "sha256": "a8478b4f63c7934fdb671834584da2b56ba7941223140c0385a8cf0990bf21ab"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "smart-timetable"
+   },
+   "sha256": "6018c937d1e99a422774ebe20425d91bb2a1cd8bb981156ce5c13e6fe38a3759"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "smart-timetable",
+    "detail": "full"
+   },
+   "sha256": "23892f53517b322d977da2987155a18486909cb5248e4fc28468bf5bce64a81c"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Smart Timetable",
+    "limit": 25
+   },
+   "sha256": "21420ec7bff4bde17a59b90fe6462f80bfacc760e4e63f9ac4b4e2a68a615df5"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "sommo"
+   },
+   "sha256": "3b8fbdda01b4acdfe058ccd47d545ce989d483db594f48e553cf419e26632462"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "sommo",
+    "detail": "full"
+   },
+   "sha256": "f72feea6e639d607248bc9b3ccf33c1eba457e4f4c04296f7a4fc157b58adcb6"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Sommo",
+    "limit": 25
+   },
+   "sha256": "fcd209ca194c5d2a57e3310dea9995692188d1991806365efa985f5882d590c1"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "spit-notes"
+   },
+   "sha256": "ff90f95025c741881ee12d25d30a9857efae8f6e6eff90f05164843b6a092f2a"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "spit-notes",
+    "detail": "full"
+   },
+   "sha256": "299979c1fbebda2a4f32b02bc082eb99ba5025b83cb2309e613a76039541af22"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Spit Notes",
+    "limit": 25
+   },
+   "sha256": "4d7b3f870a49bd30036cc1960e1c65aef8f073367dec507ff9fe1daf4e684e00"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "star-planet-finder"
+   },
+   "sha256": "3e23c59d069291cde4ac4896e41720c279de6e5927b9d57a8c11b662b83c5910"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "star-planet-finder",
+    "detail": "full"
+   },
+   "sha256": "ac882c617339099173c5a5bb96494e76831326b921f531963b47954aaa69117d"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Star & Planet Finder",
+    "limit": 25
+   },
+   "sha256": "cfecc3d0601c3c7d82d517ee0177617ed1d5623bad6670f6dbf8ea0cbeab3cb5"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "strive"
+   },
+   "sha256": "5ace8ffc52cd5f23efdd7547d900e5ddec7f1de3cec09f0ffd100d0e579384b0"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "strive",
+    "detail": "full"
+   },
+   "sha256": "c30ceb5f6313cd7498098a2b9b2e05862b4a681cd29152e5d07b550631df549a"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Strive",
+    "limit": 25
+   },
+   "sha256": "e72edcd5781d6202629f8201ba828c5684c32d2f3c13a95098e58a9f601ecdc6"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "subtotal"
+   },
+   "sha256": "244977fade30912fa4d693e6f6b75660643e76b8b2c50d662a53c58e434a8efb"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "subtotal",
+    "detail": "full"
+   },
+   "sha256": "e7ce186410d4a55e3224a06dbae0e8e96e1336911a37035c581464793e2b377a"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "SubTotal",
+    "limit": 25
+   },
+   "sha256": "16af9db2105a6e01b40d65435c3a4f023a6c44d29e0bd0280d5f0e4c43aa5811"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "subtrack"
+   },
+   "sha256": "98dc6bf205b36699f73580977463b3208e38940c3858a00a0cfbc2dd2093eedb"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "subtrack",
+    "detail": "full"
+   },
+   "sha256": "048a09dc749a619f2f6a1a15a049cf00cc6a62a261e58aa28a5397736d772d83"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Subtrack",
+    "limit": 25
+   },
+   "sha256": "9340a1d1e1a30936c258e85e1b29c96e974ff6672f507258a620fa96197c2549"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "great-refinery-run"
+   },
+   "sha256": "e76b0b216683341f13a86c3d3e36fd3e2c5a18cb37528cdf55868290b538f4c9"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "great-refinery-run",
+    "detail": "full"
+   },
+   "sha256": "ae475cb9829e2f9866ff9bdab43cf5e54679a820b57a0a3ef15e58e641e3a94c"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "The Great Refinery Run",
+    "limit": 25
+   },
+   "sha256": "cb65d38aecada68e6787bc0274c4d61ad24ba06106a387ebd97da513fede056e"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "the-recipe-box-to-go"
+   },
+   "sha256": "c0f0c0514b2079ad061b5053d18dda7b18ee9677f8675e3c11ceee93ce934491"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "the-recipe-box-to-go",
+    "detail": "full"
+   },
+   "sha256": "4dd578a40910776025ea3f7364fa2392dcf35369070d5bbd32fe37203237124a"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "The Recipe Box To Go",
+    "limit": 25
+   },
+   "sha256": "2106b91da0c57a731b76e32d7bd8683e4cfe8c7f6ebe0ce613ef52916d6539a6"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "there-travel-map"
+   },
+   "sha256": "c0c6389a1a8b2a4efbf4580e72a8105de91c4ef037343787a113b6f796d576d4"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "there-travel-map",
+    "detail": "full"
+   },
+   "sha256": "66b64b098e9addf9bf6e842c224100ab37ba8b47e66a6c0680150cf1092dcc57"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "There",
+    "limit": 25
+   },
+   "sha256": "fc6feb3e6dbfed9d974d74adf5137ad73c130553de90e669dcb7d6ddbd379282"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "tiao"
+   },
+   "sha256": "bb3512cce07b2f4fb9438f1d8b0755eb754d8fdd029d418ee80f60024fe17278"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "tiao",
+    "detail": "full"
+   },
+   "sha256": "b5d43d821bf2b9026db52b0a9076d6d88a3de90eaa72460e15797cc7838c980c"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Tiao",
+    "limit": 25
+   },
+   "sha256": "54864cc815b4ff74d10841386bf8fdce1227e3eb00e16aaec061e6280a13eeb1"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "timemator"
+   },
+   "sha256": "2ed332ec1bc99bc0e9f9f85f45e725eccb884dd9dfe225895dd7cf35885624b2"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "timemator",
+    "detail": "full"
+   },
+   "sha256": "6fde13ed6b36bfbf38b63b247094a248fc03c99867f431d6a500f3a494e36269"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Timemator",
+    "limit": 25
+   },
+   "sha256": "db16f650a16f9fa298221ffaa047efb817bd4a49407202c55fbb39bcb7eade26"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "jotaen-timer"
+   },
+   "sha256": "1b1524bbcb65d93e182102a185e70d4ed944c017a46f40f287031abec28d8ea6"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "jotaen-timer",
+    "detail": "full"
+   },
+   "sha256": "b70a98e48f61b7221484abe8afca78b6b370134c88d3941ccd967b404b91b066"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Timer",
+    "limit": 25
+   },
+   "sha256": "d5b74275cae0f991d083af355b2d1051bff3fb9986f709f7c87781a6caf24c74"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "timery"
+   },
+   "sha256": "8d0a7bbab9bae4a64e701d40f9ae71ef96e1e1b74146b55ddeb1ae39b4c60657"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "timery",
+    "detail": "full"
+   },
+   "sha256": "ee3ae039981ab99c9994ec51889c9a81e909f7df40606585dadf3db596c9f3ea"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Timery",
+    "limit": 25
+   },
+   "sha256": "cf623ed9c9a05caea2b515b35b4656ecbc55d4982126719ac797dcdabe43e0ed"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "timetagger"
+   },
+   "sha256": "a3fc1edda4fd1d1013982ab3c908b64f64ee87477adbb095c3593e33cdba9a5e"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "timetagger",
+    "detail": "full"
+   },
+   "sha256": "7de23ad0d1c518a6cc96a1de9c4a5481767615785da768c83c692a71ec8f421c"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "TimeTagger",
+    "limit": 25
+   },
+   "sha256": "b6011056ee196ec7a5e05d276e30a2882bc186be1cc0fb2efb664621ffbfa7c0"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "travelly"
+   },
+   "sha256": "e461a042dde0ba3f92738e9155b34ebdab2e98c348fa097914f57aed28e3b1f5"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "travelly",
+    "detail": "full"
+   },
+   "sha256": "bee1d085445ecabe59ac0051a158c74e8c7393e239167a059af2bfee5d97038e"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "TravElly",
+    "limit": 25
+   },
+   "sha256": "c43e1ef6bc5b3435503b345074b418a3917d8fa3fcf4b6e869a1942421ec1812"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "trilog"
+   },
+   "sha256": "dc7476c81bb52f22cc5d582a88e963a9710a6013b84e3a90d0f9c216bd1332f9"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "trilog",
+    "detail": "full"
+   },
+   "sha256": "6e6de53e46ddbc0182d0f70c3aa801817a9938849ce61711d3e7a59985057b95"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "TriLog",
+    "limit": 25
+   },
+   "sha256": "9e2d9aae63f25d84767462180ab5491899b5ff274c6db89c360be0da17c6cc34"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "vinyl-record-app"
+   },
+   "sha256": "5494f6f808d66309e0aa38af3df326c5e1ac473e49ac5a4bb2748b5015df09b8"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "vinyl-record-app",
+    "detail": "full"
+   },
+   "sha256": "9b2cc1e64cbd29b335c457ca2fdc135a3cfe01a2710653096ac14beb8df152fc"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Vinyl Record App",
+    "limit": 25
+   },
+   "sha256": "1e33399d50edd6dbde3735a8b98c3f37b8672f0498495d80f5694a29247b79e3"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "wax-spinner"
+   },
+   "sha256": "2e34b7251332c69fdd8b649302f60b9ce152c92903247b448939794811e23e44"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "wax-spinner",
+    "detail": "full"
+   },
+   "sha256": "7d7f0451d93a34146eca18e75ee79332f3956ea34e8cbee001f6002b949aa2eb"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Wax Spinner",
+    "limit": 25
+   },
+   "sha256": "75a5fd86ef27b97f10e8eac3d3a2e877dabddd7372f77e86a9100b288562031c"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "weather-fit"
+   },
+   "sha256": "c7e50f9c2d370a609457ab6f57fd0624f7fa4a55659acbca2cfb646140bf4b05"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "weather-fit",
+    "detail": "full"
+   },
+   "sha256": "48423b541fb48b62adbc45389bda4a829b4e0b80c11a3cb493cc6d7c43b8e19d"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Weather Fit",
+    "limit": 25
+   },
+   "sha256": "4b0321a8d9df796b6c562820c540d69b18621a6c8b19b3a530c62261b19f5d5a"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "workinghours"
+   },
+   "sha256": "91375a1cf6b6f5edf74b597ff38f08146915deac9c58315334a7de7ba5d14132"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "workinghours",
+    "detail": "full"
+   },
+   "sha256": "fea62a65bd8d26786761f84374434a79ac12093a941f9364e110546fdcde75f4"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "WorkingHours",
+    "limit": 25
+   },
+   "sha256": "4b7f1a3d1515994ab0f6b6d4da3b25b92a8f7117d644fc96474f21ddfbdd6a32"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "worktimes"
+   },
+   "sha256": "db9c70b3ad783e1405e674a331287b6d1f8bb2697447ff4e352d61b1686d1e35"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "worktimes",
+    "detail": "full"
+   },
+   "sha256": "d75e65ccc81a9532fbdd6f966b74100c2625b4ddd90de6b655d414344b91f983"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "WorkTimes",
+    "limit": 25
+   },
+   "sha256": "deb7d3996fc39721b4f41306010d27d722c27bec65b2f59daa42f6d56d9247bd"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "worth-it"
+   },
+   "sha256": "26f46f49be1bfb3c3037ca90f4e7fe2e300e85542399861875618d1d5f84a2f5"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "worth-it",
+    "detail": "full"
+   },
+   "sha256": "70c1b7520708641a2e8c90596ee0ea48efb4e0700f3a0a7923c8c48ad40a6cc2"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "Worth it",
+    "limit": 25
+   },
+   "sha256": "2711b3e679debb9415567e45755a045164765ec8b70ab8eee2f039c0280a1bac"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "yourflights"
+   },
+   "sha256": "b8b517aaa33a108d67c965fd25abcf4217e63c6ac8ee155380073bc51475fa96"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "yourflights",
+    "detail": "full"
+   },
+   "sha256": "f707260a56260932162c2f21c5a03ffcd179e3a310dced9d8ad9899ff0bda914"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "YourFlights",
+    "limit": 25
+   },
+   "sha256": "57d4f50168ad4fc3d2309dac0ffec966ed242d75b71c67bbf95c8f44f019398d"
+  },
+  {
+   "tool": "get_app",
+   "args": {
+    "slug": "nothing"
+   },
+   "sha256": "3c206111ec54b0458b405707e3f3d13d4f1de1ee32cfabb3065da7a5ead52bea"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "app",
+    "category": "health-fitness",
+    "limit": 25
+   },
+   "sha256": "e519dd2989264039b3df6da5587aaae680c24d319dae195bba20b0d919b76c5a"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "app",
+    "category": "productivity",
+    "limit": 25
+   },
+   "sha256": "ca8c736d35eabe29b4246cb842c7b28c49c788edc0eb302eef0f980f8bf56e6a"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "app",
+    "category": "finance",
+    "limit": 25
+   },
+   "sha256": "7dd9d9080389fa83f6672b550d4cb116faf166a15f3a91527e19aa5f7aa8801a"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "app",
+    "category": "learning",
+    "limit": 25
+   },
+   "sha256": "a24655232ea054a7ebd4775645b87d9d52ca63a09ee62b41d4fff8b2f79ca92b"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "app",
+    "category": "photo-video",
+    "limit": 25
+   },
+   "sha256": "7aec29eb48fe018ade9a54d7822d159245a71a7ac4def4ac71981854185ed1d2"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "app",
+    "category": "business",
+    "limit": 25
+   },
+   "sha256": "c3be45359aaa973f3ffcfed46b6c17db1e1a4a9fe57f977fbb9aeae388f7ee5e"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "app",
+    "category": "travel",
+    "limit": 25
+   },
+   "sha256": "8006fef0edda968c33c93137d8df31eece717d6773babb7e0d6806280b957f8a"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "app",
+    "category": "games",
+    "limit": 25
+   },
+   "sha256": "1ed1c008f4985c6505ddf82a1c0dc2ba26a2e7597ad1c1a0571d3812142e9aaf"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "app",
+    "category": "home-living",
+    "limit": 25
+   },
+   "sha256": "f0cc37239be9b9cdd57fcc52c5e7393616e6e29941511e44e3b58b6fe25b28ad"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "app",
+    "category": "food-drink",
+    "limit": 25
+   },
+   "sha256": "b94495d55c1df52c29c880643756aa9bed2358a2118596ef55cf472ae730283b"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "app",
+    "category": "fashion-beauty",
+    "limit": 25
+   },
+   "sha256": "122d49503879610ade7ab86accf423eca1228a1c2a87a9891349186981f16a4c"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "app",
+    "category": "hobbies",
+    "limit": 25
+   },
+   "sha256": "0f1c7d7c63501c12129e9b3c047a969350d03a5a49887f998e1dc015a5849f7a"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "app",
+    "freeTier": "free",
+    "limit": 25
+   },
+   "sha256": "ff27a7d56cc759579fb2151a414cd5777937dc7f07e6bfa492e83070eca445e6"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "app",
+    "freeTier": "free-plan",
+    "limit": 25
+   },
+   "sha256": "fcfc9ee67d7d9d1dcbcd1e409d1ae2e183e68a4888d4393d47d9e4de0bc42fce"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "app",
+    "freeTier": "trial",
+    "limit": 25
+   },
+   "sha256": "0a145749ec664cd08aa0f44b57786ec32572b9b79dc86ea82c6b102b51147d16"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "app",
+    "freeTier": "paid",
+    "limit": 25
+   },
+   "sha256": "865c58ec9390a0a067c77618ee4d69ec855bb3ce6fe9c2cd578ede87dd343ada"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "database"
+   },
+   "sha256": "8f4a87bf3789fa8a5cd1e70e52302df62ede53d709aa7c0d773f02eeac5936fd"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "browser"
+   },
+   "sha256": "7e3fb1cd758ed1f16d613da4824ef8e07f8da10514b7ee116bdd938f67821ecc"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "github"
+   },
+   "sha256": "c2f871208e4f26f279e90ae9a05f957bdb77030d58243715553d794243610edd"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "test"
+   },
+   "sha256": "3d5c52f33e8034cd865a975080c24e9dc4c1d2f6cd4769498e361a8f36e47d2f"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "docs"
+   },
+   "sha256": "d978a627b3de59d061d3bf9a5656ff149aa860370e9f6287108483a95f5a59f5"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "design"
+   },
+   "sha256": "9c2a96ca5ee8b693f5ef057ea96c9020d8cd29b5bfe314e95dfb28007547d15d"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "deploy"
+   },
+   "sha256": "063baf724a35896703f8366b4d6ff7bf86c49510d632f009e8829fb3f5a77d89"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "search"
+   },
+   "sha256": "6a8c5152aa2f0956596879a8f7aa8bdeab39bf7f5f794762be90fb10f5ba6d92"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "pdf"
+   },
+   "sha256": "b2071ae4488efdda1b158889ba717c7df0c091e606261f0bcadd044022f74d39"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "zz-no-match"
+   },
+   "sha256": "ecfc3f97cc6ab05746758db7f7723f342f85b2e4c7c821cdcb1caa9799a1225a"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "habit"
+   },
+   "sha256": "3b73c9151995a9baea38480341fa4f1d851abf8b699663951daf109d62bd30c2"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "budget"
+   },
+   "sha256": "2345088fdf0c28cca458028121170151418cd2317e3a57531eac7e8fe59d9099"
+  },
+  {
+   "tool": "search_apps",
+   "args": {
+    "query": "photo"
+   },
+   "sha256": "6f066b085c6623cccf284bea9ec195be6c319510072a11dba197df3452fd469d"
+  }
+ ]
+}
