@@ -77,7 +77,13 @@ describe("stdio MCP protocol", () => {
           clientInfo: { name: "offline-contract-test", version: "1.0.0" },
         });
         expect(initialized.error).toBeUndefined();
-        expect(initialized.result?.serverInfo).toEqual({ name: "CookiesForAI", version: MCP_SERVER_VERSION });
+        expect(initialized.result?.serverInfo).toEqual({
+          name: "CookiesForAI",
+          title: "CookiesForAI",
+          version: MCP_SERVER_VERSION,
+          websiteUrl: "https://cookiesforai.app",
+          icons: [{ src: "https://cookiesforai.app/icon.png", mimeType: "image/png", sizes: ["192x192"] }],
+        });
 
         rpc.notify("notifications/initialized");
         const listed = await rpc.request("tools/list");

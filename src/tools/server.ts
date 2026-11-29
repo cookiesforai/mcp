@@ -2,7 +2,7 @@ import { z } from "zod";
 import { CHANGE_KINDS, type ChangeKind } from "../site/changes.ts";
 import { FREE_TIERS, isIsoDay, type FreeTier } from "../site/content.ts";
 import { PRODUCT_CATEGORIES, type ProductCategory } from "../site/products.ts";
-import { SITE_NAME } from "../site/site.ts";
+import { SITE_NAME, SITE_URL } from "../site/site.ts";
 import { searchApps, getApp } from "./apps.ts";
 import { loadAll } from "./catalog.ts";
 import { searchChanges } from "./changes.ts";
@@ -157,7 +157,15 @@ export function serverInstructions() {
   ].join(" ");
 }
 
-export const SERVER_INFO = { name: SITE_NAME, version: MCP_SERVER_VERSION };
+// icons and websiteUrl (MCP Implementation fields): without an icon, claude.ai showed the host's logo for our connector
+// (F849, 29 November 2026). The file is app/icon.png, served at /icon.png.
+export const SERVER_INFO = {
+  name: SITE_NAME,
+  title: SITE_NAME,
+  version: MCP_SERVER_VERSION,
+  websiteUrl: SITE_URL,
+  icons: [{ src: `${SITE_URL}/icon.png`, mimeType: "image/png", sizes: ["192x192"] }],
+};
 
 /**
  * Registers every tool on an McpServer (mcp-handler's server). The output schemas (lib/mcp-server/schemas.ts) are not
@@ -168,8 +176,16 @@ export const SERVER_INFO = { name: SITE_NAME, version: MCP_SERVER_VERSION };
 export function registerTools(server: { registerTool: (...args: never[]) => unknown }) {
   const register = server.registerTool as unknown as (
     name: string,
-    config: { title: string; description: string; annotations: typeof READ_ONLY; inputSchema: z.ZodObject },
+    config: { title: string; description: string; annotations: typeof READ_ONLY & { title: string }; inputSchema: z.ZodObject },
     cb: (args: never) => Promise<ToolAnswer>,
   ) => unknown;
-  for (const d of TOOL_DEFS) register.call(server, d.name, { title: d.title, description: d.description, annotations: READ_ONLY, inputSchema: d.input }, async (args) => d.run(args));
+  // The title goes in annotations too: Claude's connector directory flags a tool without annotations.title (portal step
+  // "Content", 29 November 2026), even when the tool's own title is set.
+  for (const d of TOOL_DEFS)
+    register.call(
+      server,
+      d.name,
+      { title: d.title, description: d.description, annotations: { title: d.title, ...READ_ONLY }, inputSchema: d.input },
+      async (args) => d.run(args),
+    );
 }

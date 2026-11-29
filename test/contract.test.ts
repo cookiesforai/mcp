@@ -25,7 +25,8 @@ describe("tool contract", () => {
     expect(TOOL_DEFS).toHaveLength(10);
     expect(new Set(declaredNames).size).toBe(10);
     expect(registered.map(({ name }) => name)).toEqual(declaredNames);
-    for (const { config } of registered) expect(config.annotations).toEqual(READ_ONLY);
+    // The title sits in annotations too: Claude's connector directory flags a tool without annotations.title.
+    for (const [i, { config }] of registered.entries()) expect(config.annotations).toEqual({ title: TOOL_DEFS[i].title, ...READ_ONLY });
   });
 
   it("returns schema-valid structured content or a visible tool error", () => {
