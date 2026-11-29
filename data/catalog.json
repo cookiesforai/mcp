@@ -1,7 +1,7 @@
 {
  "format": 1,
  "exported": "2026-11-29",
- "siteCommit": "b5a6d5dd6fe226dcd049b49cbd6a5b9b3c93c076",
+ "siteCommit": "d8ded60e7ba5837b95a5e03e28898ed5325fda7a",
  "needs": {
   "blender": "Blender with the MCP for Blender addon enabled",
   "brave-search": "A Brave Search API key",

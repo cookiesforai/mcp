@@ -38,7 +38,8 @@ Then point a client at the local command, for example in Claude Code:
 claude mcp add cookiesforai -- node /full/path/to/cookiesforai-mcp/src/stdio.ts
 ```
 
-`npm run http` serves the same tools over Streamable HTTP at `http://localhost:3000/mcp` (set `PORT` to change it).
+`npm run http` serves the same tools over Streamable HTTP at `http://localhost:3000/mcp`, on this machine only (set
+`PORT` to change the port, `HOST=0.0.0.0` to open it to other machines).
 The local copy answers from `data/catalog.json`, so it is as fresh as the last export; the hosted endpoint is always
 current.
 
@@ -58,8 +59,9 @@ current.
 | `get_app` | One app: platforms, free tier, cost, privacy label, the maker's AI statements, sources. |
 
 Every tool is marked read-only and idempotent. Searches return identifiers and a `next` call for the matching get
-tool. Answers are compact by default; `detail: "full"` adds the long text. Every answer carries `structuredContent`
-with a count, what the catalogue covers, the data date, the source and the license.
+tool. Answers are compact by default; `detail: "full"` adds the long text. Every successful answer carries
+`structuredContent` with a count, what the catalogue covers, the data date, the source and the license; a record we do
+not hold comes back as an error with the valid identifiers.
 
 ## How the facts are made
 
@@ -79,13 +81,14 @@ https://cookiesforai.app/contact.
 | `src/site/` | The small helpers and record types the tools use. | MIT |
 | `src/server.ts`, `src/stdio.ts`, `src/http.ts` | The MCP server and its two ways to run. | MIT |
 | `data/catalog.json` | The records the tools answer from, only the fields they read. | CC BY 4.0 |
-| `data/open/` | Two datasets as CSV and JSON: MCP servers and the AI changelog. | CC BY 4.0 |
+| `data/open/` | Two datasets as CSV and JSON: MCP servers and the AI changelog. | CC BY 4.0 (its `scripts/`: MIT) |
 | `scripts/` | The export from the site and the questions it checks. | MIT |
-| `test/` | Tests: every answer against the site's own, the protocol, the data. | MIT |
+| `test/` | Tests: every answer against the site's own, the protocol, the data, the HTTP server. | MIT |
 
-`npm run export -- /path/to/site` writes `data/catalog.json` from the site's content and refuses to finish unless all
-of its answers (about 970 questions: every record through every tool, every filter, every page) equal the site's own
-server code. `npm test` checks the same answers again, plus the protocol and the data.
+The site's own repository is private, so the data is refreshed by us: `npm run export -- /path/to/site` writes
+`data/catalog.json` from the site's content and refuses to finish unless all of its answers (about 970 questions:
+every record through every tool, every filter, every page) equal the site's own server code. `npm test` checks the
+same answers again, plus the protocol, the data and the HTTP server.
 
 ## License
 

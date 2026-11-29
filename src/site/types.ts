@@ -7,9 +7,8 @@ export type FreeTier = keyof typeof FREE_TIERS;
 // from lib/content.ts (value)
 // A tool or MCP server record shows only whether it has a free tier, one cost sentence with no money
 // amounts, and a link to the vendor's current pricing page when there is something to pay. Wrong or
-// stale prices are a reputation and legal risk: since his ruling of 2026-10-16 (reversing 2026-10-03)
-// a price may stand only in a price change of the tracker, dated, with the maker's pricing page and a
-// saved proof (lib/changes.ts pricedLine, memory/no-fetched-prices.md).
+// stale prices are a reputation and legal risk, so a price may stand only in a price change of the tracker, dated, with the maker's pricing page and a
+// saved proof.
 export const FREE_TIERS = {
   free: "Free", // entirely free or open source, nothing to pay the maker
   "free-plan": "Free plan", // a free plan plus paid plans
@@ -49,7 +48,7 @@ export type Product = {
   builtWithAi?: MakerSays;
   indie: { basis: IndieBasis };
   proofs: Proof[];
-  /** The weekly re-read (ops/facts-refresh.mjs appFacts, 5 November 2026): what a script could read again, and when. Its own
+  /** The weekly re-read: what a script could read again, and when. Its own
    * date: `checked` stays the hand check of every field. */
   listingRead?: ListingRead;
 } & Dated;
@@ -94,7 +93,7 @@ export type MakerSays = { what: string; href: string };
 export type IndieBasis = keyof typeof INDIE_BASIS;
 
 // from lib/products.ts (value)
-/** How the maker was found to be independent (admission rule 9, spec v2). The page says only "independent by our checks". */
+/** How the maker was found to be independent (our admission rule). The page says only "independent by our checks". */
 export const INDIE_BASIS = {
   "person-seller": "The App Store seller is a person, not a company",
   "maker-page": "The maker's own page names 10 or fewer people",
@@ -122,11 +121,11 @@ export type ListingRead = { checkedAt: string; source: (typeof LISTING_SOURCES)[
 export const LISTING_SOURCES = ["app-store", "store-page", "website"] as const;
 
 // from lib/skills.ts
-/** Item dates (DECISIONS A2): `checked`/`checkedAt` = the last re-read of the facts; `changedAt` = the
+/** Item dates: `checked`/`checkedAt` = the last re-read of the facts; `changedAt` = the
  * last time a value the page shows, or its copy, really changed. Only changedAt dates the page. */
 export type Dated = {
   checked: string; // YYYY-MM-DD, the day of the last re-read
-  checkedAt?: string; // the same re-read, with time and offset (written by ops/facts-refresh.mjs)
+  checkedAt?: string; // the same re-read, with time and offset
   changedAt: string; // with time and offset: the last real change of a displayed value or the copy
 };
 
@@ -211,13 +210,13 @@ export type McpMeasurement = {
   toolListBytes?: number;
   perTool?: { name: string; tokens: number }[];
   perCall?: McpPerCallMeasurement;
-  needs?: string; // set when we did not run the server: what it needs to start, from our listing (ops/mcp-facts/servers.mjs)
+  needs?: string; // set when we did not run the server: what it needs to start, from our listing
   reason?: string;
   ms: number;
 };
 
 // from lib/mcp-facts.ts
-// not_run: we never started the server; `needs` says what it needs (F712). A stored run from before 11 November 2026 has
+// not_run: we never started the server; `needs` says what it needs. A stored run from before 11 November 2026 has
 // needs_key for those, read as not_run (mcpNumbers).
 export type McpMeasurementStatus = "alive" | "needs_key" | "not_run" | "down" | "error";
 
@@ -282,7 +281,7 @@ export const SKILL_CATEGORIES = [
 
 // from lib/skills.ts
 /** A hands-on install we ran ourselves: the command, in an empty project, then each agent asked to list its
- * skills. Install only, never a run of the skill on a task. Evidence under docs/tools/install-tests-<date>/. */
+ * skills. Install only, never a run of the skill on a task. */
 export type InstallTest = {
   date: string;
   command: string; // the exact command we ran: one of the record's install commands plus any flags we added
@@ -294,7 +293,7 @@ export type InstallTest = {
 };
 
 // from lib/skills.ts
-/** A GitHub repository we list skills from. Only trusted sources get an entry (PLAN §7b Q5). */
+/** A GitHub repository we list skills from. Only trusted sources get an entry. */
 export type Source = {
   repo: string; // owner/name on GitHub
   owner: string; // URL segment: the GitHub owner, lowercase
@@ -305,26 +304,26 @@ export type Source = {
   stars: number;
   license: string; // repo-level license as GitHub reports it, plus what the files say
   lastPush: string; // GitHub pushed_at date
-  archived?: boolean; // GitHub's archived flag, from ops/facts-refresh.mjs
+  archived?: boolean; // GitHub's archived flag
   aiNamed?: AiNamed; // trust rule C evidence, when the source is listed under rule C
   trending?: TrendingAdmission; // trust rule D evidence: the day's trending run that admitted it (trending-graduate)
 } & Dated;
 
 // from lib/skills.ts
-/** Trust rule C (DECISIONS 2026-10-02, Decision 1): named by 3 or more engine makers, each in most of its runs. */
+/** Trust rule: named by 3 or more engine makers, each in most of its runs. */
 export type AiNamed = {
   question: string;
   date: string; // the day the runs were made
   commit: string; // the main commit holding the run files
   ownerNames: string[]; // how an answer names the owner; a bare skill name never counts
-  makers: { maker: string; surface: string; runsTotal: number; runsNamed: number; runs: AiNamedRun[]; note?: string }[]; // note: caveats on the evidence, never published
+  makers: { maker: string; surface: string; runsTotal: number; runsNamed: number; runs: AiNamedRun[]; note?: string }[]; // note: caveats on the evidence
   notCounted?: string[]; // runs and engines that do not count, and why
 };
 
 // from lib/skills.ts
 /** One run of the question that named the repo, with evidence a test can re-read from git. */
 export type AiNamedRun = {
-  file: string; // run file under docs/tools/ on main, at aiNamed.commit
+  file: string; // the run file in the site repository, at aiNamed.commit
   block?: string; // the literal header of the run inside a file that holds many runs; the run ends at the next "\nrun: "
   quote: string; // literal text of the answer, naming the owner or the repo URL
   account: "temporary" | "private" | "scripted"; // the account state the run file records (rule C item 5)
@@ -388,7 +387,7 @@ export const TOOL_KINDS = [
 // changedAt: the record's own, or its newest change file's when that is later (the page shows the change)
 
 /**
- * Plan prices as the maker's pricing page showed them (his ruling 2026-10-16, memory/no-fetched-prices.md): the day we
+ * Plan prices as the maker's pricing page showed them: the day we
  * read the page, that page (the tool's pricingUrl) and a saved proof (kept in the file, never shown). The weekly check
  * re-reads them; when it cannot confirm them it writes `unconfirmed` (that day) and the page shows only the link.
  */
@@ -415,10 +414,10 @@ export type Change = {
   sources: { name: string; href: string }[]; // the maker's own pages ("href": in MCP answers "url" is always our page); proofs stay in the file
   pricing?: { checked: string; href: string }; // kind price only: the day we read the maker's pricing page, and that page ("href": never our page)
   read?: string; // derived: the newest day a proof of its sources was saved (from the proof ids), "checked <date>" on the week page
-  checked?: string; // written by ops/facts-refresh.mjs alone: the day every source link last answered
+  checked?: string; // the day every source link last answered
   checkedAt?: string;
   changedAt: string; // when this change was added or its shown text last changed
-  // The "What happened to X?" pages (docs/tools/engines-2026-10-16/README.md, point 3), tracker-only subjects only:
+  // The "What happened to X?" pages, tracker-only subjects only:
   page?: { slug: string; name: string }; // the one page a part of a product shares with the rest of it (Sora API -> Sora)
   successor?: { name: string; href: string }[]; // what the maker's source points users to, or the new name; href is the maker's own page
   similar?: SimilarHub; // the directory section people who used it would look in next
@@ -445,7 +444,7 @@ export const CHANGE_KINDS = {
   feature: { label: "New feature", noun: "new features", status: false },
   license: { label: "License changed", noun: "license changes", status: false },
   country: { label: "Country availability changed", noun: "country availability changes", status: false },
-  price: { label: "Price", noun: "prices", status: false }, // GPT offered "Price changed"; a first recorded price is no change
+  price: { label: "Price", noun: "prices", status: false }, // a first recorded price is no change
 } as const;
 
 // from lib/changes.ts

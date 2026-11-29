@@ -8,6 +8,6 @@
 Credit: CookiesForAI, https://cookiesforai.app. Each listed item keeps its own license (a skill's license, an MCP
 server's license): our license covers our facts and text, not the items.
 
-`catalog.json` is written by `npm run export -- /path/to/cookiesforai`, which also checks that every one of its
+`catalog.json` is written by us from the site's private repository (`npm run export -- /path/to/cookiesforai`), which also checks that every one of its
 answers equals the answer of the site's own server code. Its `exported` and `siteCommit` fields say when and from
 which version of the site.
