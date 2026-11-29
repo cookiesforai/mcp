@@ -1,0 +1,2427 @@
+{
+  "name": "CookiesForAI AI changelog",
+  "description": "Dated changes to AI tools and models: shutdowns, renames, acquisitions, access changes, replacements, model retirements, launches and features, each with the maker's own source pages.",
+  "publisher": "CookiesForAI",
+  "site": "https://cookiesforai.app",
+  "license": "Our text and data: CC BY 4.0, credit cookiesforai.app. Each listed item keeps its own license.",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "data_date": "2026-11-26",
+  "row_count": 95,
+  "changes": [
+    {
+      "id": "2026-11-25-mellum2-1-instruct-launch",
+      "url": "https://cookiesforai.app/ai-changelog#2026-11-25-mellum2-1-instruct-launch",
+      "date": "2026-11-25",
+      "approx": false,
+      "kind": "launch",
+      "kind_label": "Launched",
+      "subject": {
+        "name": "Mellum2.1 Instruct",
+        "type": "model",
+        "maker": "JetBrains",
+        "website": "https://blog.jetbrains.com/",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/mellum2-1-instruct"
+      },
+      "what": "Mellum2.1 Instruct was released as a sibling of Mellum2.1 Thinking, built on the same architecture and giving straight answers without including its chain of thought.",
+      "sources": [
+        {
+          "name": "JetBrains AI blog",
+          "url": "https://blog.jetbrains.com/ai/2026/11/mellum2-1-instruct-is-out-bringing-faster-answers-for-coding-agents/"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-26",
+      "changed_at": "2026-11-26T19:54:08+01:00"
+    },
+    {
+      "id": "2026-11-24-muse-country",
+      "url": "https://cookiesforai.app/ai-changelog#2026-11-24-muse-country",
+      "date": "2026-11-24",
+      "approx": false,
+      "kind": "country",
+      "kind_label": "Country availability changed",
+      "subject": {
+        "name": "Muse",
+        "type": "tool",
+        "maker": "Meta",
+        "website": "https://about.fb.com/",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/muse"
+      },
+      "what": "Meta's personal AI agent Muse became available in the UK.",
+      "sources": [
+        {
+          "name": "Meta newsroom",
+          "url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-26",
+      "changed_at": "2026-11-26T19:54:08+01:00"
+    },
+    {
+      "id": "2026-11-24-ternary-bonsai-2-5-27b-launch",
+      "url": "https://cookiesforai.app/ai-changelog#2026-11-24-ternary-bonsai-2-5-27b-launch",
+      "date": "2026-11-24",
+      "approx": false,
+      "kind": "launch",
+      "kind_label": "Launched",
+      "subject": {
+        "name": "Ternary Bonsai 2.5 27B",
+        "type": "model",
+        "maker": "PrismML",
+        "website": "https://prismml.com/",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/ternary-bonsai-2-5-27b"
+      },
+      "what": "Ternary Bonsai 2.5 27B was introduced as an upgrade to Ternary Bonsai 2 27B with stronger agentic coding, multi-turn tool use, and multi-step task execution.",
+      "sources": [
+        {
+          "name": "PrismML news",
+          "url": "https://prismml.com/news/bonsai-2-5-27b"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-26",
+      "changed_at": "2026-11-26T19:54:08+01:00"
+    },
+    {
+      "id": "2026-11-24-vercel-mcp-feature",
+      "url": "https://cookiesforai.app/ai-changelog#2026-11-24-vercel-mcp-feature",
+      "date": "2026-11-24",
+      "approx": false,
+      "kind": "feature",
+      "kind_label": "New feature",
+      "subject": {
+        "name": "Vercel MCP",
+        "type": "tool",
+        "maker": "Vercel",
+        "website": "https://vercel.com/",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/vercel-mcp"
+      },
+      "what": "Vercel MCP now lets an agent manage AI Gateway.",
+      "sources": [
+        {
+          "name": "Vercel changelog",
+          "url": "https://vercel.com/changelog/agents-can-now-manage-ai-gateway-through-vercel-mcp"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-26",
+      "changed_at": "2026-11-26T19:54:08+01:00"
+    },
+    {
+      "id": "2026-11-23-ai-gateway-feature",
+      "url": "https://cookiesforai.app/ai-changelog#2026-11-23-ai-gateway-feature",
+      "date": "2026-11-23",
+      "approx": false,
+      "kind": "feature",
+      "kind_label": "New feature",
+      "subject": {
+        "name": "AI Gateway",
+        "type": "tool",
+        "maker": "Vercel",
+        "website": "https://vercel.com/",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/ai-gateway"
+      },
+      "what": "AI Gateway added provider headquarters, which sends requests only to providers headquartered in countries you choose.",
+      "sources": [
+        {
+          "name": "Vercel changelog",
+          "url": "https://vercel.com/changelog/choose-ai-gateway-providers-by-headquarters-country"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-26",
+      "changed_at": "2026-11-26T19:54:08+01:00"
+    },
+    {
+      "id": "2026-11-23-claude-ship-launch",
+      "url": "https://cookiesforai.app/ai-changelog#2026-11-23-claude-ship-launch",
+      "date": "2026-11-23",
+      "approx": false,
+      "kind": "launch",
+      "kind_label": "Launched",
+      "subject": {
+        "name": "Claude Ship",
+        "type": "tool",
+        "maker": "Claude",
+        "website": "https://claude.com/",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/claude-ship"
+      },
+      "what": "Claude Ship became available in beta. It can review PRs, fix them, and decide what is ready to merge based on policies each team sets.",
+      "sources": [
+        {
+          "name": "Claude blog",
+          "url": "https://claude.com/de/resources/articles/introducing-claude-ship"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-26",
+      "changed_at": "2026-11-26T19:54:08+01:00"
+    },
+    {
+      "id": "2026-11-23-gpt-6-2-launch",
+      "url": "https://cookiesforai.app/ai-changelog#2026-11-23-gpt-6-2-launch",
+      "date": "2026-11-23",
+      "approx": false,
+      "kind": "launch",
+      "kind_label": "Launched",
+      "subject": {
+        "name": "GPT-6.2",
+        "type": "model",
+        "maker": "OpenAI",
+        "website": "https://help.openai.com/",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/gpt-6-2"
+      },
+      "what": "A version of GPT-6.2, optimized for the chat tab, started rolling out in ChatGPT for Plus, Pro, Business and Enterprise tiers.",
+      "sources": [
+        {
+          "name": "ChatGPT release notes",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-26",
+      "changed_at": "2026-11-26T19:54:08+01:00"
+    },
+    {
+      "id": "2026-10-30-opencode-artifacts-feature",
+      "url": "https://cookiesforai.app/ai-changelog#2026-10-30-opencode-artifacts-feature",
+      "date": "2026-10-30",
+      "approx": false,
+      "kind": "feature",
+      "kind_label": "New feature",
+      "subject": {
+        "name": "OpenCode artifacts",
+        "type": "tool",
+        "maker": "Anomaly",
+        "website": "https://github.com/anomalyco/opencode",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/opencode-artifacts"
+      },
+      "what": "OpenCode added opt-in experimental artifacts that let agents publish, update and serve HTML or static artifacts through a built-in local provider or plugin storage.",
+      "sources": [
+        {
+          "name": "OpenCode releases",
+          "url": "https://github.com/anomalyco/opencode/releases/tag/v2.2.4"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-11-01T20:55:08+01:00"
+    },
+    {
+      "id": "2026-10-29-image-generate-launch",
+      "url": "https://cookiesforai.app/ai-changelog#2026-10-29-image-generate-launch",
+      "date": "2026-10-29",
+      "approx": false,
+      "kind": "launch",
+      "kind_label": "Launched",
+      "subject": {
+        "name": "image_generate",
+        "type": "tool",
+        "maker": "Anomaly",
+        "website": "https://github.com/anomalyco/opencode",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/image-generate"
+      },
+      "what": "OpenCode added an opt-in image_generate tool that lets agents create or edit images.",
+      "sources": [
+        {
+          "name": "OpenCode releases",
+          "url": "https://github.com/anomalyco/opencode/releases/tag/v2.2.1"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-11-01T20:55:08+01:00"
+    },
+    {
+      "id": "2026-10-29-macos-satellites-feature",
+      "url": "https://cookiesforai.app/ai-changelog#2026-10-29-macos-satellites-feature",
+      "date": "2026-10-29",
+      "approx": false,
+      "kind": "feature",
+      "kind_label": "New feature",
+      "subject": {
+        "name": "macOS Satellites",
+        "type": "tool",
+        "maker": "Amp",
+        "website": "https://ampcode.com/",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/macos-satellites"
+      },
+      "what": "Amp orbs can now start a Mac to build, test, and run iOS and Mac apps.",
+      "sources": [
+        {
+          "name": "Amp news",
+          "url": "https://ampcode.com/news"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-11-01T20:55:08+01:00"
+    },
+    {
+      "id": "2026-10-29-opencode-goal-feature",
+      "url": "https://cookiesforai.app/ai-changelog#2026-10-29-opencode-goal-feature",
+      "date": "2026-10-29",
+      "approx": false,
+      "kind": "feature",
+      "kind_label": "New feature",
+      "subject": {
+        "name": "OpenCode /goal",
+        "type": "tool",
+        "maker": "Anomaly",
+        "website": "https://github.com/anomalyco/opencode",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/opencode-goal"
+      },
+      "what": "OpenCode added a /goal command that lets a session keep working until a reviewer confirms the objective is met.",
+      "sources": [
+        {
+          "name": "OpenCode releases",
+          "url": "https://github.com/anomalyco/opencode/releases/tag/v2.2.1"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-11-01T20:55:08+01:00"
+    },
+    {
+      "id": "2026-10-28-kilo-code-for-jetbrains-feature",
+      "url": "https://cookiesforai.app/ai-changelog#2026-10-28-kilo-code-for-jetbrains-feature",
+      "date": "2026-10-28",
+      "approx": false,
+      "kind": "feature",
+      "kind_label": "New feature",
+      "subject": {
+        "name": "Kilo Code for JetBrains",
+        "type": "tool",
+        "maker": "Kilo Code",
+        "website": "https://github.com/Kilo-Org/kilocode",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/kilo-code-for-jetbrains"
+      },
+      "what": "The JetBrains release candidate 7.2.1-rc.1 added hosted Kilo Cloud sessions to Agent Manager, sharing the same editor interface as local and worktree sessions.",
+      "sources": [
+        {
+          "name": "Kilo Code releases",
+          "url": "https://github.com/Kilo-Org/kilocode/releases/tag/jetbrains%2Fv7.2.1-rc.1"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-11-01T20:55:08+01:00"
+    },
+    {
+      "id": "2026-10-27-amp-on-android-launch",
+      "url": "https://cookiesforai.app/ai-changelog#2026-10-27-amp-on-android-launch",
+      "date": "2026-10-27",
+      "approx": false,
+      "kind": "launch",
+      "kind_label": "Launched",
+      "subject": {
+        "name": "Amp on Android",
+        "type": "tool",
+        "maker": "Amp",
+        "website": "https://ampcode.com/",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/amp-on-android"
+      },
+      "what": "Amp brought Threads, Orbs and Puck to Android.",
+      "sources": [
+        {
+          "name": "Amp news",
+          "url": "https://ampcode.com/news"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-11-01T20:55:08+01:00"
+    },
+    {
+      "id": "2026-10-26-cline-desktop-feature",
+      "url": "https://cookiesforai.app/ai-changelog#2026-10-26-cline-desktop-feature",
+      "date": "2026-10-26",
+      "approx": false,
+      "kind": "feature",
+      "kind_label": "New feature",
+      "subject": {
+        "name": "Cline Desktop",
+        "type": "tool",
+        "maker": "Cline",
+        "website": "https://github.com/cline/cline",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/cline-desktop"
+      },
+      "what": "Cline Desktop v0.0.49 added a Changes button with a diff pane, a project files panel, an integrated terminal panel, and a Local Models settings page for Ollama and LM Studio.",
+      "sources": [
+        {
+          "name": "Cline releases",
+          "url": "https://github.com/cline/cline/releases/tag/desktop-v0.0.49"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-11-01T20:55:08+01:00"
+    },
+    {
+      "id": "2026-10-23-gpt-4-0613-model-retired",
+      "url": "https://cookiesforai.app/ai-changelog#2026-10-23-gpt-4-0613-model-retired",
+      "date": "2026-10-23",
+      "approx": false,
+      "kind": "model-retired",
+      "kind_label": "Model retired",
+      "subject": {
+        "name": "gpt-4-0613",
+        "type": "model",
+        "maker": "OpenAI",
+        "website": "https://platform.openai.com/",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/gpt-4-0613"
+      },
+      "what": "A set of older OpenAI models, including gpt-4-0613, gpt-3.5-turbo-0125, o1-2024-12-17 and o4-mini-2025-04-16, was shut down on October 23, 2026.",
+      "sources": [
+        {
+          "name": "OpenAI API deprecations",
+          "url": "https://platform.openai.com/docs/deprecations.md"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-11-01T20:55:08+01:00"
+    },
+    {
+      "id": "2026-10-22-self-hosted-orbs-feature",
+      "url": "https://cookiesforai.app/ai-changelog#2026-10-22-self-hosted-orbs-feature",
+      "date": "2026-10-22",
+      "approx": false,
+      "kind": "feature",
+      "kind_label": "New feature",
+      "subject": {
+        "name": "Self-Hosted Orbs",
+        "type": "tool",
+        "maker": "Amp",
+        "website": "https://ampcode.com/",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/self-hosted-orbs"
+      },
+      "what": "Orbs can now run on your own infrastructure with your security policies, internal tools, and private services.",
+      "sources": [
+        {
+          "name": "Amp news",
+          "url": "https://ampcode.com/news"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-11-01T20:55:08+01:00"
+    },
+    {
+      "id": "2026-10-21-amazon-bedrock-provider-feature",
+      "url": "https://cookiesforai.app/ai-changelog#2026-10-21-amazon-bedrock-provider-feature",
+      "date": "2026-10-21",
+      "approx": false,
+      "kind": "feature",
+      "kind_label": "New feature",
+      "subject": {
+        "name": "Amazon Bedrock provider",
+        "type": "tool",
+        "maker": "Zed Industries",
+        "website": "https://github.com/zed-industries/zed",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/amazon-bedrock-provider"
+      },
+      "what": "Zed added GPT-6 Astra, Claude Fable 5.1, and Claude Opus 5.5 to its Amazon Bedrock provider.",
+      "sources": [
+        {
+          "name": "Zed releases",
+          "url": "https://github.com/zed-industries/zed/releases/tag/v1.25.2"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-11-01T20:55:08+01:00"
+    },
+    {
+      "id": "2026-10-21-zed-feature",
+      "url": "https://cookiesforai.app/ai-changelog#2026-10-21-zed-feature",
+      "date": "2026-10-21",
+      "approx": false,
+      "kind": "feature",
+      "kind_label": "New feature",
+      "subject": {
+        "name": "Zed",
+        "type": "tool",
+        "maker": "Zed Industries",
+        "website": "https://zed.dev",
+        "page_url": "https://cookiesforai.app/coding-agents/zed"
+      },
+      "what": "Session notices and context compaction were enabled for external agents that use ACP.",
+      "sources": [
+        {
+          "name": "Zed releases",
+          "url": "https://github.com/zed-industries/zed/releases/tag/v1.25.2"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-11-01T20:55:08+01:00"
+    },
+    {
+      "id": "2026-10-14-gpt-4o-replaced",
+      "url": "https://cookiesforai.app/ai-changelog#2026-10-14-gpt-4o-replaced",
+      "date": "2026-10-14",
+      "approx": false,
+      "kind": "replaced",
+      "kind_label": "Replaced",
+      "subject": {
+        "name": "GPT-4o",
+        "type": "model",
+        "maker": "OpenAI",
+        "website": "https://platform.openai.com/",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/gpt-4o"
+      },
+      "what": "GPT-4o snapshots were deprecated and will be removed from the API on January 14, 2027, with gpt-6-luna named as the replacement.",
+      "sources": [
+        {
+          "name": "OpenAI API deprecations",
+          "url": "https://platform.openai.com/docs/deprecations.md"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-11-01T20:55:08+01:00"
+    },
+    {
+      "id": "2026-10-13-puck-feature",
+      "url": "https://cookiesforai.app/ai-changelog#2026-10-13-puck-feature",
+      "date": "2026-10-13",
+      "approx": false,
+      "kind": "feature",
+      "kind_label": "New feature",
+      "subject": {
+        "name": "Puck",
+        "type": "tool",
+        "maker": "Amp",
+        "website": "https://ampcode.com/",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/puck"
+      },
+      "what": "Puck can now be used in other agents via MCP.",
+      "sources": [
+        {
+          "name": "Amp news",
+          "url": "https://ampcode.com/news"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-11-01T20:55:08+01:00"
+    },
+    {
+      "id": "2026-10-10-amp-access",
+      "url": "https://cookiesforai.app/ai-changelog#2026-10-10-amp-access",
+      "date": "2026-10-10",
+      "approx": false,
+      "kind": "access",
+      "kind_label": "Access changed",
+      "subject": {
+        "name": "Amp",
+        "type": "tool",
+        "maker": "Amp Frontier Corporation",
+        "website": "https://ampcode.com",
+        "page_url": "https://cookiesforai.app/coding-agents/amp"
+      },
+      "what": "Claude subscriptions can now be used in Amp, available to everyone.",
+      "sources": [
+        {
+          "name": "Amp news",
+          "url": "https://ampcode.com/news"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-11-01T20:55:08+01:00"
+    },
+    {
+      "id": "2026-10-09-gemini-code-assist-access",
+      "url": "https://cookiesforai.app/ai-changelog#2026-10-09-gemini-code-assist-access",
+      "date": "2026-10-09",
+      "approx": false,
+      "kind": "access",
+      "kind_label": "Access changed",
+      "subject": {
+        "name": "Gemini Code Assist",
+        "type": "tool",
+        "maker": "Google",
+        "website": "https://docs.cloud.google.com/gemini/docs/codeassist",
+        "page_url": null
+      },
+      "what": "Google stopped selling new Gemini Code Assist Standard and Enterprise subscriptions; existing subscriptions keep working until the end of their contract.",
+      "sources": [
+        {
+          "name": "Google Cloud docs",
+          "url": "https://docs.cloud.google.com/gemini/docs/codeassist/sunset"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-18T15:24:06+02:00"
+    },
+    {
+      "id": "2026-10-06-gemini-nano-banana-2-1-launch",
+      "url": "https://cookiesforai.app/ai-changelog#2026-10-06-gemini-nano-banana-2-1-launch",
+      "date": "2026-10-06",
+      "approx": false,
+      "kind": "launch",
+      "kind_label": "Launched",
+      "subject": {
+        "name": "gemini-nano-banana-2.1",
+        "type": "model",
+        "maker": "Google",
+        "website": "https://ai.google.dev/",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/gemini-nano-banana-2-1"
+      },
+      "what": "The model gemini-nano-banana-2.1 was released in the Gemini API.",
+      "sources": [
+        {
+          "name": "Gemini API deprecations",
+          "url": "https://ai.google.dev/gemini-api/docs/deprecations.md.txt"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-11-01T20:55:08+01:00"
+    },
+    {
+      "id": "2026-10-01-gpt-5-4-cyber-model-retired",
+      "url": "https://cookiesforai.app/ai-changelog#2026-10-01-gpt-5-4-cyber-model-retired",
+      "date": "2026-10-01",
+      "approx": false,
+      "kind": "model-retired",
+      "kind_label": "Model retired",
+      "subject": {
+        "name": "gpt-5.4-cyber",
+        "type": "model",
+        "maker": "OpenAI",
+        "website": "https://platform.openai.com/",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/gpt-5-4-cyber"
+      },
+      "what": "OpenAI listed October 1, 2026 as the date gpt-5.4-cyber is removed from the API.",
+      "sources": [
+        {
+          "name": "OpenAI API deprecations",
+          "url": "https://platform.openai.com/docs/deprecations.md"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-11-01T20:55:08+01:00"
+    },
+    {
+      "id": "2026-10-01-tts-1-replaced",
+      "url": "https://cookiesforai.app/ai-changelog#2026-10-01-tts-1-replaced",
+      "date": "2026-10-01",
+      "approx": false,
+      "kind": "replaced",
+      "kind_label": "Replaced",
+      "subject": {
+        "name": "tts-1",
+        "type": "model",
+        "maker": "OpenAI",
+        "website": "https://platform.openai.com/",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/tts-1"
+      },
+      "what": "The text-to-speech models tts-1, tts-1-hd and gpt-4o-mini-tts were deprecated and will be removed from the API on January 6, 2027, with gpt-realtime-2.1-mini as replacement.",
+      "sources": [
+        {
+          "name": "OpenAI API deprecations",
+          "url": "https://platform.openai.com/docs/deprecations.md"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-11-01T20:55:08+01:00"
+    },
+    {
+      "id": "2026-09-28-babbage-002-model-retired",
+      "url": "https://cookiesforai.app/ai-changelog#2026-09-28-babbage-002-model-retired",
+      "date": "2026-09-28",
+      "approx": false,
+      "kind": "model-retired",
+      "kind_label": "Model retired",
+      "subject": {
+        "name": "babbage-002",
+        "type": "model",
+        "maker": "OpenAI",
+        "website": "https://platform.openai.com/",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/babbage-002"
+      },
+      "what": "Access to the babbage-002 model is shut down, with gpt-5.6-terra as the recommended replacement.",
+      "sources": [
+        {
+          "name": "OpenAI API deprecations",
+          "url": "https://platform.openai.com/docs/deprecations.md"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-20T20:07:09+02:00"
+    },
+    {
+      "id": "2026-09-28-davinci-002-model-retired",
+      "url": "https://cookiesforai.app/ai-changelog#2026-09-28-davinci-002-model-retired",
+      "date": "2026-09-28",
+      "approx": false,
+      "kind": "model-retired",
+      "kind_label": "Model retired",
+      "subject": {
+        "name": "davinci-002",
+        "type": "model",
+        "maker": "OpenAI",
+        "website": "https://platform.openai.com/",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/davinci-002"
+      },
+      "what": "Access to the davinci-002 model is shut down, with gpt-5.6-terra as the recommended replacement.",
+      "sources": [
+        {
+          "name": "OpenAI API deprecations",
+          "url": "https://platform.openai.com/docs/deprecations.md"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-20T20:07:09+02:00"
+    },
+    {
+      "id": "2026-09-28-gpt-3-5-turbo-1106-model-retired",
+      "url": "https://cookiesforai.app/ai-changelog#2026-09-28-gpt-3-5-turbo-1106-model-retired",
+      "date": "2026-09-28",
+      "approx": false,
+      "kind": "model-retired",
+      "kind_label": "Model retired",
+      "subject": {
+        "name": "gpt-3.5-turbo-1106",
+        "type": "model",
+        "maker": "OpenAI",
+        "website": "https://platform.openai.com/",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/gpt-3-5-turbo-1106"
+      },
+      "what": "Access to the gpt-3.5-turbo-1106 model is shut down, with gpt-5.6-terra as the recommended replacement.",
+      "sources": [
+        {
+          "name": "OpenAI API deprecations",
+          "url": "https://platform.openai.com/docs/deprecations.md"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-20T20:07:09+02:00"
+    },
+    {
+      "id": "2026-09-28-gpt-3-5-turbo-instruct-model-retired",
+      "url": "https://cookiesforai.app/ai-changelog#2026-09-28-gpt-3-5-turbo-instruct-model-retired",
+      "date": "2026-09-28",
+      "approx": false,
+      "kind": "model-retired",
+      "kind_label": "Model retired",
+      "subject": {
+        "name": "gpt-3.5-turbo-instruct",
+        "type": "model",
+        "maker": "OpenAI",
+        "website": "https://platform.openai.com/",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/gpt-3-5-turbo-instruct"
+      },
+      "what": "Access to the gpt-3.5-turbo-instruct model is shut down, with gpt-5.6-terra as the recommended replacement.",
+      "sources": [
+        {
+          "name": "OpenAI API deprecations",
+          "url": "https://platform.openai.com/docs/deprecations.md"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-20T20:07:09+02:00"
+    },
+    {
+      "id": "2026-09-24-amp-feature",
+      "url": "https://cookiesforai.app/ai-changelog#2026-09-24-amp-feature",
+      "date": "2026-09-24",
+      "approx": false,
+      "kind": "feature",
+      "kind_label": "New feature",
+      "subject": {
+        "name": "Amp",
+        "type": "tool",
+        "maker": "Amp Frontier Corporation",
+        "website": "https://ampcode.com",
+        "page_url": "https://cookiesforai.app/coding-agents/amp"
+      },
+      "what": "Amp runners can now be shared with a workspace, so everyone in the workspace can start threads on that machine from ampcode.com.",
+      "sources": [
+        {
+          "name": "Amp news",
+          "url": "https://ampcode.com/news"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-20T20:07:09+02:00"
+    },
+    {
+      "id": "2026-09-24-amp-app-for-macos-feature",
+      "url": "https://cookiesforai.app/ai-changelog#2026-09-24-amp-app-for-macos-feature",
+      "date": "2026-09-24",
+      "approx": false,
+      "kind": "feature",
+      "kind_label": "New feature",
+      "subject": {
+        "name": "Amp app for macOS",
+        "type": "tool",
+        "maker": "Amp",
+        "website": "https://ampcode.com/",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/amp-app-for-macos"
+      },
+      "what": "The Amp app for macOS now starts a runner by itself, so threads can run on the Mac without an open terminal.",
+      "sources": [
+        {
+          "name": "Amp news",
+          "url": "https://ampcode.com/news"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-20T20:07:09+02:00"
+    },
+    {
+      "id": "2026-09-24-sora-api-shut-down",
+      "url": "https://cookiesforai.app/ai-changelog#2026-09-24-sora-api-shut-down",
+      "date": "2026-09-24",
+      "approx": false,
+      "kind": "shut-down",
+      "kind_label": "Shut down",
+      "subject": {
+        "name": "Sora API",
+        "type": "tool",
+        "maker": "OpenAI",
+        "website": "https://openai.com/sora/",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/sora"
+      },
+      "what": "OpenAI discontinued the Sora API.",
+      "sources": [
+        {
+          "name": "OpenAI Help Center",
+          "url": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation"
+        },
+        {
+          "name": "OpenAI API deprecations",
+          "url": "https://developers.openai.com/api/docs/deprecations"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-18T15:24:06+02:00"
+    },
+    {
+      "id": "2026-09-23-goose-feature",
+      "url": "https://cookiesforai.app/ai-changelog#2026-09-23-goose-feature",
+      "date": "2026-09-23",
+      "approx": false,
+      "kind": "feature",
+      "kind_label": "New feature",
+      "subject": {
+        "name": "Goose",
+        "type": "tool",
+        "maker": "Agentic AI Foundation (Linux Foundation)",
+        "website": "https://goose-docs.ai",
+        "page_url": "https://cookiesforai.app/coding-agents/goose"
+      },
+      "what": "Goose v1.52.0 adds live voice conversations to the desktop app.",
+      "sources": [
+        {
+          "name": "Goose releases",
+          "url": "https://github.com/aaif-goose/goose/releases/tag/v1.52.0"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-20T20:07:09+02:00"
+    },
+    {
+      "id": "2026-09-15-gemini-3-8-live-extended-thinking-launch",
+      "url": "https://cookiesforai.app/ai-changelog#2026-09-15-gemini-3-8-live-extended-thinking-launch",
+      "date": "2026-09-15",
+      "approx": false,
+      "kind": "launch",
+      "kind_label": "Launched",
+      "subject": {
+        "name": "gemini-3.8-live-extended-thinking",
+        "type": "model",
+        "maker": "Google",
+        "website": "https://ai.google.dev/",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/gemini-3-8-live-extended-thinking"
+      },
+      "what": "The Gemini API lists gemini-3.8-live-extended-thinking as a new Live API model released on September 15, 2026, with no shutdown date announced.",
+      "sources": [
+        {
+          "name": "Gemini API deprecations",
+          "url": "https://ai.google.dev/gemini-api/docs/deprecations.md.txt"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-20T20:07:09+02:00"
+    },
+    {
+      "id": "2026-09-11-gpt-5-4-cyber-model-retired",
+      "url": "https://cookiesforai.app/ai-changelog#2026-09-11-gpt-5-4-cyber-model-retired",
+      "date": "2026-09-11",
+      "approx": false,
+      "kind": "model-retired",
+      "kind_label": "Model retired",
+      "subject": {
+        "name": "gpt-5.4-cyber",
+        "type": "model",
+        "maker": "OpenAI",
+        "website": "https://platform.openai.com/",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/gpt-5-4-cyber"
+      },
+      "what": "OpenAI deprecated the gpt-5.4-cyber model, which will be removed from the API on October 1, 2026.",
+      "sources": [
+        {
+          "name": "OpenAI API deprecations",
+          "url": "https://platform.openai.com/docs/deprecations.md"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-20T20:07:09+02:00"
+    },
+    {
+      "id": "2026-09-04-amp-feature",
+      "url": "https://cookiesforai.app/ai-changelog#2026-09-04-amp-feature",
+      "date": "2026-09-04",
+      "approx": false,
+      "kind": "feature",
+      "kind_label": "New feature",
+      "subject": {
+        "name": "Amp",
+        "type": "tool",
+        "maker": "Amp Frontier Corporation",
+        "website": "https://ampcode.com",
+        "page_url": "https://cookiesforai.app/coding-agents/amp"
+      },
+      "what": "Amp users can now see and control the desktop inside their orb.",
+      "sources": [
+        {
+          "name": "Amp news",
+          "url": "https://ampcode.com/news"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-20T20:07:09+02:00"
+    },
+    {
+      "id": "2026-09-03-lyria-3-5-launch",
+      "url": "https://cookiesforai.app/ai-changelog#2026-09-03-lyria-3-5-launch",
+      "date": "2026-09-03",
+      "approx": false,
+      "kind": "launch",
+      "kind_label": "Launched",
+      "subject": {
+        "name": "lyria-3.5",
+        "type": "model",
+        "maker": "Google",
+        "website": "https://ai.google.dev/",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/lyria-3-5"
+      },
+      "what": "The Gemini API lists lyria-3.5 as a new Lyria model released on September 3, 2026, with no shutdown date announced.",
+      "sources": [
+        {
+          "name": "Gemini API deprecations",
+          "url": "https://ai.google.dev/gemini-api/docs/deprecations.md.txt"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-20T20:07:09+02:00"
+    },
+    {
+      "id": "2026-09-02-gemini-3-8-flash-launch",
+      "url": "https://cookiesforai.app/ai-changelog#2026-09-02-gemini-3-8-flash-launch",
+      "date": "2026-09-02",
+      "approx": false,
+      "kind": "launch",
+      "kind_label": "Launched",
+      "subject": {
+        "name": "gemini-3.8-flash",
+        "type": "model",
+        "maker": "Google",
+        "website": "https://ai.google.dev/",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/gemini-3-8-flash"
+      },
+      "what": "The Gemini API lists gemini-3.8-flash as a new model released on September 2, 2026, with no shutdown date announced.",
+      "sources": [
+        {
+          "name": "Gemini API deprecations",
+          "url": "https://ai.google.dev/gemini-api/docs/deprecations.md.txt"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-20T20:07:09+02:00"
+    },
+    {
+      "id": "2026-08-26-assistants-api-replaced",
+      "url": "https://cookiesforai.app/ai-changelog#2026-08-26-assistants-api-replaced",
+      "date": "2026-08-26",
+      "approx": false,
+      "kind": "replaced",
+      "kind_label": "Replaced",
+      "subject": {
+        "name": "Assistants API",
+        "type": "tool",
+        "maker": "OpenAI",
+        "website": "https://developers.openai.com/api/docs/assistants/migration",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/assistants-api"
+      },
+      "what": "OpenAI shut down the Assistants API and directs developers to the Responses API and Conversations API.",
+      "sources": [
+        {
+          "name": "OpenAI developer docs",
+          "url": "https://developers.openai.com/api/docs/assistants/migration"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-18T15:24:06+02:00"
+    },
+    {
+      "id": "2026-07-17-gemini-code-assist-on-github-consumer-version-shut-down",
+      "url": "https://cookiesforai.app/ai-changelog#2026-07-17-gemini-code-assist-on-github-consumer-version-shut-down",
+      "date": "2026-07-17",
+      "approx": false,
+      "kind": "shut-down",
+      "kind_label": "Shut down",
+      "subject": {
+        "name": "Gemini Code Assist on GitHub, consumer version",
+        "type": "tool",
+        "maker": "Google",
+        "website": "https://developers.google.com/gemini-code-assist/docs/overview",
+        "page_url": null
+      },
+      "what": "Google sunset the consumer version of Gemini Code Assist on GitHub.",
+      "sources": [
+        {
+          "name": "Google Gemini Code Assist docs",
+          "url": "https://developers.google.com/gemini-code-assist/docs/deprecations"
+        },
+        {
+          "name": "Google: consumer Gemini Code Assist on GitHub shutdown",
+          "url": "https://developers.google.com/gemini-code-assist/docs/deprecations/consumer-code-review"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-18T15:24:06+02:00"
+    },
+    {
+      "id": "2026-07-15-kilo-code-acquired",
+      "url": "https://cookiesforai.app/ai-changelog#2026-07-15-kilo-code-acquired",
+      "date": "2026-07-15",
+      "approx": false,
+      "kind": "acquired",
+      "kind_label": "Acquisition announced",
+      "subject": {
+        "name": "Kilo Code",
+        "type": "tool",
+        "maker": "Kilo Code, Inc. (Anaconda)",
+        "website": "https://kilo.ai",
+        "page_url": "https://cookiesforai.app/coding-agents/kilo-code"
+      },
+      "what": "Anaconda has acquired Kilo Code and said it remains available with no changes to existing products, plans, or support for current users.",
+      "sources": [
+        {
+          "name": "Anaconda press release",
+          "url": "https://www.anaconda.com/press/anaconda-acquires-kilo-code"
+        },
+        {
+          "name": "Anaconda announcement",
+          "url": "https://www.anaconda.com/blog/anaconda-acquires-kilo-code"
+        },
+        {
+          "name": "Kilo Code Joined Anaconda",
+          "url": "https://www.anaconda.com/blog/kilo-code-joins-anaconda-what-builders-should-know"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-07T14:36:13+02:00"
+    },
+    {
+      "id": "2026-07-13-jetbrains-ai-assistant-country",
+      "url": "https://cookiesforai.app/ai-changelog#2026-07-13-jetbrains-ai-assistant-country",
+      "date": "2026-07-13",
+      "approx": false,
+      "kind": "country",
+      "kind_label": "Country availability changed",
+      "subject": {
+        "name": "JetBrains AI Assistant",
+        "type": "tool",
+        "maker": "JetBrains",
+        "website": "https://www.jetbrains.com/ai-assistant/",
+        "page_url": null
+      },
+      "what": "JetBrains ended its hosted AI service in China; AI Assistant there still works with your own API keys, local models and ACP agents.",
+      "sources": [
+        {
+          "name": "JetBrains help",
+          "url": "https://www.jetbrains.com/help/ai-assistant/licensing-and-subscriptions.html"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-18T15:24:06+02:00"
+    },
+    {
+      "id": "2026-07-09-chatgpt-group-chats-access",
+      "url": "https://cookiesforai.app/ai-changelog#2026-07-09-chatgpt-group-chats-access",
+      "date": "2026-07-09",
+      "approx": false,
+      "kind": "access",
+      "kind_label": "Access changed",
+      "subject": {
+        "name": "ChatGPT group chats",
+        "type": "tool",
+        "maker": "OpenAI",
+        "website": "https://help.openai.com/en/articles/12703475-retiring-group-chats-in-chatgpt",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/chatgpt-group-chats"
+      },
+      "what": "OpenAI stopped users from creating or joining group chats and said existing chats would soon become read-only.",
+      "sources": [
+        {
+          "name": "OpenAI Help Center",
+          "url": "https://help.openai.com/en/articles/12703475-retiring-group-chats-in-chatgpt"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-18T15:24:06+02:00"
+    },
+    {
+      "id": "2026-06-18-gemini-cli-access",
+      "url": "https://cookiesforai.app/ai-changelog#2026-06-18-gemini-cli-access",
+      "date": "2026-06-18",
+      "approx": false,
+      "kind": "access",
+      "kind_label": "Access changed",
+      "subject": {
+        "name": "Gemini CLI",
+        "type": "tool",
+        "maker": "Google",
+        "website": "https://geminicli.com",
+        "page_url": "https://cookiesforai.app/coding-agents/gemini-cli"
+      },
+      "what": "Gemini CLI stopped serving free personal Google accounts and Google AI Pro and Ultra subscribers, who were told to move to Antigravity CLI. API key and Gemini Code Assist license sign-in still work.",
+      "sources": [
+        {
+          "name": "Gemini CLI announcement on GitHub",
+          "url": "https://github.com/google-gemini/gemini-cli/discussions/28017"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-05T00:40:31+02:00"
+    },
+    {
+      "id": "2026-06-18-gemini-code-assist-access",
+      "url": "https://cookiesforai.app/ai-changelog#2026-06-18-gemini-code-assist-access",
+      "date": "2026-06-18",
+      "approx": false,
+      "kind": "access",
+      "kind_label": "Access changed",
+      "subject": {
+        "name": "Gemini Code Assist",
+        "type": "tool",
+        "maker": "Google",
+        "website": "https://developers.google.com/gemini-code-assist",
+        "page_url": null
+      },
+      "what": "Gemini Code Assist IDE extensions stopped serving Gemini Code Assist for individuals and Google AI Pro and Ultra users.",
+      "sources": [
+        {
+          "name": "Google developers docs",
+          "url": "https://developers.google.com/gemini-code-assist/docs/deprecations?hl=en"
+        },
+        {
+          "name": "Google: Gemini Code Assist for individuals deprecation",
+          "url": "https://developers.google.com/gemini-code-assist/docs/deprecations/code-assist-individuals"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-18T15:24:06+02:00"
+    },
+    {
+      "id": "2026-06-16-continue-acquired",
+      "url": "https://cookiesforai.app/ai-changelog#2026-06-16-continue-acquired",
+      "date": "2026-06-16",
+      "approx": true,
+      "kind": "acquired",
+      "kind_label": "Acquisition announced",
+      "subject": {
+        "name": "Continue",
+        "type": "tool",
+        "maker": "Continue Dev, Inc. (acquired by Cursor)",
+        "website": "https://continue.dev",
+        "page_url": "https://cookiesforai.app/coding-agents/continue"
+      },
+      "what": "Cursor acquired Continue, as its homepage says, and its GitHub repository is now read-only and no longer actively maintained.",
+      "sources": [
+        {
+          "name": "Continue homepage",
+          "url": "https://continue.dev/"
+        },
+        {
+          "name": "Continue 2.0.0, its final release, on GitHub",
+          "url": "https://github.com/continuedev/continue/releases/tag/v2.0.0-vscode"
+        },
+        {
+          "name": "Continue repository on GitHub",
+          "url": "https://github.com/continuedev/continue"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-07T14:36:13+02:00"
+    },
+    {
+      "id": "2026-06-11-ona-acquired",
+      "url": "https://cookiesforai.app/ai-changelog#2026-06-11-ona-acquired",
+      "date": "2026-06-11",
+      "approx": false,
+      "kind": "acquired",
+      "kind_label": "Acquisition announced",
+      "subject": {
+        "name": "Ona",
+        "type": "tool",
+        "maker": "Ona",
+        "website": "https://ona.com/",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/ona"
+      },
+      "what": "OpenAI announced that it will acquire Ona and bring its secure cloud execution and orchestration technology into Codex.",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/openai-to-acquire-ona/"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-18T15:24:06+02:00"
+    },
+    {
+      "id": "2026-06-02-windsurf-renamed",
+      "url": "https://cookiesforai.app/ai-changelog#2026-06-02-windsurf-renamed",
+      "date": "2026-06-02",
+      "approx": false,
+      "kind": "renamed",
+      "kind_label": "Renamed",
+      "subject": {
+        "name": "Windsurf (now Devin Desktop)",
+        "type": "tool",
+        "maker": "Cognition",
+        "website": "https://devin.ai/desktop",
+        "page_url": "https://cookiesforai.app/coding-agents/windsurf"
+      },
+      "what": "Windsurf was renamed Devin Desktop. It is the same editor with the same features under the Devin name.",
+      "sources": [
+        {
+          "name": "Devin Desktop FAQ",
+          "url": "https://docs.devin.ai/desktop/devin-desktop-faq"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-05T00:23:11+02:00"
+    },
+    {
+      "id": "2026-05-23-emmi-ai-acquired",
+      "url": "https://cookiesforai.app/ai-changelog#2026-05-23-emmi-ai-acquired",
+      "date": "2026-05-23",
+      "approx": false,
+      "kind": "acquired",
+      "kind_label": "Acquisition announced",
+      "subject": {
+        "name": "Emmi AI",
+        "type": "tool",
+        "maker": "Emmi AI",
+        "website": "https://www.emmi.ai",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/emmi-ai"
+      },
+      "what": "Mistral announced it entered into a definitive agreement to acquire Physics AI company Emmi AI.",
+      "sources": [
+        {
+          "name": "Mistral AI news",
+          "url": "https://mistral.ai/news/accelerate-ai-native-industry/"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-18T16:12:50+02:00"
+    },
+    {
+      "id": "2026-05-18-stainless-acquired",
+      "url": "https://cookiesforai.app/ai-changelog#2026-05-18-stainless-acquired",
+      "date": "2026-05-18",
+      "approx": false,
+      "kind": "acquired",
+      "kind_label": "Acquisition announced",
+      "subject": {
+        "name": "Stainless",
+        "type": "tool",
+        "maker": "Stainless",
+        "website": "https://www.stainless.com",
+        "page_url": null
+      },
+      "what": "Anthropic announced it is acquiring Stainless, a leader in SDKs and MCP server tooling.",
+      "sources": [
+        {
+          "name": "Anthropic news",
+          "url": "https://www.anthropic.com/news/anthropic-acquires-stainless"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-18T15:24:06+02:00"
+    },
+    {
+      "id": "2026-05-15-amazon-q-developer-access",
+      "url": "https://cookiesforai.app/ai-changelog#2026-05-15-amazon-q-developer-access",
+      "date": "2026-05-15",
+      "approx": false,
+      "kind": "access",
+      "kind_label": "Access changed",
+      "subject": {
+        "name": "Amazon Q Developer",
+        "type": "tool",
+        "maker": "Amazon Web Services",
+        "website": "https://aws.amazon.com/q/developer/",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/amazon-q-developer"
+      },
+      "what": "From May 15, 2026 AWS blocks new Q Developer Free accounts and new subscriptions; existing customers keep access, with IDE plugins and paid subscriptions supported until April 30, 2027.",
+      "sources": [
+        {
+          "name": "AWS DevOps blog",
+          "url": "https://aws.amazon.com/blogs/devops/amazon-q-developer-end-of-support-announcement/"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-18T15:24:06+02:00"
+    },
+    {
+      "id": "2026-05-15-roo-code-shut-down",
+      "url": "https://cookiesforai.app/ai-changelog#2026-05-15-roo-code-shut-down",
+      "date": "2026-05-15",
+      "approx": false,
+      "kind": "shut-down",
+      "kind_label": "Shut down",
+      "subject": {
+        "name": "Roo Code",
+        "type": "tool",
+        "maker": "Roo Code, Inc.",
+        "website": "https://github.com/RooCodeInc/Roo-Code",
+        "page_url": "https://cookiesforai.app/coding-agents/roo-code"
+      },
+      "what": "The Roo Code extension was shut down and its GitHub repository was archived.",
+      "sources": [
+        {
+          "name": "Roo Code repository on GitHub",
+          "url": "https://github.com/RooCodeInc/Roo-Code"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-05T00:23:11+02:00"
+    },
+    {
+      "id": "2026-05-07-openai-self-serve-fine-tuning-access",
+      "url": "https://cookiesforai.app/ai-changelog#2026-05-07-openai-self-serve-fine-tuning-access",
+      "date": "2026-05-07",
+      "approx": false,
+      "kind": "access",
+      "kind_label": "Access changed",
+      "subject": {
+        "name": "OpenAI self-serve fine-tuning",
+        "type": "tool",
+        "maker": "OpenAI",
+        "website": "https://developers.openai.com/api/docs/guides/supervised-fine-tuning",
+        "page_url": null
+      },
+      "what": "OpenAI stopped organizations that had never run fine-tuning from creating fine-tuning jobs on its self-serve platform.",
+      "sources": [
+        {
+          "name": "OpenAI API deprecations",
+          "url": "https://developers.openai.com/api/docs/deprecations"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-18T15:24:06+02:00"
+    },
+    {
+      "id": "2026-04-30-whisk-replaced",
+      "url": "https://cookiesforai.app/ai-changelog#2026-04-30-whisk-replaced",
+      "date": "2026-04-30",
+      "approx": false,
+      "kind": "replaced",
+      "kind_label": "Replaced",
+      "subject": {
+        "name": "Whisk",
+        "type": "tool",
+        "maker": "Google",
+        "website": "https://workspaceupdates.googleblog.com/",
+        "page_url": null
+      },
+      "what": "Google discontinued Whisk on April 30, 2026 and moved its best capabilities into Flow, its platform for AI image and video creation.",
+      "sources": [
+        {
+          "name": "Google Workspace Updates blog",
+          "url": "https://workspaceupdates.googleblog.com/2026/03/whisk-is-moving-to-flow-on-april-30-2026.html"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-10",
+      "changed_at": "2026-10-18T15:24:06+02:00"
+    },
+    {
+      "id": "2026-04-26-sora-web-and-app-shut-down",
+      "url": "https://cookiesforai.app/ai-changelog#2026-04-26-sora-web-and-app-shut-down",
+      "date": "2026-04-26",
+      "approx": false,
+      "kind": "shut-down",
+      "kind_label": "Shut down",
+      "subject": {
+        "name": "Sora web and app",
+        "type": "tool",
+        "maker": "OpenAI",
+        "website": "https://openai.com/sora/",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/sora"
+      },
+      "what": "OpenAI discontinued the Sora web and app experiences.",
+      "sources": [
+        {
+          "name": "OpenAI Help Center",
+          "url": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-18T15:24:06+02:00"
+    },
+    {
+      "id": "2026-04-22-vertex-ai-search-renamed",
+      "url": "https://cookiesforai.app/ai-changelog#2026-04-22-vertex-ai-search-renamed",
+      "date": "2026-04-22",
+      "approx": false,
+      "kind": "renamed",
+      "kind_label": "Renamed",
+      "subject": {
+        "name": "Vertex AI Search",
+        "type": "tool",
+        "maker": "Google",
+        "website": "https://docs.cloud.google.com/generative-ai-app-builder/docs/introduction",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/vertex-ai-agent-builder"
+      },
+      "what": "Google renamed Vertex AI Search to Agent Search on April 22, 2026.",
+      "sources": [
+        {
+          "name": "Google Cloud release notes",
+          "url": "https://docs.cloud.google.com/generative-ai-app-builder/docs/release-notes"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-18T16:12:50+02:00"
+    },
+    {
+      "id": "2026-03-31-augment-code-next-edit-and-completions-access",
+      "url": "https://cookiesforai.app/ai-changelog#2026-03-31-augment-code-next-edit-and-completions-access",
+      "date": "2026-03-31",
+      "approx": false,
+      "kind": "access",
+      "kind_label": "Access changed",
+      "subject": {
+        "name": "Augment Code Next Edit and Completions",
+        "type": "tool",
+        "maker": "Augment Code",
+        "website": "https://www.augmentcode.com/",
+        "page_url": null
+      },
+      "what": "Augment planned to end Next Edit and Completions for Indie, Standard Max and Legacy plan users, and keep them for Enterprise plans for now.",
+      "sources": [
+        {
+          "name": "Augment Code changelog",
+          "url": "https://www.augmentcode.com/changelog/planned-march-31-sunset-for-next-edit-and-completions"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-18T15:24:06+02:00"
+    },
+    {
+      "id": "2026-03-27-clockwise-shut-down",
+      "url": "https://cookiesforai.app/ai-changelog#2026-03-27-clockwise-shut-down",
+      "date": "2026-03-27",
+      "approx": false,
+      "kind": "shut-down",
+      "kind_label": "Shut down",
+      "subject": {
+        "name": "Clockwise",
+        "type": "tool",
+        "maker": "Clockwise",
+        "website": "https://getclockwise.com/",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/clockwise"
+      },
+      "what": "Clockwise said its team is joining Salesforce and its product would no longer be available from March 27, 2026.",
+      "sources": [
+        {
+          "name": "Clockwise",
+          "url": "https://getclockwise.com/"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-18T15:24:06+02:00"
+    },
+    {
+      "id": "2026-03-19-astral-acquired",
+      "url": "https://cookiesforai.app/ai-changelog#2026-03-19-astral-acquired",
+      "date": "2026-03-19",
+      "approx": false,
+      "kind": "acquired",
+      "kind_label": "Acquisition announced",
+      "subject": {
+        "name": "Astral",
+        "type": "tool",
+        "maker": "Astral",
+        "website": "https://astral.sh/",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/astral"
+      },
+      "what": "OpenAI announced that it will acquire Astral and plans to keep supporting its open source tools uv, Ruff and ty after closing.",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/openai-to-acquire-astral/"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-18T15:24:06+02:00"
+    },
+    {
+      "id": "2026-03-09-promptfoo-acquired",
+      "url": "https://cookiesforai.app/ai-changelog#2026-03-09-promptfoo-acquired",
+      "date": "2026-03-09",
+      "approx": false,
+      "kind": "acquired",
+      "kind_label": "Acquisition announced",
+      "subject": {
+        "name": "Promptfoo",
+        "type": "tool",
+        "maker": "Promptfoo",
+        "website": "https://www.promptfoo.dev/",
+        "page_url": null
+      },
+      "what": "OpenAI announced that it is acquiring Promptfoo and will integrate its technology into OpenAI Frontier once finalized, while the open-source project continues.",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/openai-to-acquire-promptfoo/"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-18T15:24:06+02:00"
+    },
+    {
+      "id": "2026-02-25-vercept-acquired",
+      "url": "https://cookiesforai.app/ai-changelog#2026-02-25-vercept-acquired",
+      "date": "2026-02-25",
+      "approx": false,
+      "kind": "acquired",
+      "kind_label": "Acquisition announced",
+      "subject": {
+        "name": "Vercept",
+        "type": "tool",
+        "maker": "Vercept",
+        "website": "https://vercept.com",
+        "page_url": null
+      },
+      "what": "Anthropic acquired Vercept and said Vercept will wind down its external product in the coming weeks.",
+      "sources": [
+        {
+          "name": "Anthropic news",
+          "url": "https://www.anthropic.com/news/acquires-vercept"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-18T15:24:06+02:00"
+    },
+    {
+      "id": "2026-02-17-koyeb-acquired",
+      "url": "https://cookiesforai.app/ai-changelog#2026-02-17-koyeb-acquired",
+      "date": "2026-02-17",
+      "approx": false,
+      "kind": "acquired",
+      "kind_label": "Acquisition announced",
+      "subject": {
+        "name": "Koyeb",
+        "type": "tool",
+        "maker": "Koyeb",
+        "website": "https://www.koyeb.com",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/koyeb"
+      },
+      "what": "Koyeb announced a definitive agreement to join Mistral AI; it will keep operating and gradually become part of Mistral Compute. Closing is subject to conditions.",
+      "sources": [
+        {
+          "name": "Koyeb blog",
+          "url": "https://www.koyeb.com/blog/koyeb-is-joining-mistral-ai-to-build-the-future-of-ai-infrastructure"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-18T16:12:50+02:00"
+    },
+    {
+      "id": "2026-01-15-chatgpt-on-whatsapp-access",
+      "url": "https://cookiesforai.app/ai-changelog#2026-01-15-chatgpt-on-whatsapp-access",
+      "date": "2026-01-15",
+      "approx": false,
+      "kind": "access",
+      "kind_label": "Access changed",
+      "subject": {
+        "name": "ChatGPT on WhatsApp",
+        "type": "tool",
+        "maker": "OpenAI",
+        "website": "https://openai.com/index/chatgpt-whatsapp-transition/",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/chatgpt-on-whatsapp"
+      },
+      "what": "OpenAI said that due to a WhatsApp policy and terms change, ChatGPT would no longer be available on WhatsApp after January 15, 2026.",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/chatgpt-whatsapp-transition/"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-18T15:24:06+02:00"
+    },
+    {
+      "id": "2025-12-31-microsoft-bot-framework-sdk-and-emulator-replaced",
+      "url": "https://cookiesforai.app/ai-changelog#2025-12-31-microsoft-bot-framework-sdk-and-emulator-replaced",
+      "date": "2025-12-31",
+      "approx": false,
+      "kind": "replaced",
+      "kind_label": "Replaced",
+      "subject": {
+        "name": "Microsoft Bot Framework SDK and Emulator",
+        "type": "tool",
+        "maker": "Microsoft",
+        "website": "https://learn.microsoft.com/en-us/azure/bot-service/",
+        "page_url": null
+      },
+      "what": "Microsoft archived the Bot Framework SDK and Emulator, stopped servicing SDK support tickets from December 31, 2025, and points to the Microsoft 365 Agents SDK.",
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/azure/bot-service/what-is-new?view=azure-bot-service-4.0"
+        },
+        {
+          "name": "Microsoft Learn: Bot Framework migration guidance",
+          "url": "https://learn.microsoft.com/en-us/microsoft-365/agents-sdk/bf-migration-guidance"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-18T15:24:06+02:00"
+    },
+    {
+      "id": "2025-12-29-manus-acquired",
+      "url": "https://cookiesforai.app/ai-changelog#2025-12-29-manus-acquired",
+      "date": "2025-12-29",
+      "approx": false,
+      "kind": "acquired",
+      "kind_label": "Acquisition announced",
+      "subject": {
+        "name": "Manus",
+        "type": "tool",
+        "maker": "Manus",
+        "website": "https://manus.im",
+        "page_url": null
+      },
+      "what": "Manus announced it is joining Meta and will continue to sell and operate its subscription service through its app and website.",
+      "sources": [
+        {
+          "name": "Manus blog",
+          "url": "https://manus.im/en/blog/manus-joins-meta-for-next-era-of-innovation"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-18T15:24:06+02:00"
+    },
+    {
+      "id": "2025-12-03-bun-acquired",
+      "url": "https://cookiesforai.app/ai-changelog#2025-12-03-bun-acquired",
+      "date": "2025-12-03",
+      "approx": false,
+      "kind": "acquired",
+      "kind_label": "Acquisition announced",
+      "subject": {
+        "name": "Bun",
+        "type": "tool",
+        "maker": "Bun",
+        "website": "https://bun.sh",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/bun"
+      },
+      "what": "Anthropic announced it is acquiring Bun, a JavaScript runtime, and said Bun will remain open source and MIT-licensed.",
+      "sources": [
+        {
+          "name": "Anthropic news",
+          "url": "https://www.anthropic.com/news/anthropic-acquires-bun-as-claude-code-reaches-usd1b-milestone"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-18T15:24:06+02:00"
+    },
+    {
+      "id": "2025-12-03-neptune-acquired",
+      "url": "https://cookiesforai.app/ai-changelog#2025-12-03-neptune-acquired",
+      "date": "2025-12-03",
+      "approx": false,
+      "kind": "acquired",
+      "kind_label": "Acquisition announced",
+      "subject": {
+        "name": "Neptune",
+        "type": "tool",
+        "maker": "neptune.ai",
+        "website": "https://neptune.ai/",
+        "page_url": null
+      },
+      "what": "OpenAI announced a definitive agreement to acquire neptune.ai, whose tools track experiments and monitor model training.",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/openai-to-acquire-neptune/"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-18T15:24:06+02:00"
+    },
+    {
+      "id": "2025-11-24-character-ai-open-ended-chat-for-under-18-users-access",
+      "url": "https://cookiesforai.app/ai-changelog#2025-11-24-character-ai-open-ended-chat-for-under-18-users-access",
+      "date": "2025-11-24",
+      "approx": false,
+      "kind": "access",
+      "kind_label": "Access changed",
+      "subject": {
+        "name": "Character.AI open-ended chat for under-18 users",
+        "type": "tool",
+        "maker": "Character.AI",
+        "website": "https://character.ai/",
+        "page_url": null
+      },
+      "what": "Character.AI began removing open-ended chat for under-18 users in the US, with other markets following in short order.",
+      "sources": [
+        {
+          "name": "Character.AI blog",
+          "url": "https://blog.character.ai/an-update-on-changes-to-our-under-18-experience/"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-18T15:24:06+02:00"
+    },
+    {
+      "id": "2025-11-17-amazon-q-developer-cli-renamed",
+      "url": "https://cookiesforai.app/ai-changelog#2025-11-17-amazon-q-developer-cli-renamed",
+      "date": "2025-11-17",
+      "approx": false,
+      "kind": "renamed",
+      "kind_label": "Renamed",
+      "subject": {
+        "name": "Amazon Q Developer CLI",
+        "type": "tool",
+        "maker": "Amazon Web Services",
+        "website": "https://aws.amazon.com/q/developer/",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/amazon-q-developer"
+      },
+      "what": "AWS updated Amazon Q Developer CLI to Kiro CLI on Nov 17, 2025 (v1.20.0); the start command changed to kiro-cli and configuration file paths changed.",
+      "sources": [
+        {
+          "name": "AWS blog (Japanese)",
+          "url": "https://aws.amazon.com/jp/blogs/news/kiroweeeeeeek-in-japan-day-6-amazon-q-developer-cli-to-kiro-cli/"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-18T15:24:06+02:00"
+    },
+    {
+      "id": "2025-11-10-github-app-based-copilot-extensions-replaced",
+      "url": "https://cookiesforai.app/ai-changelog#2025-11-10-github-app-based-copilot-extensions-replaced",
+      "date": "2025-11-10",
+      "approx": false,
+      "kind": "replaced",
+      "kind_label": "Replaced",
+      "subject": {
+        "name": "GitHub App-based Copilot Extensions",
+        "type": "tool",
+        "maker": "GitHub",
+        "website": "https://github.blog/changelog/2025-09-24-deprecate-github-copilot-extensions-github-apps/",
+        "page_url": null
+      },
+      "what": "GitHub disabled Copilot Extensions built as GitHub Apps on November 10, 2025, after deprecating them in favor of Model Context Protocol (MCP) servers.",
+      "sources": [
+        {
+          "name": "GitHub Changelog",
+          "url": "https://github.blog/changelog/2025-09-24-deprecate-github-copilot-extensions-github-apps/"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-18T15:24:06+02:00"
+    },
+    {
+      "id": "2025-10-30-marimo-acquired",
+      "url": "https://cookiesforai.app/ai-changelog#2025-10-30-marimo-acquired",
+      "date": "2025-10-30",
+      "approx": false,
+      "kind": "acquired",
+      "kind_label": "Acquisition announced",
+      "subject": {
+        "name": "marimo",
+        "type": "tool",
+        "maker": "Marimo",
+        "website": "https://marimo.io",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/marimo"
+      },
+      "what": "CoreWeave announced a definitive agreement to acquire Marimo, creator of the open-source marimo notebook, and said it is committed to maintaining the open-source project.",
+      "sources": [
+        {
+          "name": "CoreWeave news",
+          "url": "https://www.coreweave.com/news/coreweave-acquires-marimo-to-unify-the-generative-ai-developer-workflow"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-18T15:24:06+02:00"
+    },
+    {
+      "id": "2025-10-30-weavy-acquired",
+      "url": "https://cookiesforai.app/ai-changelog#2025-10-30-weavy-acquired",
+      "date": "2025-10-30",
+      "approx": false,
+      "kind": "acquired",
+      "kind_label": "Acquisition announced",
+      "subject": {
+        "name": "Weavy",
+        "type": "tool",
+        "maker": "Weavy",
+        "website": "https://www.weavy.ai",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/weavy"
+      },
+      "what": "Figma acquired Weavy, a generative AI and editing platform, and it continues as Figma Weave.",
+      "sources": [
+        {
+          "name": "Figma blog",
+          "url": "https://www.figma.com/blog/welcome-weavy-to-figma/"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-18T15:24:06+02:00"
+    },
+    {
+      "id": "2025-10-29-grammarly-renamed",
+      "url": "https://cookiesforai.app/ai-changelog#2025-10-29-grammarly-renamed",
+      "date": "2025-10-29",
+      "approx": false,
+      "kind": "renamed",
+      "kind_label": "Renamed",
+      "subject": {
+        "name": "Grammarly",
+        "type": "tool",
+        "maker": "Grammarly",
+        "website": "https://www.grammarly.com",
+        "page_url": null
+      },
+      "what": "Grammarly announced it is changing its company name to Superhuman; the Grammarly product continues under its name.",
+      "sources": [
+        {
+          "name": "Grammarly blog",
+          "url": "https://www.grammarly.com/blog/company/introducing-new-superhuman/"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-18T15:24:06+02:00"
+    },
+    {
+      "id": "2025-10-23-sky-acquired",
+      "url": "https://cookiesforai.app/ai-changelog#2025-10-23-sky-acquired",
+      "date": "2025-10-23",
+      "approx": false,
+      "kind": "acquired",
+      "kind_label": "Acquisition announced",
+      "subject": {
+        "name": "Sky",
+        "type": "tool",
+        "maker": "Software Applications Incorporated",
+        "website": "https://www.sky.app/",
+        "page_url": null
+      },
+      "what": "OpenAI acquired Software Applications Incorporated, the maker of Sky, a natural language interface for the Mac.",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/openai-acquires-software-applications-incorporated/"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-18T15:24:06+02:00"
+    },
+    {
+      "id": "2025-10-14-gemini-code-assist-tools-replaced",
+      "url": "https://cookiesforai.app/ai-changelog#2025-10-14-gemini-code-assist-tools-replaced",
+      "date": "2025-10-14",
+      "approx": false,
+      "kind": "replaced",
+      "kind_label": "Replaced",
+      "subject": {
+        "name": "Gemini Code Assist tools",
+        "type": "tool",
+        "maker": "Google",
+        "website": "https://docs.cloud.google.com/gemini/docs/codeassist",
+        "page_url": null
+      },
+      "what": "Gemini Code Assist tools stopped working on October 14, 2025 and are replaced by agent mode with MCP servers; using @ with a tool name no longer connects to them.",
+      "sources": [
+        {
+          "name": "Google Cloud release notes",
+          "url": "https://docs.cloud.google.com/gemini/docs/release-notes"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-18T15:24:06+02:00"
+    },
+    {
+      "id": "2025-10-09-google-agentspace-renamed",
+      "url": "https://cookiesforai.app/ai-changelog#2025-10-09-google-agentspace-renamed",
+      "date": "2025-10-09",
+      "approx": false,
+      "kind": "renamed",
+      "kind_label": "Renamed",
+      "subject": {
+        "name": "Google Agentspace",
+        "type": "tool",
+        "maker": "Google",
+        "website": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+        "page_url": null
+      },
+      "what": "Google began referring to the Google Agentspace experience in the Google Cloud console and the default application as Gemini Enterprise.",
+      "sources": [
+        {
+          "name": "Google Cloud release notes",
+          "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-18T15:24:06+02:00"
+    },
+    {
+      "id": "2025-10-02-ai-applications-renamed",
+      "url": "https://cookiesforai.app/ai-changelog#2025-10-02-ai-applications-renamed",
+      "date": "2025-10-02",
+      "approx": false,
+      "kind": "renamed",
+      "kind_label": "Renamed",
+      "subject": {
+        "name": "AI Applications",
+        "type": "tool",
+        "maker": "Google",
+        "website": "https://docs.cloud.google.com/generative-ai-app-builder/docs/introduction",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/vertex-ai-agent-builder"
+      },
+      "what": "Google renamed AI Applications to Vertex AI Search in its documentation and marketing; product functionality and API endpoints stay the same.",
+      "sources": [
+        {
+          "name": "Google Cloud release notes",
+          "url": "https://docs.cloud.google.com/generative-ai-app-builder/docs/release-notes"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-18T15:24:06+02:00"
+    },
+    {
+      "id": "2025-09-08-humanloop-shut-down",
+      "url": "https://cookiesforai.app/ai-changelog#2025-09-08-humanloop-shut-down",
+      "date": "2025-09-08",
+      "approx": false,
+      "kind": "shut-down",
+      "kind_label": "Shut down",
+      "subject": {
+        "name": "Humanloop",
+        "type": "tool",
+        "maker": "Humanloop",
+        "website": "https://humanloop.com/",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/humanloop"
+      },
+      "what": "Humanloop sunset its platform following its acquisition, and after that date the platform and all data are permanently inaccessible.",
+      "sources": [
+        {
+          "name": "Humanloop changelog",
+          "url": "https://humanloop.com/docs/changelog/2025/08"
+        },
+        {
+          "name": "Humanloop migration guide",
+          "url": "https://humanloop.com/docs/guides/migrating-from-humanloop"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-18T15:24:06+02:00"
+    },
+    {
+      "id": "2025-09-04-the-browser-company-acquired",
+      "url": "https://cookiesforai.app/ai-changelog#2025-09-04-the-browser-company-acquired",
+      "date": "2025-09-04",
+      "approx": false,
+      "kind": "acquired",
+      "kind_label": "Acquisition announced",
+      "subject": {
+        "name": "The Browser Company",
+        "type": "tool",
+        "maker": "The Browser Company",
+        "website": "https://thebrowser.company",
+        "page_url": null
+      },
+      "what": "Atlassian announced an agreement to acquire The Browser Company, the team behind the Dia and Arc browsers.",
+      "sources": [
+        {
+          "name": "Atlassian blog",
+          "url": "https://www.atlassian.com/blog/company-news/atlassian-acquires-the-browser-company"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-18T15:24:06+02:00"
+    },
+    {
+      "id": "2025-09-03-openpipe-acquired",
+      "url": "https://cookiesforai.app/ai-changelog#2025-09-03-openpipe-acquired",
+      "date": "2025-09-03",
+      "approx": false,
+      "kind": "acquired",
+      "kind_label": "Acquisition announced",
+      "subject": {
+        "name": "OpenPipe",
+        "type": "tool",
+        "maker": "OpenPipe",
+        "website": "https://openpipe.ai",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/openpipe"
+      },
+      "what": "CoreWeave announced a definitive agreement to acquire OpenPipe, a platform for training AI agents with reinforcement learning.",
+      "sources": [
+        {
+          "name": "CoreWeave news",
+          "url": "https://coreweave.com/news/coreweave-to-acquire-openpipe-leader-in-reinforcement-learning"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-18T15:24:06+02:00"
+    },
+    {
+      "id": "2025-09-02-gitpod-renamed",
+      "url": "https://cookiesforai.app/ai-changelog#2025-09-02-gitpod-renamed",
+      "date": "2025-09-02",
+      "approx": false,
+      "kind": "renamed",
+      "kind_label": "Renamed",
+      "subject": {
+        "name": "Gitpod",
+        "type": "tool",
+        "maker": "Gitpod",
+        "website": "https://ona.com",
+        "page_url": null
+      },
+      "what": "Gitpod is now Ona: the company re-founded itself as Ona, an AI software engineering agent platform.",
+      "sources": [
+        {
+          "name": "Ona stories",
+          "url": "https://ona.com/stories/gitpod-is-now-ona"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-18T15:24:06+02:00"
+    },
+    {
+      "id": "2025-07-23-sourcegraph-cody-access",
+      "url": "https://cookiesforai.app/ai-changelog#2025-07-23-sourcegraph-cody-access",
+      "date": "2025-07-23",
+      "approx": false,
+      "kind": "access",
+      "kind_label": "Access changed",
+      "subject": {
+        "name": "Sourcegraph Cody",
+        "type": "tool",
+        "maker": "Sourcegraph",
+        "website": "https://sourcegraph.com/cody",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/sourcegraph-cody"
+      },
+      "what": "As of July 23, 2025 Sourcegraph ended the Cody Free and Cody Pro plans and removed Cody from Enterprise Starter; Cody Enterprise is not affected.",
+      "sources": [
+        {
+          "name": "Sourcegraph blog",
+          "url": "https://sourcegraph.com/blog/changes-to-cody-free-pro-and-enterprise-starter-plans"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-18T15:24:06+02:00"
+    },
+    {
+      "id": "2025-07-17-openai-operator-replaced",
+      "url": "https://cookiesforai.app/ai-changelog#2025-07-17-openai-operator-replaced",
+      "date": "2025-07-17",
+      "approx": false,
+      "kind": "replaced",
+      "kind_label": "Replaced",
+      "subject": {
+        "name": "OpenAI Operator",
+        "type": "tool",
+        "maker": "OpenAI",
+        "website": "https://openai.com/index/introducing-operator/",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/openai-operator"
+      },
+      "what": "OpenAI said Operator is now fully integrated into ChatGPT as ChatGPT agent and that the standalone Operator site would sunset in the coming weeks.",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/introducing-operator/"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-18T15:24:06+02:00"
+    },
+    {
+      "id": "2025-07-14-windsurf-acquired",
+      "url": "https://cookiesforai.app/ai-changelog#2025-07-14-windsurf-acquired",
+      "date": "2025-07-14",
+      "approx": false,
+      "kind": "acquired",
+      "kind_label": "Acquisition announced",
+      "subject": {
+        "name": "Windsurf (now Devin Desktop)",
+        "type": "tool",
+        "maker": "Cognition",
+        "website": "https://devin.ai/desktop",
+        "page_url": "https://cookiesforai.app/coding-agents/windsurf"
+      },
+      "what": "Cognition announced it signed a definitive agreement to acquire Windsurf, including its IP, product, trademark, brand, business and team.",
+      "sources": [
+        {
+          "name": "Cognition blog",
+          "url": "https://cognition.com/blog/windsurf"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-17T01:30:54+02:00"
+    },
+    {
+      "id": "2025-07-01-superhuman-mail-acquired",
+      "url": "https://cookiesforai.app/ai-changelog#2025-07-01-superhuman-mail-acquired",
+      "date": "2025-07-01",
+      "approx": false,
+      "kind": "acquired",
+      "kind_label": "Acquisition announced",
+      "subject": {
+        "name": "Superhuman Mail",
+        "type": "tool",
+        "maker": "Superhuman",
+        "website": "https://superhuman.com",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/superhuman-mail"
+      },
+      "what": "Superhuman announced it is being acquired by Grammarly.",
+      "sources": [
+        {
+          "name": "Superhuman blog",
+          "url": "https://blog.superhuman.com/superhuman-is-being-acquired-by-grammarly/"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-18T15:24:06+02:00"
+    },
+    {
+      "id": "2025-06-18-base44-acquired",
+      "url": "https://cookiesforai.app/ai-changelog#2025-06-18-base44-acquired",
+      "date": "2025-06-18",
+      "approx": false,
+      "kind": "acquired",
+      "kind_label": "Acquisition announced",
+      "subject": {
+        "name": "Base44",
+        "type": "tool",
+        "maker": "Base44",
+        "website": "https://base44.com",
+        "page_url": null
+      },
+      "what": "Wix announced its acquisition of Base44, an AI-powered app-building platform, and said Base44 will continue to operate as a distinct product and business.",
+      "sources": [
+        {
+          "name": "Wix press room",
+          "url": "https://www.wix.com/press-room/home/post/wix-further-expands-into-vibe-coding-with-acquisition-of-base44-a-hyper-growth-startup-that-simplif"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-18T15:24:06+02:00"
+    },
+    {
+      "id": "2025-06-17-magicbrief-acquired",
+      "url": "https://cookiesforai.app/ai-changelog#2025-06-17-magicbrief-acquired",
+      "date": "2025-06-17",
+      "approx": false,
+      "kind": "acquired",
+      "kind_label": "Acquisition announced",
+      "subject": {
+        "name": "MagicBrief",
+        "type": "tool",
+        "maker": "MagicBrief",
+        "website": "https://magicbrief.com/",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/magicbrief"
+      },
+      "what": "Canva announced its intent to acquire MagicBrief, which will continue to operate independently for now.",
+      "sources": [
+        {
+          "name": "Canva newsroom",
+          "url": "https://www.canva.com/newsroom/news/magicbrief-acquisition/"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-10-17",
+      "changed_at": "2026-10-18T15:24:06+02:00"
+    },
+    {
+      "id": "2025-05-21-io-products-acquired",
+      "url": "https://cookiesforai.app/ai-changelog#2025-05-21-io-products-acquired",
+      "date": "2025-05-21",
+      "approx": false,
+      "kind": "acquired",
+      "kind_label": "Acquisition announced",
+      "subject": {
+        "name": "io Products",
+        "type": "tool",
+        "maker": "io Products, Inc.",
+        "website": "https://openai.com/sam-and-jony/",
+        "page_url": null
+      },
+      "what": "OpenAI announced on May 21, 2025 that the io Products, Inc. team would merge with OpenAI; the team officially merged on July 9, 2025, while Jony Ive and LoveFrom remain independent.",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/sam-and-jony/"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-18T16:12:50+02:00"
+    },
+    {
+      "id": "2025-04-29-meta-view-replaced",
+      "url": "https://cookiesforai.app/ai-changelog#2025-04-29-meta-view-replaced",
+      "date": "2025-04-29",
+      "approx": false,
+      "kind": "replaced",
+      "kind_label": "Replaced",
+      "subject": {
+        "name": "Meta View",
+        "type": "tool",
+        "maker": "Meta",
+        "website": "https://about.fb.com/news/2025/04/introducing-meta-ai-app-new-way-access-ai-assistant/",
+        "page_url": null
+      },
+      "what": "Meta is merging the Meta View glasses companion app into the new Meta AI app, and paired devices, settings and media transfer to a Devices tab.",
+      "sources": [
+        {
+          "name": "Meta Newsroom",
+          "url": "https://about.fb.com/news/2025/04/introducing-meta-ai-app-new-way-access-ai-assistant/"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-18T15:24:06+02:00"
+    },
+    {
+      "id": "2025-04-02-vertex-ai-agent-builder-renamed",
+      "url": "https://cookiesforai.app/ai-changelog#2025-04-02-vertex-ai-agent-builder-renamed",
+      "date": "2025-04-02",
+      "approx": false,
+      "kind": "renamed",
+      "kind_label": "Renamed",
+      "subject": {
+        "name": "Vertex AI Agent Builder",
+        "type": "tool",
+        "maker": "Google",
+        "website": "https://docs.cloud.google.com/generative-ai-app-builder/docs/introduction",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/vertex-ai-agent-builder"
+      },
+      "what": "Google renamed Vertex AI Agent Builder to AI Applications; product functionality and endpoints stay the same.",
+      "sources": [
+        {
+          "name": "Google Cloud release notes",
+          "url": "https://docs.cloud.google.com/generative-ai-app-builder/docs/release-notes"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-18T15:24:06+02:00"
+    },
+    {
+      "id": "2025-03-14-google-assistant-on-mobile-replaced",
+      "url": "https://cookiesforai.app/ai-changelog#2025-03-14-google-assistant-on-mobile-replaced",
+      "date": "2025-03-14",
+      "approx": false,
+      "kind": "replaced",
+      "kind_label": "Replaced",
+      "subject": {
+        "name": "Google Assistant on mobile",
+        "type": "tool",
+        "maker": "Google",
+        "website": "https://blog.google/",
+        "page_url": null
+      },
+      "what": "Google announced it is upgrading mobile users from Google Assistant to Gemini, and that classic Google Assistant will later no longer be accessible on most mobile devices or available for new downloads.",
+      "sources": [
+        {
+          "name": "Google blog",
+          "url": "https://blog.google/products-and-platforms/products/gemini/google-assistant-gemini-mobile/"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-18T15:24:06+02:00"
+    },
+    {
+      "id": "2025-03-10-moveworks-acquired",
+      "url": "https://cookiesforai.app/ai-changelog#2025-03-10-moveworks-acquired",
+      "date": "2025-03-10",
+      "approx": false,
+      "kind": "acquired",
+      "kind_label": "Acquisition announced",
+      "subject": {
+        "name": "Moveworks",
+        "type": "tool",
+        "maker": "Moveworks",
+        "website": "https://www.moveworks.com/",
+        "page_url": null
+      },
+      "what": "ServiceNow announced that it signed a definitive agreement to acquire Moveworks and its front-end AI assistant and enterprise search technology.",
+      "sources": [
+        {
+          "name": "ServiceNow Newsroom",
+          "url": "https://newsroom.servicenow.com/press-releases/details/2025/ServiceNow-to-extend-leading-agentic-AI-to-every-employee-for-every-corner-of-the-business-with-acquisition-of-Moveworks-03-10-2025-traffic/default.aspx"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-10-17",
+      "changed_at": "2026-10-18T15:24:06+02:00"
+    },
+    {
+      "id": "2025-03-04-weights-biases-acquired",
+      "url": "https://cookiesforai.app/ai-changelog#2025-03-04-weights-biases-acquired",
+      "date": "2025-03-04",
+      "approx": false,
+      "kind": "acquired",
+      "kind_label": "Acquisition announced",
+      "subject": {
+        "name": "Weights & Biases",
+        "type": "tool",
+        "maker": "Weights & Biases",
+        "website": "https://wandb.ai",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/weights-biases"
+      },
+      "what": "CoreWeave announced its agreement to acquire Weights & Biases on March 4, 2025, and completed the acquisition on May 5, 2025.",
+      "sources": [
+        {
+          "name": "CoreWeave announcement",
+          "url": "https://www.coreweave.com/news/coreweave-to-acquire-weights-biases---industry-leading-ai-developer-platform-for-building-and-deploying-ai-applications"
+        },
+        {
+          "name": "CoreWeave blog",
+          "url": "https://www.coreweave.com/blog/coreweave-completes-acquisition-of-weights-biases"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-18T16:12:50+02:00"
+    },
+    {
+      "id": "2025-02-19-aws-chatbot-renamed",
+      "url": "https://cookiesforai.app/ai-changelog#2025-02-19-aws-chatbot-renamed",
+      "date": "2025-02-19",
+      "approx": false,
+      "kind": "renamed",
+      "kind_label": "Renamed",
+      "subject": {
+        "name": "AWS Chatbot",
+        "type": "tool",
+        "maker": "Amazon Web Services",
+        "website": "https://aws.amazon.com/q/developer/",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/aws-chatbot"
+      },
+      "what": "AWS renamed AWS Chatbot to Amazon Q Developer in chat applications; functionality, pricing and setup are unchanged.",
+      "sources": [
+        {
+          "name": "AWS documentation",
+          "url": "https://docs.aws.amazon.com/chatbot/latest/adminguide/service-rename.html"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-18T15:24:06+02:00"
+    },
+    {
+      "id": "2025-01-15-microsoft-365-app-renamed",
+      "url": "https://cookiesforai.app/ai-changelog#2025-01-15-microsoft-365-app-renamed",
+      "date": "2025-01-15",
+      "approx": false,
+      "kind": "renamed",
+      "kind_label": "Renamed",
+      "subject": {
+        "name": "Microsoft 365 app",
+        "type": "tool",
+        "maker": "Microsoft",
+        "website": "https://www.microsoft.com/microsoft-365/microsoft-365-app",
+        "page_url": "https://cookiesforai.app/ai-changelog/tools/microsoft-365-app"
+      },
+      "what": "Microsoft began rolling out the Microsoft 365 Copilot app name and icon on January 15, 2025, and changed the web address to m365.cloud.microsoft.",
+      "sources": [
+        {
+          "name": "Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/the-microsoft-365-app-transition-to-the-microsoft-365-copilot-app"
+        }
+      ],
+      "pricing": null,
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-18T15:24:06+02:00"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+title: "CookiesForAI open data: MCP servers and AI changelog"
+type: dataset
+authors:
+  - name: "CookiesForAI"
+url: "https://cookiesforai.app"
+date-released: "2026-11-26"
+license: CC-BY-4.0
+abstract: "Two datasets from CookiesForAI: MCP servers with checked facts and one measurement run, and a dated log of changes to AI tools and models with the maker's source pages."

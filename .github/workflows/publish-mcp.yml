@@ -1,0 +1,64 @@
+# Publishes server.json to the official MCP Registry as app.cookiesforai/mcp. Started by hand only (Actions tab,
+# "Publish to the MCP Registry", Run workflow), after the version in server.json was raised: the Registry takes each
+# version once.
+#
+# The name app.cookiesforai/mcp is proven by a DNS TXT record on cookiesforai.app itself (v=MCPv1; k=ed25519; p=...).
+# The matching private key is the repository secret MCP_PRIVATE_KEY, as hex. A new key = a new TXT record and a new
+# secret. https://modelcontextprotocol.io/registry/authentication
+name: Publish to the MCP Registry
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: publish-mcp
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      MCP_PUBLISHER_VERSION: v1.8.1
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm test
+
+      - name: Install cosign
+        uses: sigstore/cosign-installer@6f9f17788090df1f26f669e9d70d6ae9567deba6 # v4.1.2
+
+      - name: Download and verify the Registry publisher
+        run: |
+          set -euo pipefail
+          os="$(uname -s | tr '[:upper:]' '[:lower:]')"
+          arch="$(uname -m | sed 's/x86_64/amd64/;s/aarch64/arm64/')"
+          archive="mcp-publisher_${os}_${arch}.tar.gz"
+          base_url="https://github.com/modelcontextprotocol/registry/releases/download/${MCP_PUBLISHER_VERSION}"
+          curl --fail --location --silent --show-error --output "$archive" "$base_url/$archive"
+          curl --fail --location --silent --show-error --output "$archive.sigstore.json" "$base_url/$archive.sigstore.json"
+          cosign verify-blob \
+            --bundle "$archive.sigstore.json" \
+            --certificate-identity "https://github.com/modelcontextprotocol/registry/.github/workflows/release.yml@refs/tags/${MCP_PUBLISHER_VERSION}" \
+            --certificate-oidc-issuer "https://token.actions.githubusercontent.com" \
+            "$archive"
+          tar xzf "$archive" mcp-publisher
+          rm -f "$archive" "$archive.sigstore.json"
+
+      - name: Check server.json
+        run: ./mcp-publisher validate server.json
+
+      - name: Log in as cookiesforai.app
+        env:
+          MCP_PRIVATE_KEY: ${{ secrets.MCP_PRIVATE_KEY }}
+        run: ./mcp-publisher login dns --domain cookiesforai.app --private-key "$MCP_PRIVATE_KEY"
+
+      - name: Publish
+        run: ./mcp-publisher publish
+
+      - name: Show the Registry entry
+        run: curl --fail --silent --show-error "https://registry.modelcontextprotocol.io/v0/servers?search=app.cookiesforai/mcp"

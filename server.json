@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.cookiesforai/mcp",
+  "title": "CookiesForAI",
+  "description": "Checked facts about agent skills, MCP servers, AI coding tools and apps, with sources and dates.",
+  "version": "1.1.0",
+  "websiteUrl": "https://github.com/cookiesforai/mcp#readme",
+  "repository": { "url": "https://github.com/cookiesforai/mcp", "source": "github" },
+  "icons": [{ "src": "https://cookiesforai.app/icon.png", "mimeType": "image/png", "sizes": ["192x192"] }],
+  "remotes": [{ "type": "streamable-http", "url": "https://cookiesforai.app/api/mcp" }]
+}

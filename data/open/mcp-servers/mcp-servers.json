@@ -1,0 +1,2936 @@
+{
+  "name": "CookiesForAI MCP servers",
+  "description": "MCP servers listed on CookiesForAI with the facts we checked and, where we could start the server, what we measured.",
+  "publisher": "CookiesForAI",
+  "site": "https://cookiesforai.app",
+  "license": "Our text and data: CC BY 4.0, credit cookiesforai.app. Each listed item keeps its own license.",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "data_date": "2026-11-26",
+  "row_count": 48,
+  "measurement": {
+    "date": "2026-11-23",
+    "tokenizer": "o200k_base (js-tiktoken 1.0.21)",
+    "status_counts": {
+      "alive": 14,
+      "needs_key": 23,
+      "not_run": 11
+    }
+  },
+  "servers": [
+    {
+      "id": "itm_s2hd6zg2bd",
+      "slug": "apify",
+      "name": "Apify",
+      "url": "https://cookiesforai.app/mcp/apify",
+      "summary": "The Apify MCP server gives AI agents thousands of ready-made scrapers and automation tools from Apify Store, such as Google Maps, Instagram and search result scrapers, which the agent can find and run on demand.",
+      "category": "web-search-and-scraping",
+      "publisher": {
+        "name": "Apify",
+        "url": "https://apify.com",
+        "official": true
+      },
+      "links": {
+        "repo": "https://github.com/apify/apify-mcp-server",
+        "remote": "https://mcp.apify.com",
+        "docs": null,
+        "pricing": "https://apify.com/pricing"
+      },
+      "github": {
+        "repo": "apify/apify-mcp-server",
+        "stars": 17817,
+        "license": "MIT",
+        "last_push": "2026-11-25",
+        "archived": false
+      },
+      "mcp_registry": {
+        "name": "com.apify/apify-mcp-server",
+        "listed": true
+      },
+      "free_tier": "free-plan",
+      "cost": "Free and open source under MIT; scraper runs are billed to your Apify account, which has a free monthly allowance, and each Store Actor sets its own price.",
+      "clients": [
+        "Claude Code",
+        "Claude Desktop",
+        "Claude.ai",
+        "ChatGPT",
+        "Cursor",
+        "VS Code",
+        "Codex",
+        "OpenCode",
+        "Kiro",
+        "Google Antigravity"
+      ],
+      "tools": [
+        "search-actors",
+        "fetch-actor-details",
+        "call-actor",
+        "get-actor-run",
+        "get-dataset-items",
+        "get-key-value-store-record",
+        "abort-actor-run",
+        "search-apify-docs",
+        "fetch-apify-docs",
+        "apify--rag-web-browser",
+        "apify--web-fetch"
+      ],
+      "measurement": {
+        "date": "2026-11-23",
+        "status": "needs_key",
+        "needs": null,
+        "tool_count": null,
+        "tool_list_tokens": null,
+        "call": null
+      },
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-03T10:04:47+02:00"
+    },
+    {
+      "id": "itm_vpqhndajsd",
+      "slug": "atlassian",
+      "name": "Atlassian",
+      "url": "https://cookiesforai.app/mcp/atlassian",
+      "summary": "The Atlassian MCP server gives AI agents access to Jira, Confluence, Jira Service Management, Bitbucket, Compass and Loom on Atlassian Cloud: search, summarize, and create or update issues and pages.",
+      "category": "productivity",
+      "publisher": {
+        "name": "Atlassian",
+        "url": "https://www.atlassian.com",
+        "official": true
+      },
+      "links": {
+        "repo": "https://github.com/atlassian/atlassian-mcp-server",
+        "remote": "https://mcp.atlassian.com/v2/mcp",
+        "docs": null,
+        "pricing": "https://www.atlassian.com/licensing/rovo"
+      },
+      "github": {
+        "repo": "atlassian/atlassian-mcp-server",
+        "stars": 1190,
+        "license": "Apache-2.0",
+        "last_push": "2026-11-19",
+        "archived": false
+      },
+      "mcp_registry": {
+        "name": "com.atlassian/atlassian-mcp-server",
+        "listed": true
+      },
+      "free_tier": "free-plan",
+      "cost": "Free to connect on every Atlassian Cloud plan, including Free; calls that pull enriched Teamwork Graph context use Rovo credits.",
+      "clients": [
+        "ChatGPT",
+        "Codex CLI",
+        "Codex Desktop",
+        "Claude.ai",
+        "Claude Desktop",
+        "Claude Code",
+        "Cursor",
+        "VS Code with GitHub Copilot",
+        "GitHub Copilot CLI",
+        "Gemini CLI",
+        "Windsurf",
+        "Docker MCP Toolkit",
+        "Kiro",
+        "Amazon Quick Suite"
+      ],
+      "tools": [],
+      "measurement": {
+        "date": "2026-11-23",
+        "status": "needs_key",
+        "needs": null,
+        "tool_count": null,
+        "tool_list_tokens": null,
+        "call": null
+      },
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-04T17:40:00+02:00"
+    },
+    {
+      "id": "itm_jhtae9s83z",
+      "slug": "awork",
+      "name": "awork",
+      "url": "https://cookiesforai.app/mcp/awork",
+      "summary": "The awork MCP server gives AI assistants access to the full awork API, including projects, tasks, time entries, users and companies, using the permissions of the signed-in user or API token.",
+      "category": "productivity",
+      "publisher": {
+        "name": "awork",
+        "url": "https://www.awork.com",
+        "official": true
+      },
+      "links": {
+        "repo": null,
+        "remote": "https://api.awork.com/api/v1/mcp",
+        "docs": "https://developers.awork.com/mcp-server",
+        "pricing": "https://www.awork.com/pricing"
+      },
+      "github": {
+        "repo": null,
+        "stars": null,
+        "license": null,
+        "last_push": null,
+        "archived": null
+      },
+      "mcp_registry": {
+        "name": null,
+        "listed": null
+      },
+      "free_tier": "trial",
+      "cost": "The MCP server page names no separate fee. awork offers a free trial and paid plans, and its pricing page does not say which plan includes MCP access.",
+      "clients": [
+        "Claude",
+        "Claude Code",
+        "ChatGPT",
+        "Codex",
+        "Visual Studio Code"
+      ],
+      "tools": [],
+      "measurement": {
+        "date": "2026-11-23",
+        "status": "needs_key",
+        "needs": null,
+        "tool_count": null,
+        "tool_list_tokens": null,
+        "call": null
+      },
+      "checked": "2026-11-25",
+      "changed_at": "2026-11-21T12:00:00+01:00"
+    },
+    {
+      "id": "itm_6233inp2ey",
+      "slug": "aws",
+      "name": "AWS",
+      "url": "https://cookiesforai.app/mcp/aws",
+      "summary": "The AWS MCP servers give AI agents access to AWS: a managed AWS MCP Server for API calls and docs, plus more than 50 open-source servers for services like CDK, EKS, Lambda and DynamoDB.",
+      "category": "cloud-and-devops",
+      "publisher": {
+        "name": "Amazon Web Services",
+        "url": "https://aws.amazon.com",
+        "official": true
+      },
+      "links": {
+        "repo": "https://github.com/awslabs/mcp",
+        "remote": "https://aws-mcp.us-east-1.api.aws/mcp",
+        "docs": null,
+        "pricing": "https://aws.amazon.com/pricing/"
+      },
+      "github": {
+        "repo": "awslabs/mcp",
+        "stars": 9950,
+        "license": "Apache-2.0",
+        "last_push": "2026-11-24",
+        "archived": false
+      },
+      "mcp_registry": {
+        "name": "io.github.aws/aws-mcp",
+        "listed": true
+      },
+      "free_tier": "free-plan",
+      "cost": "No charge for the AWS MCP servers, and the open-source ones are Apache-2.0; you pay for the AWS resources your agent creates or uses, and AWS has a free tier for some services.",
+      "clients": [
+        "Claude Code",
+        "Kiro",
+        "Kiro CLI",
+        "Cursor",
+        "Cline",
+        "Windsurf",
+        "VS Code",
+        "fx"
+      ],
+      "tools": [
+        "call_aws",
+        "search_documentation",
+        "read_documentation",
+        "run_script"
+      ],
+      "measurement": {
+        "date": "2026-11-23",
+        "status": "alive",
+        "needs": null,
+        "tool_count": 8,
+        "tool_list_tokens": 2926,
+        "call": null
+      },
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-04T17:40:00+02:00"
+    },
+    {
+      "id": "itm_6y2synx8qr",
+      "slug": "blender",
+      "name": "Blender",
+      "url": "https://cookiesforai.app/mcp/blender",
+      "summary": "The Blender MCP server, MCP for Blender, gives AI agents control of a running Blender scene: create, change and delete objects, apply materials, inspect the scene and run Python in Blender.",
+      "category": "game-and-3d",
+      "publisher": {
+        "name": "ahujasid",
+        "url": "https://github.com/ahujasid",
+        "official": false
+      },
+      "links": {
+        "repo": "https://github.com/ahujasid/mcp-for-blender",
+        "remote": null,
+        "docs": null,
+        "pricing": "https://www.mcp-for-blender.com/premium"
+      },
+      "github": {
+        "repo": "ahujasid/mcp-for-blender",
+        "stars": 35740,
+        "license": "MIT",
+        "last_push": "2026-11-18",
+        "archived": false
+      },
+      "mcp_registry": {
+        "name": null,
+        "listed": null
+      },
+      "free_tier": "free-plan",
+      "cost": "Free and open source under MIT, and every feature works with your own API keys; optional paid plans cover the cost of AI 3D generation instead.",
+      "clients": [
+        "Claude Desktop",
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "VS Code",
+        "Devin Desktop (Windsurf)",
+        "OpenCode",
+        "Antigravity"
+      ],
+      "tools": [],
+      "measurement": {
+        "date": "2026-11-23",
+        "status": "not_run",
+        "needs": "Blender with the MCP for Blender addon enabled",
+        "tool_count": null,
+        "tool_list_tokens": null,
+        "call": null
+      },
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-03T10:04:47+02:00"
+    },
+    {
+      "id": "itm_4hmjxm7pew",
+      "slug": "brave-search",
+      "name": "Brave Search",
+      "url": "https://cookiesforai.app/mcp/brave-search",
+      "summary": "The Brave Search MCP server gives AI agents Brave's independent search index: web, news, image, video, local and place search, plus pre-extracted page text for grounding and AI summaries.",
+      "category": "web-search-and-scraping",
+      "publisher": {
+        "name": "Brave",
+        "url": "https://brave.com/search/api/",
+        "official": true
+      },
+      "links": {
+        "repo": "https://github.com/brave/brave-search-mcp-server",
+        "remote": null,
+        "docs": null,
+        "pricing": "https://brave.com/search/api/"
+      },
+      "github": {
+        "repo": "brave/brave-search-mcp-server",
+        "stars": 1594,
+        "license": "MIT",
+        "last_push": "2026-11-24",
+        "archived": false
+      },
+      "mcp_registry": {
+        "name": "io.github.brave/brave-search-mcp-server",
+        "listed": true
+      },
+      "free_tier": "free-plan",
+      "cost": "Free and open source under MIT; searches are billed to your Brave Search API account, which has a monthly free credit.",
+      "clients": [
+        "Claude Desktop",
+        "VS Code",
+        "fx"
+      ],
+      "tools": [
+        "brave_web_search",
+        "brave_local_search",
+        "brave_place_search",
+        "brave_image_search",
+        "brave_video_search",
+        "brave_news_search",
+        "brave_summarizer",
+        "brave_llm_context"
+      ],
+      "measurement": {
+        "date": "2026-11-23",
+        "status": "not_run",
+        "needs": "A Brave Search API key",
+        "tool_count": null,
+        "tool_list_tokens": null,
+        "call": null
+      },
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-03T10:04:47+02:00"
+    },
+    {
+      "id": "itm_z2aat45d38",
+      "slug": "browser-use",
+      "name": "Browser Use",
+      "url": "https://cookiesforai.app/mcp/browser-use",
+      "summary": "The Browser Use MCP server gives AI agents the Browser Use browsing agent, either as a local open-source server with direct browser tools or as a cloud server that runs whole web tasks.",
+      "category": "browser-automation",
+      "publisher": {
+        "name": "Browser Use",
+        "url": "https://browser-use.com",
+        "official": true
+      },
+      "links": {
+        "repo": "https://github.com/browser-use/browser-use",
+        "remote": "https://api.browser-use.com/v3/mcp",
+        "docs": null,
+        "pricing": "https://browser-use.com/pricing"
+      },
+      "github": {
+        "repo": "browser-use/browser-use",
+        "stars": 122009,
+        "license": "MIT",
+        "last_push": "2026-11-24",
+        "archived": false
+      },
+      "mcp_registry": {
+        "name": "com.browser-use/browser-use",
+        "listed": true
+      },
+      "free_tier": "free-plan",
+      "cost": "The local server is free and open source under MIT and uses your own LLM API key; the cloud server is pay as you go, with free signup credit for eligible accounts.",
+      "clients": [
+        "Claude Code",
+        "Claude Desktop",
+        "Cursor",
+        "Windsurf"
+      ],
+      "tools": [
+        "run_session",
+        "get_session",
+        "send_task",
+        "stop_session",
+        "list_sessions",
+        "list_browser_profiles",
+        "browser_navigate",
+        "browser_click",
+        "browser_type",
+        "browser_get_state",
+        "browser_extract_content",
+        "retry_with_browser_use_agent"
+      ],
+      "measurement": {
+        "date": "2026-11-23",
+        "status": "alive",
+        "needs": null,
+        "tool_count": 7,
+        "tool_list_tokens": 1162,
+        "call": null
+      },
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-03T10:04:47+02:00"
+    },
+    {
+      "id": "itm_qxr3vyic6w",
+      "slug": "browserbase",
+      "name": "Browserbase",
+      "url": "https://cookiesforai.app/mcp/browserbase",
+      "summary": "The Browserbase MCP server gives AI agents a browser that runs in Browserbase's cloud, controlled with plain-language commands through Stagehand: navigate, act on the page, observe elements and extract data.",
+      "category": "browser-automation",
+      "publisher": {
+        "name": "Browserbase",
+        "url": "https://www.browserbase.com",
+        "official": true
+      },
+      "links": {
+        "repo": null,
+        "remote": "https://mcp.browserbase.com/mcp",
+        "docs": "https://docs.browserbase.com/integrations/mcp/setup",
+        "pricing": "https://www.browserbase.com/pricing"
+      },
+      "github": {
+        "repo": null,
+        "stars": null,
+        "license": null,
+        "last_push": null,
+        "archived": null
+      },
+      "mcp_registry": {
+        "name": "io.github.browserbase/mcp-server-browserbase",
+        "listed": true
+      },
+      "free_tier": "free-plan",
+      "cost": "Browser time is billed to your Browserbase account; the Free plan has a small monthly allowance, and paid plans add browser hours and concurrency.",
+      "clients": [
+        "Claude Code",
+        "Cursor",
+        "ChatGPT"
+      ],
+      "tools": [
+        "start",
+        "end",
+        "navigate",
+        "act",
+        "observe",
+        "extract"
+      ],
+      "measurement": {
+        "date": "2026-11-23",
+        "status": "alive",
+        "needs": null,
+        "tool_count": 6,
+        "tool_list_tokens": 751,
+        "call": null
+      },
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-04T00:05:00+02:00"
+    },
+    {
+      "id": "itm_yawyu9n3s6",
+      "slug": "chrome-devtools",
+      "name": "Chrome DevTools",
+      "url": "https://cookiesforai.app/mcp/chrome-devtools",
+      "summary": "The Chrome DevTools MCP server gives AI agents control of a live Chrome browser with DevTools access: performance traces, network requests, console errors, Lighthouse audits, memory snapshots and page automation.",
+      "category": "browser-automation",
+      "publisher": {
+        "name": "Google Chrome DevTools team",
+        "url": "https://developer.chrome.com",
+        "official": true
+      },
+      "links": {
+        "repo": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+        "remote": null,
+        "docs": null,
+        "pricing": null
+      },
+      "github": {
+        "repo": "ChromeDevTools/chrome-devtools-mcp",
+        "stars": 59297,
+        "license": "Apache-2.0",
+        "last_push": "2026-11-25",
+        "archived": false
+      },
+      "mcp_registry": {
+        "name": "io.github.ChromeDevTools/chrome-devtools-mcp",
+        "listed": true
+      },
+      "free_tier": "free",
+      "cost": "Free and open source under Apache-2.0; it drives your own Chrome locally, with no account or usage fees.",
+      "clients": [
+        "Claude Code",
+        "Codex",
+        "Gemini CLI",
+        "Gemini Code Assist",
+        "GitHub Copilot CLI",
+        "VS Code",
+        "Visual Studio",
+        "Cursor",
+        "Windsurf",
+        "Cline",
+        "Google Antigravity",
+        "Amp",
+        "Devin CLI",
+        "Factory CLI",
+        "Grok Build CLI",
+        "JetBrains AI Assistant",
+        "Junie",
+        "Kiro",
+        "Mistral Vibe",
+        "OpenCode",
+        "Qoder",
+        "Warp"
+      ],
+      "tools": [
+        "navigate_page",
+        "click",
+        "fill_form",
+        "take_snapshot",
+        "take_screenshot",
+        "list_console_messages",
+        "list_network_requests",
+        "get_network_request",
+        "performance_start_trace",
+        "performance_analyze_insight",
+        "lighthouse_audit",
+        "take_heapsnapshot"
+      ],
+      "measurement": {
+        "date": "2026-11-23",
+        "status": "alive",
+        "needs": null,
+        "tool_count": 32,
+        "tool_list_tokens": 6218,
+        "call": {
+          "tool": "new_page",
+          "tokens": 32
+        }
+      },
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-04T17:40:00+02:00"
+    },
+    {
+      "id": "itm_a2pxccyhs5",
+      "slug": "cloudflare",
+      "name": "Cloudflare",
+      "url": "https://cookiesforai.app/mcp/cloudflare",
+      "summary": "The Cloudflare MCP servers give AI agents access to a Cloudflare account through hosted endpoints: read Workers logs and builds, manage bindings, check DNS analytics, search the docs and render web pages.",
+      "category": "cloud-and-devops",
+      "publisher": {
+        "name": "Cloudflare",
+        "url": "https://www.cloudflare.com",
+        "official": true
+      },
+      "links": {
+        "repo": "https://github.com/cloudflare/mcp-server-cloudflare",
+        "remote": "https://mcp.cloudflare.com/mcp",
+        "docs": null,
+        "pricing": "https://www.cloudflare.com/plans/"
+      },
+      "github": {
+        "repo": "cloudflare/mcp-server-cloudflare",
+        "stars": 4497,
+        "license": "Apache-2.0",
+        "last_push": "2026-10-22",
+        "archived": false
+      },
+      "mcp_registry": {
+        "name": "com.cloudflare.mcp/mcp",
+        "listed": true
+      },
+      "free_tier": "free-plan",
+      "cost": "Free to connect and open source under Apache-2.0; some features need a paid Workers plan, and the products the tools use are billed under your Cloudflare plan.",
+      "clients": [
+        "Claude",
+        "Codex",
+        "Cursor",
+        "Cloudflare AI Playground",
+        "OpenAI Responses API"
+      ],
+      "tools": [],
+      "measurement": {
+        "date": "2026-11-23",
+        "status": "needs_key",
+        "needs": null,
+        "tool_count": null,
+        "tool_list_tokens": null,
+        "call": null
+      },
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-14T19:10:00+02:00"
+    },
+    {
+      "id": "itm_tqqb9dufqg",
+      "slug": "context7",
+      "name": "Context7",
+      "url": "https://cookiesforai.app/mcp/context7",
+      "summary": "The Context7 MCP server gives AI coding agents current, version-specific documentation and code examples for thousands of libraries, fetched into the prompt so the agent stops guessing at outdated APIs.",
+      "category": "docs-and-code-context",
+      "publisher": {
+        "name": "Upstash",
+        "url": "https://context7.com",
+        "official": true
+      },
+      "links": {
+        "repo": "https://github.com/upstash/context7",
+        "remote": "https://mcp.context7.com/mcp",
+        "docs": null,
+        "pricing": "https://context7.com/plans"
+      },
+      "github": {
+        "repo": "upstash/context7",
+        "stars": 65436,
+        "license": "MIT",
+        "last_push": "2026-11-25",
+        "archived": false
+      },
+      "mcp_registry": {
+        "name": "io.github.upstash/context7",
+        "listed": true
+      },
+      "free_tier": "free-plan",
+      "cost": "The server code is MIT; Context7's Free plan covers public libraries with a monthly call limit, and paid seats add private repositories and more calls.",
+      "clients": [
+        "Claude Code",
+        "Cursor",
+        "OpenAI Codex",
+        "VS Code",
+        "Claude Desktop",
+        "ChatGPT",
+        "Gemini CLI",
+        "GitHub Copilot CLI",
+        "Copilot Coding Agent",
+        "Google Antigravity",
+        "Windsurf",
+        "Kiro",
+        "Cline",
+        "Roo Code",
+        "Kilo Code",
+        "Zed",
+        "JetBrains AI Assistant",
+        "Opencode",
+        "Amp",
+        "Warp",
+        "LM Studio",
+        "Perplexity Desktop",
+        "Amazon Q Developer CLI",
+        "Qwen Code",
+        "OpenClaw",
+        "Hermes"
+      ],
+      "tools": [
+        "resolve-library-id",
+        "query-docs"
+      ],
+      "measurement": {
+        "date": "2026-11-23",
+        "status": "alive",
+        "needs": null,
+        "tool_count": 2,
+        "tool_list_tokens": 1064,
+        "call": {
+          "tool": "resolve-library-id",
+          "tokens": 613
+        }
+      },
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-03T10:04:47+02:00"
+    },
+    {
+      "id": "itm_n38amb5ub8",
+      "slug": "dbhub",
+      "name": "DBHub",
+      "url": "https://cookiesforai.app/mcp/dbhub",
+      "summary": "DBHub is an open-source MCP server by Bytebase that gives AI agents SQL access to PostgreSQL, MySQL, MariaDB, SQL Server, Oracle and SQLite through one server with two default tools.",
+      "category": "databases",
+      "publisher": {
+        "name": "Bytebase",
+        "url": "https://dbhub.ai",
+        "official": false
+      },
+      "links": {
+        "repo": "https://github.com/bytebase/dbhub",
+        "remote": null,
+        "docs": null,
+        "pricing": null
+      },
+      "github": {
+        "repo": "bytebase/dbhub",
+        "stars": 3988,
+        "license": "MIT",
+        "last_push": "2026-11-25",
+        "archived": false
+      },
+      "mcp_registry": {
+        "name": "io.github.bytebase/dbhub",
+        "listed": true
+      },
+      "free_tier": "free",
+      "cost": "Free and open source under MIT and run on your own machine, with no paid tier; Bytebase's enterprise product is separate.",
+      "clients": [
+        "Claude Code",
+        "Claude Desktop",
+        "Cursor",
+        "VS Code",
+        "GitHub Copilot CLI",
+        "Codex",
+        "Dify",
+        "LibreChat"
+      ],
+      "tools": [
+        "execute_sql",
+        "search_objects",
+        "explain_sql",
+        "health_check"
+      ],
+      "measurement": {
+        "date": "2026-11-23",
+        "status": "alive",
+        "needs": null,
+        "tool_count": 2,
+        "tool_list_tokens": 274,
+        "call": {
+          "tool": "execute_sql",
+          "tokens": 97
+        }
+      },
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-04T17:40:00+02:00"
+    },
+    {
+      "id": "itm_egpajtrgng",
+      "slug": "deepwiki",
+      "name": "DeepWiki",
+      "url": "https://cookiesforai.app/mcp/deepwiki",
+      "summary": "The DeepWiki MCP server gives AI agents DeepWiki's generated documentation for public GitHub repositories, plus an ask tool that answers questions about a repo's code, free and without sign-in.",
+      "category": "docs-and-code-context",
+      "publisher": {
+        "name": "Cognition (makers of Devin)",
+        "url": "https://deepwiki.com",
+        "official": true
+      },
+      "links": {
+        "repo": null,
+        "remote": "https://mcp.deepwiki.com/mcp",
+        "docs": "https://docs.devin.ai/work-with-devin/deepwiki-mcp",
+        "pricing": "https://devin.ai/pricing"
+      },
+      "github": {
+        "repo": null,
+        "stars": null,
+        "license": null,
+        "last_push": null,
+        "archived": null
+      },
+      "mcp_registry": {
+        "name": null,
+        "listed": null
+      },
+      "free_tier": "free",
+      "cost": "Free hosted server with no sign-in, for public repositories only; private repositories need a paid Devin account and a separate server.",
+      "clients": [
+        "Claude Code",
+        "Claude.ai",
+        "Cursor",
+        "Devin Desktop",
+        "OpenAI API"
+      ],
+      "tools": [
+        "read_wiki_structure",
+        "read_wiki_contents",
+        "ask_question"
+      ],
+      "measurement": {
+        "date": "2026-11-23",
+        "status": "alive",
+        "needs": null,
+        "tool_count": 3,
+        "tool_list_tokens": 256,
+        "call": {
+          "tool": "read_wiki_structure",
+          "tokens": 549
+        }
+      },
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-04T17:40:00+02:00"
+    },
+    {
+      "id": "itm_vr2uhe6mkq",
+      "slug": "exa",
+      "name": "Exa",
+      "url": "https://cookiesforai.app/mcp/exa",
+      "summary": "The Exa MCP server gives AI agents web search and page reading through Exa's search engine, plus optional advanced filters and Exa Agent runs for multi-step research with structured output.",
+      "category": "web-search-and-scraping",
+      "publisher": {
+        "name": "Exa",
+        "url": "https://exa.ai",
+        "official": true
+      },
+      "links": {
+        "repo": "https://github.com/exa-labs/exa-mcp-server",
+        "remote": "https://mcp.exa.ai/mcp",
+        "docs": null,
+        "pricing": "https://exa.ai/pricing"
+      },
+      "github": {
+        "repo": "exa-labs/exa-mcp-server",
+        "stars": 5221,
+        "license": "MIT",
+        "last_push": "2026-11-05",
+        "archived": false
+      },
+      "mcp_registry": {
+        "name": "ai.exa/exa",
+        "listed": true
+      },
+      "free_tier": "free-plan",
+      "cost": "The hosted server works without sign-in at free rate limits; signed-in use is pay as you go, with monthly free credits for new accounts.",
+      "clients": [
+        "ChatGPT",
+        "Codex",
+        "Claude Code",
+        "Claude Desktop",
+        "Claude.ai",
+        "Cursor",
+        "VS Code",
+        "Grok Build",
+        "Gemini CLI",
+        "Windsurf",
+        "Zed",
+        "Kiro",
+        "LM Studio",
+        "OpenCode",
+        "Google Antigravity",
+        "Warp",
+        "Replit",
+        "v0"
+      ],
+      "tools": [
+        "web_search_exa",
+        "web_fetch_exa",
+        "web_search_advanced_exa",
+        "agent_run"
+      ],
+      "measurement": {
+        "date": "2026-11-23",
+        "status": "alive",
+        "needs": null,
+        "tool_count": 2,
+        "tool_list_tokens": 466,
+        "call": {
+          "tool": "web_search_exa",
+          "tokens": 1694
+        }
+      },
+      "checked": "2026-11-10",
+      "changed_at": "2026-10-03T10:04:47+02:00"
+    },
+    {
+      "id": "itm_4eb5nijgds",
+      "slug": "figma",
+      "name": "Figma",
+      "url": "https://cookiesforai.app/mcp/figma",
+      "summary": "The Figma MCP server gives AI agents design context from Figma files, such as layout, variables and components, to generate code from frames, and can write native content back to the canvas.",
+      "category": "design",
+      "publisher": {
+        "name": "Figma",
+        "url": "https://www.figma.com",
+        "official": true
+      },
+      "links": {
+        "repo": "https://github.com/figma/mcp-server-guide",
+        "remote": "https://mcp.figma.com/mcp",
+        "docs": null,
+        "pricing": "https://www.figma.com/pricing/"
+      },
+      "github": {
+        "repo": "figma/mcp-server-guide",
+        "stars": 2233,
+        "license": "None (no license on GitHub)",
+        "last_push": "2026-11-24",
+        "archived": false
+      },
+      "mcp_registry": {
+        "name": "com.figma.mcp/mcp",
+        "listed": true
+      },
+      "free_tier": "free-plan",
+      "cost": "No separate charge; your tool-call limit depends on your Figma plan and seat, the free Starter plan has a small monthly limit, and canvas writes are free during the beta but will become a paid feature.",
+      "clients": [
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "VS Code",
+        "Xcode",
+        "Gemini CLI"
+      ],
+      "tools": [
+        "get_design_context",
+        "get_variable_defs"
+      ],
+      "measurement": {
+        "date": "2026-11-23",
+        "status": "needs_key",
+        "needs": null,
+        "tool_count": null,
+        "tool_list_tokens": null,
+        "call": null
+      },
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-04T17:40:00+02:00"
+    },
+    {
+      "id": "itm_3hujtzxvu6",
+      "slug": "firecrawl",
+      "name": "Firecrawl",
+      "url": "https://cookiesforai.app/mcp/firecrawl",
+      "summary": "The Firecrawl MCP server gives AI agents live web access through Firecrawl: search the web, scrape a URL into Markdown or JSON, map and crawl whole sites, and click through pages.",
+      "category": "web-search-and-scraping",
+      "publisher": {
+        "name": "Firecrawl",
+        "url": "https://www.firecrawl.dev",
+        "official": true
+      },
+      "links": {
+        "repo": "https://github.com/firecrawl/firecrawl-mcp-server",
+        "remote": "https://mcp.firecrawl.dev/v2/mcp",
+        "docs": null,
+        "pricing": "https://www.firecrawl.dev/pricing"
+      },
+      "github": {
+        "repo": "firecrawl/firecrawl-mcp-server",
+        "stars": 7909,
+        "license": "MIT",
+        "last_push": "2026-11-24",
+        "archived": false
+      },
+      "mcp_registry": {
+        "name": "io.github.firecrawl/firecrawl-mcp-server",
+        "listed": true
+      },
+      "free_tier": "free-plan",
+      "cost": "Free and open source under MIT, with a keyless hosted tier that has daily limits; full use spends Firecrawl credits from a free or paid plan.",
+      "clients": [
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "VS Code",
+        "Windsurf",
+        "OpenCode",
+        "Claude Desktop",
+        "ChatGPT",
+        "Claude.ai"
+      ],
+      "tools": [
+        "firecrawl_scrape",
+        "firecrawl_search",
+        "firecrawl_map",
+        "firecrawl_crawl",
+        "firecrawl_check_crawl_status",
+        "firecrawl_parse",
+        "firecrawl_agent",
+        "firecrawl_agent_status",
+        "firecrawl_interact",
+        "firecrawl_interact_stop",
+        "firecrawl_developer_search",
+        "firecrawl_credit_usage"
+      ],
+      "measurement": {
+        "date": "2026-11-23",
+        "status": "alive",
+        "needs": null,
+        "tool_count": 3,
+        "tool_list_tokens": 4007,
+        "call": {
+          "tool": "firecrawl_search",
+          "tokens": 1598
+        }
+      },
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-03T10:04:47+02:00"
+    },
+    {
+      "id": "itm_kfcbjpcsgg",
+      "slug": "github",
+      "name": "GitHub",
+      "url": "https://cookiesforai.app/mcp/github",
+      "summary": "The GitHub MCP server gives AI agents access to GitHub through your account: read code and commits, create and review issues and pull requests, check Actions runs and read security alerts.",
+      "category": "git-and-code-hosting",
+      "publisher": {
+        "name": "GitHub",
+        "url": "https://github.com",
+        "official": true
+      },
+      "links": {
+        "repo": "https://github.com/github/github-mcp-server",
+        "remote": "https://api.githubcopilot.com/mcp/",
+        "docs": null,
+        "pricing": null
+      },
+      "github": {
+        "repo": "github/github-mcp-server",
+        "stars": 34738,
+        "license": "MIT",
+        "last_push": "2026-11-24",
+        "archived": false
+      },
+      "mcp_registry": {
+        "name": "io.github.github/github-mcp-server",
+        "listed": true
+      },
+      "free_tier": "free",
+      "cost": "Free and open source under MIT with no separate charge; it works through your GitHub account and GitHub's normal API rate limits.",
+      "clients": [
+        "VS Code",
+        "Visual Studio",
+        "JetBrains IDEs",
+        "Xcode",
+        "Eclipse",
+        "GitHub Copilot CLI",
+        "Copilot coding agent",
+        "Claude Code",
+        "Claude Desktop",
+        "Codex",
+        "Cursor",
+        "Windsurf",
+        "Gemini CLI",
+        "OpenCode",
+        "Zed",
+        "Cline",
+        "Rovo Dev CLI"
+      ],
+      "tools": [],
+      "measurement": {
+        "date": "2026-11-23",
+        "status": "needs_key",
+        "needs": null,
+        "tool_count": null,
+        "tool_list_tokens": null,
+        "call": null
+      },
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-04T17:40:00+02:00"
+    },
+    {
+      "id": "itm_vsy3bnn3jw",
+      "slug": "gitlab",
+      "name": "GitLab",
+      "url": "https://cookiesforai.app/mcp/gitlab",
+      "summary": "The GitLab MCP server gives AI agents access to a GitLab instance through your account: read and create issues and merge requests, commit files, review diffs, and check CI pipelines and jobs.",
+      "category": "git-and-code-hosting",
+      "publisher": {
+        "name": "GitLab",
+        "url": "https://about.gitlab.com",
+        "official": true
+      },
+      "links": {
+        "repo": null,
+        "remote": "https://gitlab.com/api/v4/mcp",
+        "docs": "https://docs.gitlab.com/user/model_context_protocol/mcp_server/",
+        "pricing": "https://about.gitlab.com/pricing/"
+      },
+      "github": {
+        "repo": null,
+        "stars": null,
+        "license": null,
+        "last_push": null,
+        "archived": null
+      },
+      "mcp_registry": {
+        "name": "com.gitlab/mcp",
+        "listed": true
+      },
+      "free_tier": "free-plan",
+      "cost": "Included with no separate charge in every GitLab tier, Free, Premium and Ultimate; the Duo agent tools need GitLab Duo.",
+      "clients": [
+        "Claude Code",
+        "Claude Desktop",
+        "Cursor",
+        "Codex",
+        "GitHub Copilot in VS Code",
+        "Gemini CLI",
+        "Gemini Code Assist",
+        "Amazon Q Developer",
+        "Kiro",
+        "OpenCode",
+        "Zed"
+      ],
+      "tools": [
+        "get_project",
+        "get_issue",
+        "create_issue",
+        "list_merge_requests",
+        "get_merge_request_diffs",
+        "save_merge_request",
+        "save_merge_request_review",
+        "add_commit",
+        "get_repository_file",
+        "get_pipeline_jobs",
+        "list_work_items",
+        "semantic_search"
+      ],
+      "measurement": {
+        "date": "2026-11-23",
+        "status": "needs_key",
+        "needs": null,
+        "tool_count": null,
+        "tool_list_tokens": null,
+        "call": null
+      },
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-04T17:40:00+02:00"
+    },
+    {
+      "id": "itm_rrcy39xhji",
+      "slug": "godot",
+      "name": "Godot",
+      "url": "https://cookiesforai.app/mcp/godot",
+      "summary": "The Godot MCP server gives AI agents control of the Godot engine: launch the editor, run projects in debug mode, capture errors and console output, and create scenes and nodes.",
+      "category": "game-and-3d",
+      "publisher": {
+        "name": "Coding-Solo",
+        "url": "https://github.com/Coding-Solo",
+        "official": false
+      },
+      "links": {
+        "repo": "https://github.com/Coding-Solo/godot-mcp",
+        "remote": null,
+        "docs": null,
+        "pricing": null
+      },
+      "github": {
+        "repo": "Coding-Solo/godot-mcp",
+        "stars": 6763,
+        "license": "MIT",
+        "last_push": "2026-04-16",
+        "archived": false
+      },
+      "mcp_registry": {
+        "name": null,
+        "listed": null
+      },
+      "free_tier": "free",
+      "cost": "Free and open source under MIT, and Godot itself is free, so there is nothing to pay.",
+      "clients": [
+        "Claude Code",
+        "Cline",
+        "Cursor"
+      ],
+      "tools": [
+        "launch_editor",
+        "run_project",
+        "get_debug_output",
+        "stop_project",
+        "get_godot_version",
+        "list_projects",
+        "get_project_info",
+        "create_scene",
+        "add_node",
+        "load_sprite",
+        "save_scene",
+        "update_project_uids"
+      ],
+      "measurement": {
+        "date": "2026-11-23",
+        "status": "not_run",
+        "needs": "Godot Engine installed",
+        "tool_count": null,
+        "tool_list_tokens": null,
+        "call": null
+      },
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-04T17:40:00+02:00"
+    },
+    {
+      "id": "itm_r5s7cgkph9",
+      "slug": "jina",
+      "name": "Jina AI",
+      "url": "https://cookiesforai.app/mcp/jina",
+      "summary": "The Jina AI MCP server gives AI agents Jina's Reader, Search, Embeddings and Reranker APIs: read any web page or PDF as Markdown, search the web, arXiv and SSRN, and rerank results.",
+      "category": "web-search-and-scraping",
+      "publisher": {
+        "name": "Jina AI (part of Elastic)",
+        "url": "https://jina.ai",
+        "official": true
+      },
+      "links": {
+        "repo": "https://github.com/jina-ai/MCP",
+        "remote": "https://mcp.jina.ai/v1",
+        "docs": null,
+        "pricing": "https://jina.ai/reader"
+      },
+      "github": {
+        "repo": "jina-ai/MCP",
+        "stars": 925,
+        "license": "Apache-2.0",
+        "last_push": "2026-11-16",
+        "archived": false
+      },
+      "mcp_registry": {
+        "name": null,
+        "listed": null
+      },
+      "free_tier": "free-plan",
+      "cost": "Free and open source under Apache-2.0; reading pages works without a key at a rate limit, new API keys come with free tokens, and use past that is billed by token.",
+      "clients": [
+        "Claude Code",
+        "Codex",
+        "Claude Desktop",
+        "Cursor",
+        "LM Studio"
+      ],
+      "tools": [
+        "primer",
+        "read_url",
+        "capture_screenshot_url",
+        "guess_datetime_url",
+        "search_web",
+        "search_arxiv",
+        "search_ssrn",
+        "search_images",
+        "search_jina_blog",
+        "sort_by_relevance",
+        "deduplicate_strings",
+        "extract_pdf"
+      ],
+      "measurement": {
+        "date": "2026-11-23",
+        "status": "alive",
+        "needs": null,
+        "tool_count": 12,
+        "tool_list_tokens": 1950,
+        "call": {
+          "tool": "read_url",
+          "tokens": 58
+        }
+      },
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-03T10:04:47+02:00"
+    },
+    {
+      "id": "itm_h3ndk5zbcu",
+      "slug": "kubernetes",
+      "name": "Kubernetes",
+      "url": "https://cookiesforai.app/mcp/kubernetes",
+      "summary": "The Kubernetes MCP server gives AI agents direct access to Kubernetes and OpenShift clusters: list and edit any resource, read pod logs, exec into pods, view events and install Helm charts.",
+      "category": "cloud-and-devops",
+      "publisher": {
+        "name": "containers (GitHub organization)",
+        "url": "https://github.com/containers",
+        "official": false
+      },
+      "links": {
+        "repo": "https://github.com/containers/kubernetes-mcp-server",
+        "remote": null,
+        "docs": null,
+        "pricing": null
+      },
+      "github": {
+        "repo": "containers/kubernetes-mcp-server",
+        "stars": 2284,
+        "license": "Apache-2.0",
+        "last_push": "2026-11-25",
+        "archived": false
+      },
+      "mcp_registry": {
+        "name": "io.github.containers/kubernetes-mcp-server",
+        "listed": true
+      },
+      "free_tier": "free",
+      "cost": "Free and open source under Apache-2.0, with no hosted version or paid tier; you run it against your own clusters.",
+      "clients": [
+        "Claude Code",
+        "Claude Desktop",
+        "VS Code",
+        "VS Code Insiders",
+        "Cursor",
+        "Goose CLI"
+      ],
+      "tools": [],
+      "measurement": {
+        "date": "2026-11-23",
+        "status": "not_run",
+        "needs": "Access to a Kubernetes or OpenShift cluster and a kubeconfig",
+        "tool_count": null,
+        "tool_list_tokens": null,
+        "call": null
+      },
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-04T17:40:00+02:00"
+    },
+    {
+      "id": "itm_jkh2memwst",
+      "slug": "linear",
+      "name": "Linear",
+      "url": "https://cookiesforai.app/mcp/linear",
+      "summary": "The Linear MCP server gives AI agents access to your Linear workspace through Linear's hosted endpoint: find, create and update issues, projects and comments, with a read-only URL when you only need lookups.",
+      "category": "productivity",
+      "publisher": {
+        "name": "Linear",
+        "url": "https://linear.app",
+        "official": true
+      },
+      "links": {
+        "repo": null,
+        "remote": "https://mcp.linear.app/mcp",
+        "docs": "https://linear.app/docs/mcp",
+        "pricing": "https://linear.app/pricing"
+      },
+      "github": {
+        "repo": null,
+        "stars": null,
+        "license": null,
+        "last_push": null,
+        "archived": null
+      },
+      "mcp_registry": {
+        "name": "app.linear/linear",
+        "listed": true
+      },
+      "free_tier": "free-plan",
+      "cost": "Linear's docs list no separate charge or plan restriction for the server; Linear has a Free plan and paid per-user plans.",
+      "clients": [
+        "Claude Code",
+        "Claude.ai",
+        "Claude Desktop",
+        "Codex",
+        "Cursor",
+        "VS Code",
+        "Windsurf",
+        "Zed",
+        "Jules",
+        "v0 by Vercel"
+      ],
+      "tools": [],
+      "measurement": {
+        "date": "2026-11-23",
+        "status": "needs_key",
+        "needs": null,
+        "tool_count": null,
+        "tool_list_tokens": null,
+        "call": null
+      },
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-04T00:05:00+02:00"
+    },
+    {
+      "id": "itm_dvs3ckigbr",
+      "slug": "meistertask",
+      "name": "MeisterTask",
+      "url": "https://cookiesforai.app/mcp/meistertask",
+      "summary": "The MeisterTask MCP server, in public beta, lets Claude work with the projects, tasks, Notes and mind maps in a Meister account, such as creating projects from a brief, updating task statuses and drafting Notes.",
+      "category": "productivity",
+      "publisher": {
+        "name": "Meister",
+        "url": "https://www.meistertask.com",
+        "official": true
+      },
+      "links": {
+        "repo": null,
+        "remote": "https://mcp.meistertask.com/mcp",
+        "docs": "https://support.meistertask.com/hc/en-us/articles/35486711538322-MeisterTask-MCP-Server",
+        "pricing": "https://accounts.meister.co/payments/mt/pricing?locale=en"
+      },
+      "github": {
+        "repo": null,
+        "stars": null,
+        "license": null,
+        "last_push": null,
+        "archived": null
+      },
+      "mcp_registry": {
+        "name": "com.meistertask/mcp",
+        "listed": true
+      },
+      "free_tier": "free-plan",
+      "cost": "MeisterTask's pricing page lists the MCP beta in its Free plan. Usage limits, billing and model access are handled by Claude, not by your Meister AI prompt allowance.",
+      "clients": [
+        "Claude.ai",
+        "Claude Code"
+      ],
+      "tools": [],
+      "measurement": {
+        "date": "2026-11-23",
+        "status": "needs_key",
+        "needs": null,
+        "tool_count": null,
+        "tool_list_tokens": null,
+        "call": null
+      },
+      "checked": "2026-11-25",
+      "changed_at": "2026-11-21T12:00:00+01:00"
+    },
+    {
+      "id": "itm_63s9mbsnci",
+      "slug": "microsoft-learn",
+      "name": "Microsoft Learn",
+      "url": "https://cookiesforai.app/mcp/microsoft-learn",
+      "summary": "The Microsoft Learn MCP server gives AI agents search and full-page reading over Microsoft's official documentation, plus official code samples for Azure, .NET and other Microsoft products, free and keyless.",
+      "category": "docs-and-code-context",
+      "publisher": {
+        "name": "Microsoft",
+        "url": "https://learn.microsoft.com",
+        "official": true
+      },
+      "links": {
+        "repo": "https://github.com/MicrosoftDocs/mcp",
+        "remote": "https://learn.microsoft.com/api/mcp",
+        "docs": null,
+        "pricing": null
+      },
+      "github": {
+        "repo": "MicrosoftDocs/mcp",
+        "stars": 2006,
+        "license": "CC-BY-4.0",
+        "last_push": "2026-11-13",
+        "archived": false
+      },
+      "mcp_registry": {
+        "name": "com.microsoft/microsoft-learn-mcp",
+        "listed": true
+      },
+      "free_tier": "free",
+      "cost": "Free; Microsoft runs the server with no API key, login or sign-up.",
+      "clients": [
+        "VS Code",
+        "Visual Studio",
+        "GitHub Copilot CLI",
+        "GitHub Copilot coding agent",
+        "Claude Code",
+        "Claude Desktop",
+        "Codex",
+        "ChatGPT",
+        "Cursor",
+        "Windsurf",
+        "Gemini CLI",
+        "Qwen Code",
+        "Cline",
+        "Roo Code",
+        "Kiro"
+      ],
+      "tools": [
+        "microsoft_docs_search",
+        "microsoft_docs_fetch",
+        "microsoft_code_sample_search"
+      ],
+      "measurement": {
+        "date": "2026-11-23",
+        "status": "alive",
+        "needs": null,
+        "tool_count": 3,
+        "tool_list_tokens": 726,
+        "call": {
+          "tool": "microsoft_docs_search",
+          "tokens": 5541
+        }
+      },
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-04T17:40:00+02:00"
+    },
+    {
+      "id": "itm_b8benk3gep",
+      "slug": "mindmeister",
+      "name": "MindMeister",
+      "url": "https://cookiesforai.app/mcp/mindmeister",
+      "summary": "The MindMeister MCP server, in public beta, lets AI clients such as Claude create, expand, restructure, summarize and search the mind maps in a MindMeister account, within that account's permissions.",
+      "category": "productivity",
+      "publisher": {
+        "name": "Meister",
+        "url": "https://www.mindmeister.com",
+        "official": true
+      },
+      "links": {
+        "repo": null,
+        "remote": "https://mcp.mindmeister.com/mcp",
+        "docs": "https://support.mindmeister.com/hc/en-us/articles/35527359488018-Connect-MindMeister-to-Claude-via-the-MindMeister-MCP-server",
+        "pricing": "https://accounts.meister.co/pricing/mindmeister?months=12"
+      },
+      "github": {
+        "repo": null,
+        "stars": null,
+        "license": null,
+        "last_push": null,
+        "archived": null
+      },
+      "mcp_registry": {
+        "name": "com.mindmeister/mcp",
+        "listed": true
+      },
+      "free_tier": "free-plan",
+      "cost": "MindMeister's pricing page lists the MCP beta in its Free plan. Usage limits, billing and model access are handled by the AI client, not by your Meister AI prompt allowance.",
+      "clients": [
+        "Claude.ai",
+        "Claude Code"
+      ],
+      "tools": [],
+      "measurement": {
+        "date": "2026-11-23",
+        "status": "needs_key",
+        "needs": null,
+        "tool_count": null,
+        "tool_list_tokens": null,
+        "call": null
+      },
+      "checked": "2026-11-25",
+      "changed_at": "2026-11-21T12:00:00+01:00"
+    },
+    {
+      "id": "itm_j7ww9wxzya",
+      "slug": "mongodb",
+      "name": "MongoDB",
+      "url": "https://cookiesforai.app/mcp/mongodb",
+      "summary": "The MongoDB MCP server gives AI agents access to MongoDB databases and MongoDB Atlas: run find and aggregate queries, inspect schemas and indexes, and create or manage Atlas clusters and users.",
+      "category": "databases",
+      "publisher": {
+        "name": "MongoDB",
+        "url": "https://www.mongodb.com",
+        "official": true
+      },
+      "links": {
+        "repo": "https://github.com/mongodb-js/mongodb-mcp-server",
+        "remote": null,
+        "docs": null,
+        "pricing": "https://www.mongodb.com/pricing"
+      },
+      "github": {
+        "repo": "mongodb-js/mongodb-mcp-server",
+        "stars": 1165,
+        "license": "Apache-2.0",
+        "last_push": "2026-11-25",
+        "archived": false
+      },
+      "mcp_registry": {
+        "name": "io.github.mongodb-js/mongodb-mcp-server",
+        "listed": true
+      },
+      "free_tier": "free-plan",
+      "cost": "Free and open source under Apache-2.0; database use is billed by MongoDB Atlas, which has a free cluster tier, or free on your own servers.",
+      "clients": [
+        "Claude Code",
+        "Claude Desktop",
+        "Claude.ai",
+        "Codex",
+        "Cursor",
+        "VS Code",
+        "GitHub Copilot CLI",
+        "Gemini CLI",
+        "Grok Build",
+        "Devin"
+      ],
+      "tools": [
+        "find",
+        "aggregate",
+        "count",
+        "collection-schema",
+        "collection-indexes",
+        "explain",
+        "insert-many",
+        "update-many",
+        "create-index",
+        "atlas-list-clusters",
+        "atlas-create-free-cluster",
+        "atlas-get-performance-advisor"
+      ],
+      "measurement": {
+        "date": "2026-11-23",
+        "status": "not_run",
+        "needs": "A MongoDB connection string, or Atlas service account credentials for Atlas tools",
+        "tool_count": null,
+        "tool_list_tokens": null,
+        "call": null
+      },
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-03T10:04:47+02:00"
+    },
+    {
+      "id": "itm_wim5v9yr4q",
+      "slug": "n8n",
+      "name": "n8n",
+      "url": "https://cookiesforai.app/mcp/n8n",
+      "summary": "The n8n MCP server gives AI agents access to one n8n instance: they can search, inspect, run, test, build and edit workflows, and work with data tables, using OAuth or a personal access token.",
+      "category": "productivity",
+      "publisher": {
+        "name": "n8n",
+        "url": "https://n8n.io",
+        "official": true
+      },
+      "links": {
+        "repo": "https://github.com/n8n-io/n8n",
+        "remote": null,
+        "docs": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server",
+        "pricing": "https://n8n.io/pricing/"
+      },
+      "github": {
+        "repo": "n8n-io/n8n",
+        "stars": 212088,
+        "license": "Sustainable Use License",
+        "last_push": "2026-11-25",
+        "archived": false
+      },
+      "mcp_registry": {
+        "name": null,
+        "listed": null
+      },
+      "free_tier": "free-plan",
+      "cost": "Part of n8n itself. n8n says its self-hosted Community edition is free, under the Sustainable Use License; hosted n8n Cloud plans have a free trial and are billed by n8n.",
+      "clients": [
+        "Claude Code",
+        "Codex",
+        "Gemini CLI",
+        "Claude.ai",
+        "ChatGPT",
+        "Mistral Vibe",
+        "Cursor",
+        "VS Code",
+        "Windsurf",
+        "Claude Desktop",
+        "Lovable",
+        "Google ADK"
+      ],
+      "tools": [
+        "search_workflows",
+        "get_workflow_details",
+        "execute_workflow",
+        "test_workflow",
+        "publish_workflow",
+        "get_workflow_execution",
+        "search_workflow_executions",
+        "search_nodes",
+        "validate_workflow",
+        "create_workflow_from_code",
+        "update_workflow",
+        "search_data_tables"
+      ],
+      "measurement": {
+        "date": "2026-11-23",
+        "status": "not_run",
+        "needs": "Your own n8n instance with instance-level MCP enabled",
+        "tool_count": null,
+        "tool_list_tokens": null,
+        "call": null
+      },
+      "checked": "2026-11-25",
+      "changed_at": "2026-11-21T12:00:00+01:00"
+    },
+    {
+      "id": "itm_y3xi8qgesa",
+      "slug": "neon",
+      "name": "Neon",
+      "url": "https://cookiesforai.app/mcp/neon",
+      "summary": "The Neon MCP server gives AI agents control of Neon serverless Postgres: create projects and branches, run SQL, inspect schemas, find slow queries and run migrations on a branch before applying them.",
+      "category": "databases",
+      "publisher": {
+        "name": "Neon (Databricks)",
+        "url": "https://neon.com",
+        "official": true
+      },
+      "links": {
+        "repo": "https://github.com/neondatabase/mcp-server-neon",
+        "remote": "https://mcp.neon.tech/mcp",
+        "docs": null,
+        "pricing": "https://neon.com/pricing"
+      },
+      "github": {
+        "repo": "neondatabase/mcp-server-neon",
+        "stars": 651,
+        "license": "MIT",
+        "last_push": "2026-10-14",
+        "archived": false
+      },
+      "mcp_registry": {
+        "name": "com.neon/mcp",
+        "listed": true
+      },
+      "free_tier": "free-plan",
+      "cost": "Free and open source under MIT; you pay only for Neon usage, and Neon has a Free plan and a pay-as-you-go plan.",
+      "clients": [
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "VS Code",
+        "Kiro"
+      ],
+      "tools": [
+        "list_projects",
+        "create_project",
+        "create_branch",
+        "describe_branch",
+        "run_sql",
+        "run_sql_transaction",
+        "get_database_tables",
+        "describe_table_schema",
+        "list_slow_queries",
+        "explain_sql_statement",
+        "prepare_database_migration",
+        "prepare_query_tuning"
+      ],
+      "measurement": {
+        "date": "2026-11-23",
+        "status": "needs_key",
+        "needs": null,
+        "tool_count": null,
+        "tool_list_tokens": null,
+        "call": null
+      },
+      "checked": "2026-10-15",
+      "changed_at": "2026-10-14T19:10:00+02:00"
+    },
+    {
+      "id": "itm_p58292dvbk",
+      "slug": "notion",
+      "name": "Notion",
+      "url": "https://cookiesforai.app/mcp/notion",
+      "summary": "The Notion MCP server gives AI agents access to your Notion workspace through Notion's hosted server: search pages and databases, read them as Markdown, and create or update pages, databases and views.",
+      "category": "productivity",
+      "publisher": {
+        "name": "Notion",
+        "url": "https://developers.notion.com",
+        "official": true
+      },
+      "links": {
+        "repo": null,
+        "remote": "https://mcp.notion.com/mcp",
+        "docs": "https://developers.notion.com/guides/mcp/get-started-with-mcp",
+        "pricing": "https://www.notion.com/pricing"
+      },
+      "github": {
+        "repo": null,
+        "stars": null,
+        "license": null,
+        "last_push": null,
+        "archived": null
+      },
+      "mcp_registry": {
+        "name": "com.notion/mcp",
+        "listed": true
+      },
+      "free_tier": "free-plan",
+      "cost": "No separate charge, and Notion lists the MCP tools on all plans; searching connected apps through AI search needs Notion AI. The older local server is free under MIT.",
+      "clients": [
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "VS Code",
+        "Google Antigravity",
+        "Devin",
+        "Hermes",
+        "Pi",
+        "fx",
+        "Claude.ai",
+        "Claude Desktop",
+        "ChatGPT"
+      ],
+      "tools": [
+        "notion-search",
+        "notion-ai-search",
+        "notion-fetch",
+        "notion-create-pages",
+        "notion-update-page",
+        "notion-move-pages",
+        "notion-duplicate-page",
+        "notion-create-database",
+        "notion-update-data-source",
+        "notion-create-view",
+        "notion-create-file-upload",
+        "notion-get-tool-access"
+      ],
+      "measurement": {
+        "date": "2026-11-23",
+        "status": "needs_key",
+        "needs": null,
+        "tool_count": null,
+        "tool_list_tokens": null,
+        "call": null
+      },
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-04T17:40:00+02:00"
+    },
+    {
+      "id": "itm_wrabyp7yxx",
+      "slug": "obsidian",
+      "name": "Obsidian",
+      "url": "https://cookiesforai.app/mcp/obsidian",
+      "summary": "The Obsidian MCP server gives AI agents access to your Obsidian vault through the Local REST API plugin: list and read notes, search across files, append or patch content and delete files.",
+      "category": "productivity",
+      "publisher": {
+        "name": "Markus Pfundstein",
+        "url": "https://github.com/MarkusPfundstein",
+        "official": false
+      },
+      "links": {
+        "repo": "https://github.com/MarkusPfundstein/mcp-obsidian",
+        "remote": null,
+        "docs": null,
+        "pricing": null
+      },
+      "github": {
+        "repo": "MarkusPfundstein/mcp-obsidian",
+        "stars": 4552,
+        "license": "MIT",
+        "last_push": "2026-08-31",
+        "archived": false
+      },
+      "mcp_registry": {
+        "name": null,
+        "listed": null
+      },
+      "free_tier": "free",
+      "cost": "Free and open source under MIT; it needs the Obsidian app and the free Local REST API plugin, with nothing to pay.",
+      "clients": [
+        "Claude Desktop"
+      ],
+      "tools": [
+        "list_files_in_vault",
+        "list_files_in_dir",
+        "get_file_contents",
+        "search",
+        "patch_content",
+        "append_content",
+        "delete_file"
+      ],
+      "measurement": {
+        "date": "2026-11-23",
+        "status": "not_run",
+        "needs": "Obsidian with the Local REST API community plugin installed and enabled, and its API key",
+        "tool_count": null,
+        "tool_list_tokens": null,
+        "call": null
+      },
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-04T17:40:00+02:00"
+    },
+    {
+      "id": "itm_9t4i4nnehu",
+      "slug": "perplexity",
+      "name": "Perplexity",
+      "url": "https://cookiesforai.app/mcp/perplexity",
+      "summary": "The Perplexity MCP server gives AI agents Perplexity's web search, quick answers with citations, step-by-step reasoning and long research runs, all billed to a Perplexity API account.",
+      "category": "web-search-and-scraping",
+      "publisher": {
+        "name": "Perplexity",
+        "url": "https://www.perplexity.ai",
+        "official": true
+      },
+      "links": {
+        "repo": "https://github.com/perplexityai/modelcontextprotocol",
+        "remote": "https://api.perplexity.ai/mcp",
+        "docs": null,
+        "pricing": "https://docs.perplexity.ai/docs/getting-started/pricing"
+      },
+      "github": {
+        "repo": "perplexityai/modelcontextprotocol",
+        "stars": 2620,
+        "license": "MIT",
+        "last_push": "2026-10-21",
+        "archived": false
+      },
+      "mcp_registry": {
+        "name": "ai.perplexity/mcp-server",
+        "listed": true
+      },
+      "free_tier": "paid",
+      "cost": "The server is free and open source under MIT, but every call is billed to your Perplexity API account, which has no free tier.",
+      "clients": [
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "VS Code",
+        "Claude Desktop",
+        "Claude.ai",
+        "Google Antigravity",
+        "Kiro",
+        "Windsurf"
+      ],
+      "tools": [
+        "perplexity_search",
+        "perplexity_ask",
+        "perplexity_reason",
+        "perplexity_research"
+      ],
+      "measurement": {
+        "date": "2026-11-23",
+        "status": "needs_key",
+        "needs": null,
+        "tool_count": null,
+        "tool_list_tokens": null,
+        "call": null
+      },
+      "checked": "2026-11-10",
+      "changed_at": "2026-10-03T10:04:47+02:00"
+    },
+    {
+      "id": "itm_x6uw2j7cmw",
+      "slug": "pitch",
+      "name": "Pitch",
+      "url": "https://cookiesforai.app/mcp/pitch",
+      "summary": "The Pitch MCP server lets AI agents find and read decks, create and edit slides, manage share links and read engagement analytics in a Pitch workspace, using the signed-in user's own access.",
+      "category": "productivity",
+      "publisher": {
+        "name": "Pitch",
+        "url": "https://pitch.com",
+        "official": true
+      },
+      "links": {
+        "repo": null,
+        "remote": "https://mcp.pitch.com/mcp",
+        "docs": "https://help.pitch.com/en/articles/16849368-an-overview-of-pitch-s-mcp",
+        "pricing": "https://pitch.com/pricing"
+      },
+      "github": {
+        "repo": null,
+        "stars": null,
+        "license": null,
+        "last_push": null,
+        "archived": null
+      },
+      "mcp_registry": {
+        "name": null,
+        "listed": null
+      },
+      "free_tier": "free-plan",
+      "cost": "Every Pitch workspace can connect the MCP server, and its work uses your AI tool's usage, not Pitch AI credits. Pitch has a free plan and paid plans; some features, such as variables and advanced link options, need a paid plan.",
+      "clients": [
+        "Claude",
+        "Claude Code",
+        "ChatGPT",
+        "Codex",
+        "Microsoft Copilot",
+        "Perplexity",
+        "Cursor",
+        "VS Code",
+        "Notion",
+        "Raycast"
+      ],
+      "tools": [],
+      "measurement": {
+        "date": "2026-11-23",
+        "status": "needs_key",
+        "needs": null,
+        "tool_count": null,
+        "tool_list_tokens": null,
+        "call": null
+      },
+      "checked": "2026-11-25",
+      "changed_at": "2026-11-21T12:00:00+01:00"
+    },
+    {
+      "id": "itm_r9c9mkpkxn",
+      "slug": "playwright",
+      "name": "Playwright",
+      "url": "https://cookiesforai.app/mcp/playwright",
+      "summary": "The Playwright MCP server gives AI agents a real browser driven by Microsoft's Playwright: navigate, click, type and fill forms using the page's accessibility tree instead of screenshots.",
+      "category": "browser-automation",
+      "publisher": {
+        "name": "Microsoft",
+        "url": "https://playwright.dev",
+        "official": true
+      },
+      "links": {
+        "repo": "https://github.com/microsoft/playwright-mcp",
+        "remote": null,
+        "docs": null,
+        "pricing": null
+      },
+      "github": {
+        "repo": "microsoft/playwright-mcp",
+        "stars": 40125,
+        "license": "Apache-2.0",
+        "last_push": "2026-11-18",
+        "archived": false
+      },
+      "mcp_registry": {
+        "name": "io.github.microsoft/playwright-mcp",
+        "listed": true
+      },
+      "free_tier": "free",
+      "cost": "Free and open source under Apache-2.0; it runs a browser on your own machine, with no account, key or usage bill.",
+      "clients": [
+        "Claude Code",
+        "Claude Desktop",
+        "Codex",
+        "GitHub Copilot CLI",
+        "VS Code",
+        "Cursor",
+        "Windsurf",
+        "Cline",
+        "Gemini CLI",
+        "Goose",
+        "Grok",
+        "Junie",
+        "Kiro",
+        "LM Studio",
+        "opencode",
+        "Amp",
+        "Factory",
+        "Qodo Gen",
+        "Warp",
+        "Google Antigravity"
+      ],
+      "tools": [
+        "browser_navigate",
+        "browser_snapshot",
+        "browser_click",
+        "browser_type",
+        "browser_fill_form",
+        "browser_select_option",
+        "browser_press_key",
+        "browser_wait_for",
+        "browser_take_screenshot",
+        "browser_evaluate",
+        "browser_console_messages",
+        "browser_tabs"
+      ],
+      "measurement": {
+        "date": "2026-11-23",
+        "status": "alive",
+        "needs": null,
+        "tool_count": 25,
+        "tool_list_tokens": 3919,
+        "call": {
+          "tool": "browser_navigate",
+          "tokens": 85
+        }
+      },
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-04T17:40:00+02:00"
+    },
+    {
+      "id": "itm_8sesivmbff",
+      "slug": "pleo",
+      "name": "Pleo",
+      "url": "https://cookiesforai.app/mcp/pleo",
+      "summary": "The Pleo MCP server gives AI agents access to a company's Pleo expense data, so they can find incomplete expenses, add categories, tags, notes and receipts, and prepare expenses for export.",
+      "category": "productivity",
+      "publisher": {
+        "name": "Pleo",
+        "url": "https://www.pleo.io",
+        "official": true
+      },
+      "links": {
+        "repo": null,
+        "remote": "https://mcp.pleo.io/mcp",
+        "docs": "https://developers.pleo.io/docs/current/pleo-mcp/get-started/pleo-mcp-overview",
+        "pricing": "https://www.pleo.io/en/pricing"
+      },
+      "github": {
+        "repo": null,
+        "stars": null,
+        "license": null,
+        "last_push": null,
+        "archived": null
+      },
+      "mcp_registry": {
+        "name": null,
+        "listed": null
+      },
+      "free_tier": "trial",
+      "cost": "Pleo says the MCP server is included with eligible Pleo plans at no extra charge. Pleo offers a free trial, and its pricing page lists MCP under the top plan only. Your AI client bills its own usage.",
+      "clients": [
+        "Claude",
+        "Codex",
+        "ChatGPT",
+        "Microsoft Copilot"
+      ],
+      "tools": [],
+      "measurement": {
+        "date": "2026-11-23",
+        "status": "needs_key",
+        "needs": null,
+        "tool_count": null,
+        "tool_list_tokens": null,
+        "call": null
+      },
+      "checked": "2026-11-25",
+      "changed_at": "2026-11-21T12:00:00+01:00"
+    },
+    {
+      "id": "itm_zhj8j2q24r",
+      "slug": "postgres-mcp-pro",
+      "name": "Postgres MCP Pro",
+      "url": "https://cookiesforai.app/mcp/postgres-mcp-pro",
+      "summary": "Postgres MCP Pro is an open-source MCP server that gives AI agents access to a PostgreSQL database, with schema browsing, safe SQL execution, EXPLAIN plans, index recommendations and database health checks.",
+      "category": "databases",
+      "publisher": {
+        "name": "Crystal DBA",
+        "url": "https://github.com/crystaldba",
+        "official": false
+      },
+      "links": {
+        "repo": "https://github.com/crystaldba/postgres-mcp",
+        "remote": null,
+        "docs": null,
+        "pricing": null
+      },
+      "github": {
+        "repo": "crystaldba/postgres-mcp",
+        "stars": 3497,
+        "license": "MIT",
+        "last_push": "2026-08-17",
+        "archived": false
+      },
+      "mcp_registry": {
+        "name": null,
+        "listed": null
+      },
+      "free_tier": "free",
+      "cost": "Free and open source under MIT, with no paid tier; it runs on your machine against your own PostgreSQL database.",
+      "clients": [
+        "Claude Desktop",
+        "Cursor",
+        "Windsurf",
+        "Cline",
+        "Goose",
+        "Qodo Gen"
+      ],
+      "tools": [
+        "list_schemas",
+        "list_objects",
+        "get_object_details",
+        "execute_sql",
+        "explain_query",
+        "get_top_queries",
+        "analyze_workload_indexes",
+        "analyze_query_indexes",
+        "analyze_db_health"
+      ],
+      "measurement": {
+        "date": "2026-11-23",
+        "status": "not_run",
+        "needs": "A PostgreSQL connection URI",
+        "tool_count": null,
+        "tool_list_tokens": null,
+        "call": null
+      },
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-04T19:00:00+02:00"
+    },
+    {
+      "id": "itm_b4rhnaphrm",
+      "slug": "qdrant",
+      "name": "Qdrant",
+      "url": "https://cookiesforai.app/mcp/qdrant",
+      "summary": "The Qdrant MCP server gives AI agents semantic memory in a Qdrant collection, with tools to store information and retrieve relevant entries through natural-language queries.",
+      "category": "databases",
+      "publisher": {
+        "name": "Qdrant",
+        "url": "https://qdrant.tech",
+        "official": true
+      },
+      "links": {
+        "repo": "https://github.com/qdrant/mcp-server-qdrant",
+        "remote": null,
+        "docs": "https://qdrant.tech/documentation/qdrant-mcp/oss/",
+        "pricing": "https://qdrant.tech/pricing/"
+      },
+      "github": {
+        "repo": "qdrant/mcp-server-qdrant",
+        "stars": 1577,
+        "license": "Apache-2.0",
+        "last_push": "2026-11-24",
+        "archived": false
+      },
+      "mcp_registry": {
+        "name": null,
+        "listed": null
+      },
+      "free_tier": "free",
+      "cost": "Free and open source under Apache-2.0; Qdrant Cloud is optional and has free and paid tiers.",
+      "clients": [
+        "Claude Code",
+        "Claude Desktop",
+        "Codex",
+        "GitHub Copilot CLI",
+        "Cursor",
+        "VS Code",
+        "Windsurf"
+      ],
+      "tools": [
+        "qdrant-store",
+        "qdrant-find"
+      ],
+      "measurement": {
+        "date": "2026-11-23",
+        "status": "not_run",
+        "needs": "A Qdrant instance (Qdrant Cloud, local server or a local database file)",
+        "tool_count": null,
+        "tool_list_tokens": null,
+        "call": null
+      },
+      "checked": "2026-11-25",
+      "changed_at": "2026-11-21T12:00:00+01:00"
+    },
+    {
+      "id": "itm_y6awa8ngqm",
+      "slug": "redis",
+      "name": "Redis",
+      "url": "https://cookiesforai.app/mcp/redis",
+      "summary": "The Redis MCP server gives AI agents natural-language access to a Redis database: strings, hashes, lists, sets, sorted sets, streams, JSON documents, pub/sub and vector search indexes.",
+      "category": "databases",
+      "publisher": {
+        "name": "Redis",
+        "url": "https://redis.io",
+        "official": true
+      },
+      "links": {
+        "repo": "https://github.com/redis/mcp-redis",
+        "remote": null,
+        "docs": null,
+        "pricing": "https://redis.io/pricing/"
+      },
+      "github": {
+        "repo": "redis/mcp-redis",
+        "stars": 644,
+        "license": "MIT",
+        "last_push": "2026-11-25",
+        "archived": false
+      },
+      "mcp_registry": {
+        "name": "io.github.redis/mcp-redis",
+        "listed": true
+      },
+      "free_tier": "free-plan",
+      "cost": "Free and open source under MIT and works with any Redis you run; Redis Cloud, the hosted option, has a free database and paid plans.",
+      "clients": [
+        "Claude Desktop",
+        "VS Code with GitHub Copilot",
+        "Augment",
+        "OpenAI Agents SDK"
+      ],
+      "tools": [],
+      "measurement": {
+        "date": "2026-11-23",
+        "status": "not_run",
+        "needs": "A Redis server or Redis Cloud database URL",
+        "tool_count": null,
+        "tool_list_tokens": null,
+        "call": null
+      },
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-03T10:04:47+02:00"
+    },
+    {
+      "id": "itm_88yv2cz2ax",
+      "slug": "sentry",
+      "name": "Sentry",
+      "url": "https://cookiesforai.app/mcp/sentry",
+      "summary": "The Sentry MCP server gives AI coding agents access to your Sentry account: search errors and events, read issue details and stack traces, look at performance data and triage issues while fixing code.",
+      "category": "cloud-and-devops",
+      "publisher": {
+        "name": "Sentry",
+        "url": "https://sentry.io",
+        "official": true
+      },
+      "links": {
+        "repo": "https://github.com/getsentry/toolkit",
+        "remote": "https://mcp.sentry.dev/mcp",
+        "docs": null,
+        "pricing": "https://sentry.io/pricing/"
+      },
+      "github": {
+        "repo": "getsentry/toolkit",
+        "stars": 976,
+        "license": "FSL-1.1-Apache-2.0",
+        "last_push": "2026-11-25",
+        "archived": false
+      },
+      "mcp_registry": {
+        "name": "io.github.getsentry/sentry-mcp",
+        "listed": true
+      },
+      "free_tier": "free-plan",
+      "cost": "No extra charge: Sentry lists MCP access on its free Developer plan; paid plans add volume and users, and Seer, Sentry's AI debugger, costs extra.",
+      "clients": [
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "VS Code"
+      ],
+      "tools": [
+        "search_issues",
+        "search_events",
+        "get_issue_details",
+        "get_event_stacktrace",
+        "get_trace_details",
+        "update_issue",
+        "add_issue_note",
+        "analyze_issue_with_seer",
+        "find_projects",
+        "find_releases",
+        "search_docs",
+        "create_project"
+      ],
+      "measurement": {
+        "date": "2026-11-23",
+        "status": "needs_key",
+        "needs": null,
+        "tool_count": null,
+        "tool_list_tokens": null,
+        "call": null
+      },
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-14T19:10:00+02:00"
+    },
+    {
+      "id": "itm_qsuygzntf4",
+      "slug": "slack",
+      "name": "Slack",
+      "url": "https://cookiesforai.app/mcp/slack",
+      "summary": "The Slack MCP server gives AI agents access to a Slack workspace through Slack's hosted endpoint: search messages and files, read channels and threads, send messages, and edit canvases and lists.",
+      "category": "productivity",
+      "publisher": {
+        "name": "Slack",
+        "url": "https://slack.com",
+        "official": true
+      },
+      "links": {
+        "repo": null,
+        "remote": "https://mcp.slack.com/mcp",
+        "docs": "https://docs.slack.dev/ai/slack-mcp-server/",
+        "pricing": "https://slack.com/pricing"
+      },
+      "github": {
+        "repo": null,
+        "stars": null,
+        "license": null,
+        "last_push": null,
+        "archived": null
+      },
+      "mcp_registry": {
+        "name": null,
+        "listed": null
+      },
+      "free_tier": "free-plan",
+      "cost": "Slack's MCP docs list no separate charge and name no plan limits; your Slack plan is billed as usual, and workspace admins approve access.",
+      "clients": [
+        "Claude.ai",
+        "Claude Code",
+        "Cursor",
+        "Perplexity"
+      ],
+      "tools": [],
+      "measurement": {
+        "date": "2026-11-23",
+        "status": "needs_key",
+        "needs": null,
+        "tool_count": null,
+        "tool_list_tokens": null,
+        "call": null
+      },
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-04T17:40:00+02:00"
+    },
+    {
+      "id": "itm_j3xjrxc7gy",
+      "slug": "stripe",
+      "name": "Stripe",
+      "url": "https://cookiesforai.app/mcp/stripe",
+      "summary": "The Stripe MCP server gives AI agents access to a Stripe account through Stripe's hosted endpoint: read and write most of the Stripe API, search the docs and plan a Stripe integration.",
+      "category": "payments",
+      "publisher": {
+        "name": "Stripe",
+        "url": "https://stripe.com",
+        "official": true
+      },
+      "links": {
+        "repo": "https://github.com/stripe/ai",
+        "remote": "https://mcp.stripe.com",
+        "docs": null,
+        "pricing": "https://stripe.com/pricing"
+      },
+      "github": {
+        "repo": "stripe/ai",
+        "stars": 2091,
+        "license": "MIT",
+        "last_push": "2026-11-25",
+        "archived": false
+      },
+      "mcp_registry": {
+        "name": "com.stripe/mcp",
+        "listed": true
+      },
+      "free_tier": "free-plan",
+      "cost": "No separate charge for the server; payments, invoices and refunds the agent creates are billed at your normal Stripe fees, and analytics queries need Stripe Sigma.",
+      "clients": [
+        "Claude Code",
+        "Claude Desktop",
+        "Claude.ai",
+        "Codex",
+        "ChatGPT",
+        "Cursor",
+        "VS Code",
+        "Grok Build"
+      ],
+      "tools": [
+        "stripe_api_search",
+        "stripe_api_details",
+        "stripe_api_read",
+        "stripe_api_write",
+        "get_stripe_account_info",
+        "stripe_analytics",
+        "get_balance_summary",
+        "search_stripe_documentation",
+        "stripe_implementation_planner",
+        "send_stripe_feedback"
+      ],
+      "measurement": {
+        "date": "2026-11-23",
+        "status": "needs_key",
+        "needs": null,
+        "tool_count": null,
+        "tool_list_tokens": null,
+        "call": null
+      },
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-04T17:40:00+02:00"
+    },
+    {
+      "id": "itm_vp3nezxgqu",
+      "slug": "supabase",
+      "name": "Supabase",
+      "url": "https://cookiesforai.app/mcp/supabase",
+      "summary": "The Supabase MCP server gives AI agents access to your Supabase projects: list tables, run SQL, apply migrations, read logs and advisors, deploy edge functions, manage branches and search Supabase docs.",
+      "category": "databases",
+      "publisher": {
+        "name": "Supabase",
+        "url": "https://supabase.com",
+        "official": true
+      },
+      "links": {
+        "repo": "https://github.com/supabase/mcp",
+        "remote": "https://mcp.supabase.com/mcp",
+        "docs": null,
+        "pricing": "https://supabase.com/pricing"
+      },
+      "github": {
+        "repo": "supabase/mcp",
+        "stars": 3025,
+        "license": "Apache-2.0",
+        "last_push": "2026-11-25",
+        "archived": false
+      },
+      "mcp_registry": {
+        "name": "com.supabase/mcp",
+        "listed": true
+      },
+      "free_tier": "free-plan",
+      "cost": "The server costs nothing extra and is open source under Apache-2.0; it works with any Supabase plan, including the Free plan.",
+      "clients": [
+        "Claude Code",
+        "Claude.ai",
+        "ChatGPT",
+        "Codex",
+        "Cursor",
+        "VS Code",
+        "GitHub Copilot",
+        "Gemini CLI",
+        "Grok",
+        "OpenCode",
+        "Goose",
+        "Google Antigravity",
+        "Kiro",
+        "Devin Desktop",
+        "Kimi Code",
+        "Warp",
+        "Factory",
+        "fx"
+      ],
+      "tools": [
+        "list_projects",
+        "list_tables",
+        "execute_sql",
+        "apply_migration",
+        "list_migrations",
+        "list_extensions",
+        "get_advisors",
+        "generate_typescript_types",
+        "deploy_edge_function",
+        "create_branch",
+        "merge_branch",
+        "search_docs"
+      ],
+      "measurement": {
+        "date": "2026-11-23",
+        "status": "needs_key",
+        "needs": null,
+        "tool_count": null,
+        "tool_list_tokens": null,
+        "call": null
+      },
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-03T10:04:47+02:00"
+    },
+    {
+      "id": "itm_3mjkf5nruz",
+      "slug": "synthflow",
+      "name": "Synthflow",
+      "url": "https://cookiesforai.app/mcp/synthflow",
+      "summary": "The Synthflow MCP server gives AI agents control of a Synthflow workspace: they can manage voice agents, actions, knowledge bases, phone numbers and contacts, review calls, and run simulations, signing in by browser or API key.",
+      "category": "productivity",
+      "publisher": {
+        "name": "Synthflow",
+        "url": "https://synthflow.ai",
+        "official": true
+      },
+      "links": {
+        "repo": null,
+        "remote": "https://mcp.synthflow.ai/mcp",
+        "docs": "https://docs.synthflow.ai/mcp-server",
+        "pricing": "https://synthflow.ai/pricing"
+      },
+      "github": {
+        "repo": null,
+        "stars": null,
+        "license": null,
+        "last_push": null,
+        "archived": null
+      },
+      "mcp_registry": {
+        "name": null,
+        "listed": null
+      },
+      "free_tier": "paid",
+      "cost": "Synthflow hosts the server. Synthflow says it has no free plan or trial and is sold as an annual enterprise agreement; your AI tool's model usage is billed by its provider.",
+      "clients": [
+        "Claude",
+        "Claude Code",
+        "ChatGPT",
+        "Codex",
+        "Cursor"
+      ],
+      "tools": [
+        "list_agents",
+        "get_agent",
+        "create_agent",
+        "update_agent",
+        "publish_agent_draft",
+        "list_calls",
+        "get_call_details",
+        "get_call_analytics",
+        "start_test_call",
+        "list_knowledge_bases",
+        "execute_simulation_suite",
+        "list_phone_numbers"
+      ],
+      "measurement": {
+        "date": "2026-11-23",
+        "status": "needs_key",
+        "needs": null,
+        "tool_count": null,
+        "tool_list_tokens": null,
+        "call": null
+      },
+      "checked": "2026-11-21",
+      "changed_at": "2026-11-21T12:00:00+01:00"
+    },
+    {
+      "id": "itm_nrgxdzyxhh",
+      "slug": "tacto-cost-reference",
+      "name": "Tacto Cost Reference",
+      "url": "https://cookiesforai.app/mcp/tacto-cost-reference",
+      "summary": "The Tacto Cost Reference MCP server is a beta service that lets AI agents check whether a supplier's price increase is justified, using cost structures and public indices for 30 industrial categories.",
+      "category": "productivity",
+      "publisher": {
+        "name": "Tacto",
+        "url": "https://www.tacto.ai",
+        "official": true
+      },
+      "links": {
+        "repo": null,
+        "remote": "https://intelligence.tacto.ai/agents/mcp",
+        "docs": "https://intelligence.tacto.ai/agents/docs",
+        "pricing": null
+      },
+      "github": {
+        "repo": null,
+        "stars": null,
+        "license": null,
+        "last_push": null,
+        "archived": null
+      },
+      "mcp_registry": {
+        "name": null,
+        "listed": null
+      },
+      "free_tier": "free",
+      "cost": "In the beta it needs no account or key, and Tacto's pages and terms name no fee. Each client is limited to a set number of tool calls a day, and Tacto says higher volume can be requested by email.",
+      "clients": [
+        "Claude",
+        "ChatGPT",
+        "Microsoft Copilot",
+        "Cursor",
+        "Claude Code"
+      ],
+      "tools": [
+        "audit_price_change",
+        "get_cost_structure",
+        "track_cost_drivers",
+        "compare_countries",
+        "ask_cost_question"
+      ],
+      "measurement": {
+        "date": "2026-11-23",
+        "status": "alive",
+        "needs": null,
+        "tool_count": 8,
+        "tool_list_tokens": 2694,
+        "call": null
+      },
+      "checked": "2026-11-25",
+      "changed_at": "2026-11-21T12:00:00+01:00"
+    },
+    {
+      "id": "itm_wh87du4uzg",
+      "slug": "tavily",
+      "name": "Tavily",
+      "url": "https://cookiesforai.app/mcp/tavily",
+      "summary": "The Tavily MCP server gives AI agents real-time web search through the Tavily API, plus tools that extract page content, map a site's structure and crawl it.",
+      "category": "web-search-and-scraping",
+      "publisher": {
+        "name": "Tavily",
+        "url": "https://www.tavily.com",
+        "official": true
+      },
+      "links": {
+        "repo": "https://github.com/tavily-ai/tavily-mcp",
+        "remote": "https://mcp.tavily.com/mcp",
+        "docs": null,
+        "pricing": "https://www.tavily.com/pricing"
+      },
+      "github": {
+        "repo": "tavily-ai/tavily-mcp",
+        "stars": 2501,
+        "license": "MIT",
+        "last_push": "2026-11-18",
+        "archived": false
+      },
+      "mcp_registry": {
+        "name": "io.github.tavily-ai/tavily-mcp",
+        "listed": true
+      },
+      "free_tier": "free-plan",
+      "cost": "Free and open source under MIT; calls spend Tavily API credits, with a free monthly allowance, then pay as you go or a paid plan.",
+      "clients": [
+        "Claude Code",
+        "Claude Desktop",
+        "Cursor",
+        "Cline"
+      ],
+      "tools": [
+        "tavily_search",
+        "tavily_extract",
+        "tavily_map",
+        "tavily_crawl",
+        "tavily_research"
+      ],
+      "measurement": {
+        "date": "2026-11-23",
+        "status": "needs_key",
+        "needs": null,
+        "tool_count": null,
+        "tool_list_tokens": null,
+        "call": null
+      },
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-03T10:04:47+02:00"
+    },
+    {
+      "id": "itm_vsaga79rxa",
+      "slug": "teamtailor",
+      "name": "Teamtailor",
+      "url": "https://cookiesforai.app/mcp/teamtailor",
+      "summary": "The Teamtailor MCP server lets AI assistants such as ChatGPT and Claude read and update jobs, candidates, applications, meetings and to-dos in a Teamtailor recruitment account, within the signed-in user's permissions.",
+      "category": "productivity",
+      "publisher": {
+        "name": "Teamtailor",
+        "url": "https://www.teamtailor.com",
+        "official": true
+      },
+      "links": {
+        "repo": null,
+        "remote": "https://mcp.teamtailor.com/mcp",
+        "docs": "https://support.teamtailor.com/en/articles/15842409-connect-an-ai-assistant-to-teamtailor-using-mcp",
+        "pricing": "https://www.teamtailor.com/en/pricing/"
+      },
+      "github": {
+        "repo": null,
+        "stars": null,
+        "license": null,
+        "last_push": null,
+        "archived": null
+      },
+      "mcp_registry": {
+        "name": null,
+        "listed": null
+      },
+      "free_tier": "paid",
+      "cost": "Teamtailor is paid software priced on request, and the MCP server is an add-on feature a Company Admin activates. Your AI assistant bills its own usage.",
+      "clients": [
+        "ChatGPT",
+        "Claude"
+      ],
+      "tools": [
+        "list_jobs",
+        "get_job",
+        "list_candidates",
+        "get_candidate",
+        "list_applications",
+        "list_meetings",
+        "create_candidate",
+        "add_candidate_to_job",
+        "add_candidate_comment",
+        "move_application_to_stage",
+        "create_todo",
+        "add_tag"
+      ],
+      "measurement": {
+        "date": "2026-11-23",
+        "status": "needs_key",
+        "needs": null,
+        "tool_count": null,
+        "tool_list_tokens": null,
+        "call": null
+      },
+      "checked": "2026-11-25",
+      "changed_at": "2026-11-21T12:00:00+01:00"
+    },
+    {
+      "id": "itm_zqngggbygm",
+      "slug": "terraform",
+      "name": "Terraform",
+      "url": "https://cookiesforai.app/mcp/terraform",
+      "summary": "The Terraform MCP server gives AI agents current Terraform Registry data on providers, modules and policies, and with a token manages HCP Terraform and Terraform Enterprise workspaces, runs and plans.",
+      "category": "cloud-and-devops",
+      "publisher": {
+        "name": "HashiCorp",
+        "url": "https://www.hashicorp.com",
+        "official": true
+      },
+      "links": {
+        "repo": "https://github.com/hashicorp/terraform-mcp-server",
+        "remote": null,
+        "docs": null,
+        "pricing": null
+      },
+      "github": {
+        "repo": "hashicorp/terraform-mcp-server",
+        "stars": 1562,
+        "license": "MPL-2.0",
+        "last_push": "2026-11-24",
+        "archived": false
+      },
+      "mcp_registry": {
+        "name": "io.github.hashicorp/terraform-mcp-server",
+        "listed": true
+      },
+      "free_tier": "free",
+      "cost": "Free and open source under MPL-2.0; public registry lookups need no account, and the HCP Terraform and Terraform Enterprise tools need an account HashiCorp prices separately.",
+      "clients": [
+        "VS Code",
+        "Cursor",
+        "Claude Desktop",
+        "Claude Code",
+        "Codex CLI",
+        "Gemini CLI",
+        "Amazon Q Developer",
+        "Kiro CLI",
+        "Bob IDE and Shell"
+      ],
+      "tools": [
+        "search_providers",
+        "get_provider_details",
+        "list_workspaces",
+        "get_plan_details",
+        "get_plan_logs",
+        "get_plan_json_output"
+      ],
+      "measurement": {
+        "date": "2026-11-23",
+        "status": "alive",
+        "needs": null,
+        "tool_count": 9,
+        "tool_list_tokens": 1815,
+        "call": {
+          "tool": "get_latest_provider_version",
+          "tokens": 15
+        }
+      },
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-04T17:40:00+02:00"
+    },
+    {
+      "id": "itm_5hik8w34dq",
+      "slug": "unity",
+      "name": "Unity",
+      "url": "https://cookiesforai.app/mcp/unity",
+      "summary": "The Unity MCP server, MCP for Unity, gives AI agents control of the Unity Editor: create scenes and GameObjects, edit C# scripts, manage assets, run tests, profile and build.",
+      "category": "game-and-3d",
+      "publisher": {
+        "name": "CoplayDev (Aura)",
+        "url": "https://github.com/CoplayDev",
+        "official": false
+      },
+      "links": {
+        "repo": "https://github.com/CoplayDev/unity-mcp",
+        "remote": null,
+        "docs": null,
+        "pricing": null
+      },
+      "github": {
+        "repo": "CoplayDev/unity-mcp",
+        "stars": 16179,
+        "license": "MIT",
+        "last_push": "2026-11-17",
+        "archived": false
+      },
+      "mcp_registry": {
+        "name": null,
+        "listed": null
+      },
+      "free_tier": "free",
+      "cost": "Free and open source under MIT; Unity's editor licensing is separate, and the maintainers' paid Aura assistant is not required.",
+      "clients": [
+        "Claude Desktop",
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "VS Code",
+        "Windsurf",
+        "Cline",
+        "Gemini CLI",
+        "local LLMs"
+      ],
+      "tools": [],
+      "measurement": {
+        "date": "2026-11-23",
+        "status": "not_run",
+        "needs": "Unity 2021.3 LTS to 6.x",
+        "tool_count": null,
+        "tool_list_tokens": null,
+        "call": null
+      },
+      "checked": "2026-11-25",
+      "changed_at": "2026-10-04T17:40:00+02:00"
+    },
+    {
+      "id": "itm_vvnnminffz",
+      "slug": "vercel",
+      "name": "Vercel",
+      "url": "https://cookiesforai.app/mcp/vercel",
+      "summary": "The Vercel MCP server gives AI agents access to your Vercel account through Vercel's hosted endpoint: search the docs, inspect projects and deployments, read runtime logs and errors, and query Web Analytics.",
+      "category": "cloud-and-devops",
+      "publisher": {
+        "name": "Vercel",
+        "url": "https://vercel.com",
+        "official": true
+      },
+      "links": {
+        "repo": null,
+        "remote": "https://mcp.vercel.com",
+        "docs": "https://vercel.com/docs/agent-resources/vercel-mcp",
+        "pricing": "https://vercel.com/pricing"
+      },
+      "github": {
+        "repo": null,
+        "stars": null,
+        "license": null,
+        "last_push": null,
+        "archived": null
+      },
+      "mcp_registry": {
+        "name": "com.vercel/vercel-mcp",
+        "listed": true
+      },
+      "free_tier": "free-plan",
+      "cost": "Vercel's docs list no separate charge for the server, which is in public beta; anything it deploys or buys is billed under your Vercel plan.",
+      "clients": [
+        "Claude Code",
+        "Claude.ai",
+        "Claude Desktop",
+        "ChatGPT",
+        "Codex CLI",
+        "Cursor",
+        "VS Code with Copilot",
+        "Devin",
+        "Raycast",
+        "Goose",
+        "Windsurf",
+        "Gemini Code Assist",
+        "Gemini CLI",
+        "OpenCode",
+        "Pi"
+      ],
+      "tools": [
+        "list_deployments",
+        "get_deployment",
+        "web_fetch_vercel_url",
+        "get_runtime_logs",
+        "get_runtime_errors",
+        "list_projects",
+        "get_project",
+        "list_teams"
+      ],
+      "measurement": {
+        "date": "2026-11-23",
+        "status": "needs_key",
+        "needs": null,
+        "tool_count": null,
+        "tool_list_tokens": null,
+        "call": null
+      },
+      "checked": "2026-11-25",
+      "changed_at": "2026-11-26T19:54:08+01:00"
+    }
+  ]
+}
