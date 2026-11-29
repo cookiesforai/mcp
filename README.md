@@ -20,7 +20,7 @@ Use the hosted endpoint. Nothing to install.
 |---|---|
 | Claude Code | `claude mcp add --transport http cookiesforai https://cookiesforai.app/api/mcp` |
 | Codex CLI | `codex mcp add cookiesforai --url https://cookiesforai.app/api/mcp` |
-| Claude (claude.ai, desktop) | Settings, Connectors, Add custom connector, URL `https://cookiesforai.app/api/mcp` |
+| Claude (claude.ai, desktop) | Paid Claude plan: Settings, Plugins, Browse plugins, custom connector, URL `https://cookiesforai.app/api/mcp` (the screens as seen on 29 November 2026) |
 | Cursor | `~/.cursor/mcp.json`: `{ "mcpServers": { "cookiesforai": { "url": "https://cookiesforai.app/api/mcp" } } }` |
 | VS Code | `.vscode/mcp.json`: `{ "servers": { "cookiesforai": { "type": "http", "url": "https://cookiesforai.app/api/mcp" } } }` |
 
