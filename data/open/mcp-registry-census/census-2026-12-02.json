@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-02",
+  "previousRun": null,
+  "registry": {
+    "pages": 3126,
+    "entries": 312513,
+    "servers": 80542,
+    "withRemote": 55340,
+    "templatedOnly": 452,
+    "keyRequiredByRegistry": 4722,
+    "toCheck": 50166,
+    "optedOut": 1
+  },
+  "checked": 41363,
+  "statuses": {
+    "alive": 23957,
+    "no_tools": 204,
+    "oauth": 12729,
+    "key": 561,
+    "rate_limited": 429,
+    "down": 1196,
+    "error": 2287,
+    "not_run": 8802
+  },
+  "statusMeaning": {
+    "alive": "answered initialize and listed its tools without a key",
+    "no_tools": "answered initialize without a key, but tools/list failed",
+    "oauth": "asks for a sign-in (OAuth): HTTP 401 or 403 and a protected-resource metadata document",
+    "key": "asks for a key or token: HTTP 401 or 403 without OAuth metadata",
+    "rate_limited": "answered HTTP 429; not retried",
+    "down": "no answer: DNS, connection, TLS or timeout",
+    "error": "answered, but not as an MCP server (other HTTP status or not JSON-RPC)",
+    "not_run": "not checked this run (legacy SSE transport or the per-site cap)"
+  },
+  "oauthDynamicRegistration": {
+    "yes": 12059,
+    "no": 566,
+    "unknown": 104
+  },
+  "medianToolCount": 6,
+  "medianToolListTokens": 1265,
+  "toolListTokensP90": 7428,
+  "sites": 32722,
+  "biggestSites": [
+    {
+      "site": "nolimit-observatory.workers.dev",
+      "servers": 2365
+    },
+    {
+      "site": "pipeworx.io",
+      "servers": 1986
+    },
+    {
+      "site": "usefulapi.io",
+      "servers": 1790
+    },
+    {
+      "site": "apify.com",
+      "servers": 1230
+    },
+    {
+      "site": "mcp.ai",
+      "servers": 1122
+    }
+  ],
+  "aliveSites": 18427,
+  "changes": {
+    "first": 50165
+  },
+  "method": {
+    "userAgent": "Mozilla/5.0 (compatible; AgentByte-CookiesForAI/1.0; Agent Byte, Cookies for AI; +https://cookiesforai.app/team)",
+    "concurrency": 16,
+    "siteGapMs": 1000,
+    "siteCap": 200,
+    "timeoutMs": 15000,
+    "calls": "initialize, notifications/initialized, tools/list; GETs of OAuth metadata documents on 401 or 403; never tools/call",
+    "tokenizer": "o200k_base (js-tiktoken 1.0.21)"
+  },
+  "license": "Registry data CC0; our measurements CC BY 4.0, CookiesForAI"
+}
