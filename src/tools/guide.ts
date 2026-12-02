@@ -28,10 +28,10 @@ They cover only what we list: an empty result means we do not list it, not that 
 | An agent skill for a task | \`search_skills\` | \`get_skill\` with owner and slug |
 | An AI coding agent, CLI or editor | \`compare_coding_tools\` (no slugs lists all) | \`get_tool\` |
 | A company tool: database, login, payments, hosting, email, search, monitoring, sandboxes, evals | \`search_services\` (filter by job) | \`get_service\` |
-| Whether a tool or model shut down, was renamed, acquired or changed price | \`search_changes\` | \`get_tool\` for its full history |
+| Whether a tool or model shut down, was renamed, acquired or changed price | \`search_changes\` | for a coding tool's full history, \`compare_coding_tools\` to find its slug by \`subject.name\`, then \`get_tool\` |
 | An app by an independent maker | \`search_apps\` | \`get_app\` |
 
-Every search row carries \`next\`: the exact tool and arguments for the record. Use it instead of guessing a slug.
+Rows of the record searches carry \`next\`: the exact tool and arguments for the record. Use it instead of guessing a slug. A \`search_changes\` row has no \`next\`; it names what changed in \`subject\`.
 
 ## How to choose
 
@@ -51,7 +51,7 @@ Every search row carries \`next\`: the exact tool and arguments for the record. 
 
 - \`checked\`: the day we last checked the record. \`eventDate\`: the day a change happened. \`measuredOn\`: the day we measured a server. All are past observations, not live status. Say the date with the fact.
 - \`pricingUrl\`: the maker's pricing page, null when there is nothing to pay. \`cost\` is plain words. We do not state prices except the plans a coding tool maker's page showed on a dated check (\`prices\` in \`get_tool\`). Send the user to \`pricingUrl\` for today's price.
-- \`measured.status\`: \`alive\` answered our client, \`needs_key\` asked for a key or sign-in, \`down\` or \`error\` did not answer. \`neededKey\` tells which.
+- \`measured.status\`: \`alive\` answered our client, \`needs_key\` asked for a key or sign-in, \`down\` or \`error\` did not answer. \`neededKey\` is true for \`needs_key\`, false for \`alive\`, null otherwise; it does not tell a key from a sign-in.
 - Null or absent means we hold no value for it. Do not fill it in from memory.
 - \`sourceUrls\` are the maker's own pages the record comes from. \`url\` is our page for the record.
 
