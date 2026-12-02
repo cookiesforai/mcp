@@ -1,6 +1,6 @@
 {
   "name": "cookiesforai-mcp",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "private": true,
   "description": "Read-only MCP server with checked facts about agent skills, MCP servers, AI coding tools and apps, with sources and dates.",
   "license": "MIT",

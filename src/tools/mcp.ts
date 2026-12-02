@@ -17,7 +17,7 @@ const sourceUrls = (s: McpServer) => [s.repo ? `https://github.com/${s.repo}` : 
 
 export function searchMcp(cat: Catalog, args: { query: string; limit?: number; official?: boolean; freeTier?: FreeTier }): ToolAnswer {
   const pool = cat.mcp.filter((s) => (args.official === undefined || s.official === args.official) && (!args.freeTier || s.freeTier === args.freeTier));
-  const hits = rank(pool, args.query, (s) => ({ names: [s.name, s.slug, s.registryName ?? ""], strong: [s.category.replace(/-/g, " ")], fields: [s.summary, s.publisher, ...s.useItWhen] }));
+  const hits = rank(pool, args.query, (s) => ({ names: [s.name, s.slug, s.registryName ?? ""], strong: [s.category.replace(/-/g, " ")], fields: [s.title, s.summary, s.publisher, ...s.useItWhen] }));
   const results = hits.slice(0, args.limit ?? SEARCH_LIMIT).map((s) => ({
     slug: s.slug,
     name: s.name,

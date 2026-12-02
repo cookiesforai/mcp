@@ -12,7 +12,7 @@ type ToolResult = ReturnType<typeof runTool>;
 const golden = JSON.parse(readFileSync(new URL("./golden.json", import.meta.url), "utf8")) as Golden;
 
 describe("tool contract", () => {
-  it("registers exactly the ten declared read-only tools", () => {
+  it("registers exactly the twelve declared read-only tools", () => {
     const registered: { name: string; config: { annotations?: unknown } }[] = [];
     const fakeServer = {
       registerTool(name: string, config: { annotations?: unknown }) {
@@ -22,8 +22,8 @@ describe("tool contract", () => {
 
     registerTools(fakeServer as never);
     const declaredNames = TOOL_DEFS.map(({ name }) => name);
-    expect(TOOL_DEFS).toHaveLength(10);
-    expect(new Set(declaredNames).size).toBe(10);
+    expect(TOOL_DEFS).toHaveLength(12);
+    expect(new Set(declaredNames).size).toBe(12);
     expect(registered.map(({ name }) => name)).toEqual(declaredNames);
     // The title sits in annotations too: Claude's connector directory flags a tool without annotations.title.
     for (const [i, { config }] of registered.entries()) expect(config.annotations).toEqual({ title: TOOL_DEFS[i].title, ...READ_ONLY });
@@ -83,6 +83,8 @@ describe("tool contract", () => {
       ["query_mcp_measurements", { slugs: [long] }],
       ["search_apps", { query: long }],
       ["get_app", { slug: long }],
+      ["search_services", { query: long }],
+      ["get_service", { slug: long }],
     ];
     for (const [tool, args] of textCases) {
       const input = TOOL_DEFS.find(({ name }) => name === tool)!.input;
@@ -94,6 +96,7 @@ describe("tool contract", () => {
       ["get_mcp_server", { slug: "slug", detail: "unknown" }],
       ["get_tool", { slug: "slug", detail: "unknown" }],
       ["get_app", { slug: "slug", detail: "unknown" }],
+      ["get_service", { slug: "slug", detail: "unknown" }],
     ];
     for (const [tool, args] of detailCases) {
       const input = TOOL_DEFS.find(({ name }) => name === tool)!.input;
@@ -102,6 +105,10 @@ describe("tool contract", () => {
 
     const changes = TOOL_DEFS.find(({ name }) => name === "search_changes")!;
     expect(changes.input.safeParse({ since: "2026-02-30" }).success).toBe(false);
+    expect(changes.input.safeParse({ since: "2026-2-3" }).success).toBe(false);
+
+    const services = TOOL_DEFS.find(({ name }) => name === "search_services")!;
+    expect(services.input.safeParse({ query: "database", job: "no-such-job" }).success).toBe(false);
   });
 
   it("states the snapshot catalogue counts in its instructions", () => {
@@ -111,6 +118,7 @@ describe("tool contract", () => {
     expect(instructions).toContain(`${catalog.mcp.length} MCP servers`);
     expect(instructions).toContain(`${catalog.tools.length} AI coding tools`);
     expect(instructions).toContain(`${catalog.products.length} apps`);
+    expect(instructions).toContain(`${catalog.services.length} company tools for builders`);
     expect(instructions).toContain(`${catalog.changes.length} dated changes`);
   });
 });

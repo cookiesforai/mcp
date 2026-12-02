@@ -2,6 +2,7 @@ import { z } from "zod";
 import { CHANGE_KINDS, type ChangeKind } from "../site/changes.ts";
 import { FREE_TIERS, isIsoDay, type FreeTier } from "../site/content.ts";
 import { PRODUCT_CATEGORIES, type ProductCategory } from "../site/products.ts";
+import type { ServiceJob } from "../site/services.ts";
 import { SITE_NAME, SITE_URL } from "../site/site.ts";
 import { searchApps, getApp } from "./apps.ts";
 import { loadAll } from "./catalog.ts";
@@ -10,6 +11,7 @@ import type { ToolAnswer } from "./envelope.ts";
 import { getMcpServer, searchMcp } from "./mcp.ts";
 import { MEASUREMENT_SORTS, MEASUREMENT_STATUSES, queryMeasurements } from "./measurements.ts";
 import { OUTPUT } from "./schemas.ts";
+import { SERVICE_JOB_SLUGS, getService, searchServices } from "./services.ts";
 import { getSkill, searchSkills } from "./skills.ts";
 import { compareTools, getTool } from "./tools.ts";
 import { MCP_SERVER_VERSION } from "./version.ts";
@@ -26,7 +28,13 @@ const MAX_TEXT = 200;
 const text = z.string().max(MAX_TEXT);
 const id = z.string().min(1).max(MAX_TEXT);
 const query = z.string().min(2).max(MAX_TEXT);
-const day = z.string().refine(isIsoDay, "must be a real calendar day as YYYY-MM-DD");
+// The regex puts `pattern` and the description into the JSON schema a client reads; refine alone sends neither (the
+// YYYY-MM-DD hint went missing in 1.1.0, restored in 1.2.0). refine still rejects impossible days such as 2026-02-30.
+const day = z
+  .string()
+  .regex(/^\d{4}-\d{2}-\d{2}$/, "a day as YYYY-MM-DD")
+  .refine(isIsoDay, "must be a real calendar day as YYYY-MM-DD")
+  .describe("YYYY-MM-DD");
 const cursor = z.string().max(20).optional();
 const searchLimit = z.number().int().min(1).max(25).optional().describe("default 5, max 25");
 const detail = z.enum(["compact", "full"]).optional().describe("compact (default) or full");
@@ -141,6 +149,22 @@ export const TOOL_DEFS: Def[] = [
     input: z.object({ slug: id, detail }),
     run: (a: { slug: string; detail?: "compact" | "full" }) => getApp(loadAll(), a),
   },
+  {
+    name: "search_services",
+    title: "Search company tools for builders",
+    description:
+      "Find the company tools a builder or coding agent picks for an app (database, login, payments, hosting, email, search, monitoring, sandboxes and more, plus business software with an AI side), e.g. 'payments merchant of record' or 'supabase'. Optional filters: job, freeTier. Returns ranked rows: slug for get_service (see next), maker, job, summary, freeTier, pricingUrl, mcpServer (our MCP record slug or null), page URL, checked date.",
+    input: z.object({ query, limit: searchLimit, job: z.enum(SERVICE_JOB_SLUGS).optional(), freeTier: freeTier.optional() }),
+    run: (a: { query: string; limit?: number; job?: ServiceJob; freeTier?: FreeTier }) => searchServices(loadAll(), a),
+  },
+  {
+    name: "get_service",
+    title: "Get one company tool",
+    description:
+      "Read one company tool after search_services. Input: slug, e.g. stripe. Returns maker, job, license, freeTier, cost in plain words, pricingUrl, strength, limit, chooseIf, how coding agents work with it and the maker's agent links (MCP, skills, CLI, llms.txt), our MCP server record when we list one, and alternatives with their next call. detail 'full' adds what it does, best for, not for and FAQ.",
+    input: z.object({ slug: id.describe("e.g. stripe, supabase"), detail }),
+    run: (a: { slug: string; detail?: "compact" | "full" }) => getService(loadAll(), a),
+  },
 ];
 
 export const TOOL_NAMES = TOOL_DEFS.map((d) => d.name);
@@ -150,15 +174,14 @@ export function serverInstructions() {
   const c = loadAll();
   const apps = c.products.some((p) => p.type === "brand") ? "apps and brands" : "apps";
   return [
-    `${SITE_NAME} is a read-only catalogue of checked facts: ${c.skills.length} agent skills, ${c.mcp.length} MCP servers, ${c.tools.length} AI coding tools, ${c.products.length} ${apps} by independent makers, ${c.changes.length} dated changes to AI tools and models, and our own measurements of MCP servers.`,
+    `${SITE_NAME} is a read-only catalogue of checked facts: ${c.skills.length} agent skills, ${c.mcp.length} MCP servers, ${c.tools.length} AI coding tools, ${c.products.length} ${apps} by independent makers, ${c.services.length} company tools for builders (databases, login, payments, hosting and more), ${c.changes.length} dated changes to AI tools and models, and our own measurements of MCP servers.`,
     "Search first, then pass the identifiers in a row's next to the matching get tool.",
     "All data is dated: checked is the day we last checked a record, eventDate the day a change happened, measuredOn the day we measured a server. Measurements are past observations, not live status.",
     "This is our own catalogue, not the whole web: an empty result means we do not list it.",
   ].join(" ");
 }
 
-// icons and websiteUrl (MCP Implementation fields): without an icon, claude.ai showed the host's logo for our connector
-// (F849, 29 November 2026). The file is app/icon.png, served at /icon.png.
+// icons and websiteUrl (MCP Implementation fields): without an icon, claude.ai showed the host's logo for our connector.
 export const SERVER_INFO = {
   name: SITE_NAME,
   title: SITE_NAME,

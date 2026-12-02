@@ -1,4 +1,5 @@
 import type { LoadedMcpFacts, McpServer, Product, Skill, Source, Tool, TrackedChange } from "../site/types.ts";
+import type { Service } from "../site/services.ts";
 import { snapshot } from "../site/snapshot.ts";
 
 /** Everything the MCP tools read. On the site it comes from the content loaders; here from data/catalog.json, which
@@ -10,6 +11,7 @@ export type Catalog = {
   mcp: McpServer[];
   tools: Tool[];
   products: Product[];
+  services: Service[];
   changes: TrackedChange[];
   facts: LoadedMcpFacts;
 };

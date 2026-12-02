@@ -1,6 +1,7 @@
 import { spawn, type ChildProcessWithoutNullStreams } from "node:child_process";
 import { once } from "node:events";
 import { describe, expect, it } from "vitest";
+import { GUIDE_NAME, GUIDE_SKILL_MD } from "../src/tools/guide.ts";
 import { MCP_SERVER_VERSION } from "../src/tools/version.ts";
 
 type RpcResponse = {
@@ -89,8 +90,11 @@ describe("stdio MCP protocol", () => {
         const listed = await rpc.request("tools/list");
         expect(listed.error).toBeUndefined();
         const tools = listed.result?.tools as unknown[];
-        expect(tools).toHaveLength(10);
-        expect(Buffer.byteLength(JSON.stringify(listed.result))).toBeLessThan(12_000);
+        expect(tools).toHaveLength(12);
+        // The date inputs carry the YYYY-MM-DD pattern a client reads, not only a server-side check.
+        const changes = (tools as { name: string; inputSchema: { properties: Record<string, { pattern?: string }> } }[]).find((t) => t.name === "search_changes");
+        expect(changes?.inputSchema.properties.since.pattern).toBe("^\\d{4}-\\d{2}-\\d{2}$");
+        expect(Buffer.byteLength(JSON.stringify(listed.result))).toBeLessThan(13_000);
 
         const called = await rpc.request("tools/call", { name: "search_mcp_servers", arguments: { query: "github" } });
         expect(called.error).toBeUndefined();
@@ -102,6 +106,30 @@ describe("stdio MCP protocol", () => {
           arguments: { query: "x".repeat(300) },
         });
         expect(invalid.error !== undefined || invalid.result?.isError === true).toBe(true);
+      } finally {
+        await rpc.close();
+      }
+    },
+    20_000,
+  );
+
+  it(
+    "lists and reads the guide skill for a client on protocol 2026-07-28",
+    async () => {
+      const rpc = new StdioRpc();
+      const _meta = {
+        "io.modelcontextprotocol/protocolVersion": "2026-07-28",
+        "io.modelcontextprotocol/clientCapabilities": { extensions: { "io.modelcontextprotocol/skills": {} } },
+        "io.modelcontextprotocol/clientInfo": { name: "offline-contract-test", version: "1.0.0" },
+      };
+      try {
+        const listed = await rpc.request("skills/list", { _meta });
+        expect(listed.error).toBeUndefined();
+        const skills = listed.result?.skills as { uri: string; frontmatter: { name: string } }[];
+        expect(skills.map((s) => s.frontmatter.name)).toEqual([GUIDE_NAME]);
+        expect(skills[0].uri).toBe(`skill://${GUIDE_NAME}/SKILL.md`);
+        const read = await rpc.request("resources/read", { uri: skills[0].uri, _meta });
+        expect((read.result?.contents as { text: string }[])[0].text).toBe(GUIDE_SKILL_MD);
       } finally {
         await rpc.close();
       }

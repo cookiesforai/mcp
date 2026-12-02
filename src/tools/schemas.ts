@@ -96,6 +96,22 @@ export const appRow = z.object({
   next: next("get_app", { slug: z.string() }),
 });
 
+export const serviceRow = z.object({
+  slug: z.string(),
+  name: z.string(),
+  maker: z.string(),
+  job: z.string(),
+  jobName: z.string(),
+  summary: z.string(),
+  freeTier,
+  pricingUrl: z.string().nullable(),
+  mcpServer: z.string().nullable(),
+  checked: day,
+  url: z.string(),
+  sourceUrls: z.array(z.string()),
+  next: next("get_service", { slug: z.string() }),
+});
+
 const median = z.object({
   toolListTokens: z.number(),
   toolListServers: z.number().int(),
@@ -155,4 +171,17 @@ export const OUTPUT = {
   }),
   search_apps: z.object({ ...search, results: z.array(appRow), ...base }),
   get_app: z.object({ record: record({ slug: z.string(), name: z.string(), freeTier, pricingUrl: z.string().nullable() }), ...base }),
+  search_services: z.object({ ...search, results: z.array(serviceRow), ...base }),
+  get_service: z.object({
+    record: record({
+      slug: z.string(),
+      name: z.string(),
+      job: z.string(),
+      freeTier,
+      pricingUrl: z.string().nullable(),
+      mcpServer: z.object({ slug: z.string(), url: z.string(), next: next("get_mcp_server", { slug: z.string() }) }).nullable(),
+      alternatives: z.array(z.object({ slug: z.string(), next: next("get_service", { slug: z.string() }) })),
+    }),
+    ...base,
+  }),
 };

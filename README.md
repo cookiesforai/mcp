@@ -1,6 +1,7 @@
 # CookiesForAI MCP server
 
-A read-only MCP server with checked facts about agent skills, MCP servers, AI coding tools and apps. Every record
+A read-only MCP server with checked facts about agent skills, MCP servers, AI coding tools, apps and the company tools
+builders pick (databases, login, payments, hosting and more). Every record
 has its sources and the date we last checked it. No sign-in, no key, no writes.
 
 - Hosted endpoint: `https://cookiesforai.app/api/mcp` (Streamable HTTP)
@@ -57,11 +58,22 @@ current.
 | `query_mcp_measurements` | Our measurements of listed MCP servers: status, tool count, tool-list tokens, one fixed call's tokens. |
 | `search_apps` | Look up an app in our small checked list of apps by independent makers. |
 | `get_app` | One app: platforms, free tier, cost, privacy label, the maker's AI statements, sources. |
+| `search_services` | Find company tools for building an app (database, login, payments, hosting, email, search and more); filter by job and free tier. |
+| `get_service` | One company tool: maker, license, free tier, cost in words, when to choose it, how coding agents work with it, our MCP record, alternatives. |
 
 Every tool is marked read-only and idempotent. Searches return identifiers and a `next` call for the matching get
 tool. Answers are compact by default; `detail: "full"` adds the long text. Every successful answer carries
 `structuredContent` with a count, what the catalogue covers, the data date, the source and the license; a record we do
 not hold comes back as an error with the valid identifiers.
+
+## The guide skill
+
+The server also ships one skill, `choose-ai-tools`: a short guide for the agent on which tool to call for which
+question, how to compare records and how to read our fields. It holds no facts itself; those come only from the tools.
+It uses the MCP Skills extension (`io.modelcontextprotocol/skills`). Claude Code v2.1.331 or later lists it as
+`<server name>:choose-ai-tools` when the server is connected (`cookiesforai:choose-ai-tools` with the commands above).
+Other clients on protocol 2026-07-28 can list it with `skills/list` and read it with `resources/read`. Older clients
+do not see it and get the same tools.
 
 ## How the facts are made
 
@@ -86,7 +98,7 @@ https://cookiesforai.app/contact.
 | `test/` | Tests: every answer against the site's own, the protocol, the data, the HTTP server. | MIT |
 
 The site's own repository is private, so the data is refreshed by us: `npm run export -- /path/to/site` writes
-`data/catalog.json` from the site's content and refuses to finish unless all of its answers (about 970 questions:
+`data/catalog.json` from the site's content and refuses to finish unless all of its answers (about 1,200 questions:
 every record through every tool, every filter, every page) equal the site's own server code. `npm test` checks the
 same answers again, plus the protocol, the data and the HTTP server.
 

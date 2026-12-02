@@ -5,6 +5,7 @@ import type { Catalog } from "../src/tools/catalog.ts";
 import type { ToolName } from "../src/server.ts";
 import { MEASUREMENT_SORTS, MEASUREMENT_STATUSES } from "../src/tools/measurements.ts";
 import { CHANGE_KINDS, FREE_TIERS, PRODUCT_CATEGORIES } from "../src/site/types.ts";
+import { SERVICE_JOBS } from "../src/site/services.ts";
 
 export type Question = { tool: ToolName; args: Record<string, unknown> };
 
@@ -72,5 +73,17 @@ export function questions(c: Catalog): Question[] {
   for (const cat of PRODUCT_CATEGORIES) add("search_apps", { query: "app", category: cat.slug, limit: 25 });
   for (const freeTier of tiers) add("search_apps", { query: "app", freeTier, limit: 25 });
   for (const w of [...words, "habit", "budget", "photo"]) add("search_apps", { query: w });
+
+  for (const s of c.services) {
+    for (const detail of details) add("get_service", { slug: s.slug, detail });
+    add("search_services", { query: s.name, limit: 25 });
+  }
+  add("get_service", { slug: "nothing" });
+  for (const job of SERVICE_JOBS) {
+    add("search_services", { query: job.name, job: job.slug, limit: 25 });
+    add("search_services", { query: "ai", job: job.slug, limit: 25 });
+  }
+  for (const freeTier of tiers) for (const w of ["database", "payments", "hosting", "ai"]) add("search_services", { query: w, freeTier, limit: 25 });
+  for (const w of [...words, "payments merchant of record", "login", "email", "supabase"]) add("search_services", { query: w });
   return q;
 }
