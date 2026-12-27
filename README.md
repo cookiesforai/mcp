@@ -1,5 +1,7 @@
 # CookiesForAI MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-cookiesforai-mcp-9b567591/badge.svg)](https://www.tensorblock.co/mcp/servers/github-cookiesforai-mcp-9b567591)
+
 A read-only MCP server with checked facts about agent skills, MCP servers, AI coding tools, apps and the company tools
 builders pick (databases, login, payments, hosting and more). Every record
 has its sources and the date we last checked it. No sign-in, no key, no writes.
